@@ -1,7 +1,7 @@
 path,bytes
 .gitignore,99
-LICENSE,1917
-README.md,8003
+LICENSE,5171
+README.md,8085
 VALIDATION_ENVIRONMENT.json,515
 analysis/derive.py,12317
 analysis/figures/gen_gap.py,3716
@@ -2316,8 +2316,9 @@ results/approved_statistics.csv,83933
 results/ledger/approved-20270101.json,423240
 run_program.py,5979
 site/fig1.png,1695564
-site/index.html,7794
+site/index.html,7817
 tests/test_delivery.py,8564
 tests/test_sources.py,5179
 tools/check_approved.py,3372
 tools/cpu.sh,560
+LICENSE_SCOPE.md,1122

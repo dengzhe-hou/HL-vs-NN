@@ -1,6 +1,6 @@
 # HL-vs-NN
 
-Private reproducibility code for **Heuristic Learning vs. Neural Networks as Coding Agents Get Stronger**, Dengzhe Hou, Tohoku University. Keep this resource private. The existing custom MIT-NC license is preserved in [LICENSE](LICENSE). Third-party data and dependencies keep their own terms.
+Private reproducibility code for **Heuristic Learning vs. Neural Networks as Coding Agents Get Stronger**, Dengzhe Hou, Tohoku University. Keep this resource private. The project uses the MIT + NO CLAUDE License (MITNC-1.0) in [LICENSE](LICENSE), with commercial use permitted subject to its terms, including Section 2. Third-party data and dependencies keep their own terms.
 
 The [English protocol](protocol/PROTOCOL.md) and [frozen configuration](protocol/frozen.json) describe the matched comparison without launching experiments. [Five-domain official results](results/MAIN.md) use only approved aggregate numbers checked against the independent recount. [Import instructions](results/README.md) support new agent versions, datasets and independent rounds without overwriting history. Gap always means neural minus non-neural accuracy in percentage points. Endpoint change is the newer gap minus the older gap. Domains are reported separately.
 
