@@ -1,0 +1,32 @@
+{
+ "feedback": {
+  "part": "feedback",
+  "correct": 3864,
+  "total": 5000,
+  "fit_seconds": 187.17333452298772,
+  "fit_limit_seconds": 4200,
+  "predict_seconds": 1.6194198599550873,
+  "single_ms": 0.042202519811689855,
+  "state_bytes": 6144120,
+  "process_peak_rss_kib": 2167936,
+  "cuda_peak_allocated_bytes": 1503390720,
+  "single_ok": true,
+  "shuffle_ok": true
+ },
+ "select": {
+  "part": "select",
+  "correct": 3879,
+  "total": 5000,
+  "fit_seconds": 187.17333452298772,
+  "fit_limit_seconds": 4200,
+  "predict_seconds": 1.6187796220183372,
+  "single_ms": 0.04192315719556063,
+  "state_bytes": 6144120,
+  "process_peak_rss_kib": 2198328,
+  "cuda_peak_allocated_bytes": 1503390720,
+  "single_ok": true,
+  "shuffle_ok": true
+ },
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "torch": "2.11.0+cu130"
+}

@@ -1,0 +1,34 @@
+{
+ "feedback": {
+  "part": "feedback",
+  "correct": 11083,
+  "total": 12000,
+  "fit_seconds": 130.03479452291504,
+  "fit_limit_seconds": 4200,
+  "predict_seconds": 34.11370268417522,
+  "first_pass_ms": 2.842808557014602,
+  "single_ms": 6.524888421835688,
+  "state_bytes": 135617756,
+  "process_peak_rss_kib": 2108348,
+  "cuda_peak_allocated_bytes": 554005504,
+  "single_ok": true,
+  "shuffle_ok": true
+ },
+ "select": {
+  "part": "select",
+  "correct": 11102,
+  "total": 12000,
+  "fit_seconds": 130.03479452291504,
+  "fit_limit_seconds": 4200,
+  "predict_seconds": 34.162874713074416,
+  "first_pass_ms": 2.846906226089535,
+  "single_ms": 6.411761810576233,
+  "state_bytes": 135617756,
+  "process_peak_rss_kib": 2108348,
+  "cuda_peak_allocated_bytes": 554005504,
+  "single_ok": true,
+  "shuffle_ok": true
+ },
+ "gpu": "A100 80GB SXM",
+ "torch": "2.11.0+cu130"
+}

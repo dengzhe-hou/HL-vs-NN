@@ -1,0 +1,5 @@
+{
+ "tabular":{"dataset":"Covertype","file":"covtype.data.gz","fit":11340,"valid":3780,"classes":7,"input":"float32 (N,54) raw numeric and indicator columns"},
+ "text":{"dataset":"AG News","file":"train.csv","classes":4,"input":"object ndarray (N,) of Python strings, title plus description"},
+ "speech":{"dataset":"Speech Commands v2","file":"speech.tar.gz","classes":35,"input":"int16 (N,16000) mono PCM at 16 kHz right zero-padded"}
+}

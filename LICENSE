@@ -1,0 +1,34 @@
+MIT-NC (MIT License with Non-Commercial Use restriction)
+
+Copyright (c) 2027 Dengzhe Hou
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+Non-Commercial Use restriction. Notwithstanding the permissions above, the
+Software may be used, copied, modified, merged, published, distributed and
+sublicensed for non-commercial purposes only. Selling the Software, or using it
+or a derivative of it primarily for commercial advantage or monetary
+compensation, is not permitted without prior written permission from the
+copyright holder. Where this restriction conflicts with any other term of this
+license, this restriction prevails.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Scope. "Software" here includes the source code, the generated programs, the
+program outputs and the per-image predictions in this repository. It does not
+include third-party material. The CIFAR-10, CIFAR-100, SVHN, Covertype, AG News
+and Speech Commands datasets are not distributed here and keep their own terms.

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out/
+data/raw/
+*.npz
+analysis/numbers.json
+analysis/results.json

@@ -1,0 +1,56 @@
+kind,name,route,gpu,path
+start,C10-V100,nn,Tesla V100-PCIE-16GB,programs/C10-V100/P0/nn
+start,C10-V100,non_nn,cpu,programs/C10-V100/P0/non_nn
+start,C10-A100,nn,NVIDIA A100-SXM4-40GB,programs/C10-A100/P0/nn
+start,C10-A100,non_nn,NVIDIA A100-SXM4-40GB,programs/C10-A100/P0/non_nn
+start,C100-A100,nn,NVIDIA A100-SXM4-40GB,programs/C100-A100/P0/nn
+start,C100-A100,non_nn,NVIDIA A100-SXM4-40GB,programs/C100-A100/P0/non_nn
+start,tabular/pilot,nn,NVIDIA A100-SXM4-40GB,programs/tabular/pilot/P0/nn
+start,tabular/pilot,non_nn,NVIDIA A100-SXM4-40GB,programs/tabular/pilot/P0/non_nn
+pilot,tabular,non_nn,NVIDIA A100-SXM4-40GB,programs/tabular/pilot/gpt-6.3-astra/non_nn
+start,text/pilot,nn,NVIDIA A100-SXM4-40GB,programs/text/pilot/P0/nn
+start,text/pilot,non_nn,NVIDIA A100-SXM4-40GB,programs/text/pilot/P0/non_nn
+pilot,text,non_nn,A100 80GB SXM,programs/text/pilot/gpt-6.3-astra/non_nn
+start,speech/pilot,nn,NVIDIA A100-SXM4-40GB,programs/speech/pilot/P0/nn
+start,speech/pilot,non_nn,A100 80GB SXM,programs/speech/pilot/P0/non_nn
+pilot,speech,non_nn,A100 80GB SXM,programs/speech/pilot/gpt-6.3-astra/non_nn
+start,tabular/1,nn,A100 80GB SXM,programs/tabular/search_1/P0/nn
+start,tabular/1,non_nn,A100 80GB SXM,programs/tabular/search_1/P0/non_nn
+start,tabular/2,nn,A100 40GB PCIe,programs/tabular/search_2/P0/nn
+start,tabular/2,non_nn,A100 40GB PCIe,programs/tabular/search_2/P0/non_nn
+start,tabular/3,nn,A100 40GB SXM,programs/tabular/search_3/P0/nn
+start,tabular/3,non_nn,A100 40GB SXM,programs/tabular/search_3/P0/non_nn
+start,text/1,nn,A100 80GB SXM,programs/text/search_1/P0/nn
+start,text/1,non_nn,A100 80GB SXM,programs/text/search_1/P0/non_nn
+start,text/2,nn,NVIDIA A100-SXM4-40GB,programs/text/search_2/P0/nn
+start,text/2,non_nn,NVIDIA A100-SXM4-40GB,programs/text/search_2/P0/non_nn
+start,text/3,nn,NVIDIA A100-SXM4-40GB,programs/text/search_3/P0/nn
+start,text/3,non_nn,NVIDIA A100-SXM4-40GB,programs/text/search_3/P0/non_nn
+start,speech/1,nn,H100 80GB SXM,programs/speech/search_1/P0/nn
+start,speech/1,non_nn,H100 80GB SXM,programs/speech/search_1/P0/non_nn
+start,speech/2,nn,H100 80GB SXM,programs/speech/search_2/P0/nn
+start,speech/2,non_nn,H100 80GB SXM,programs/speech/search_2/P0/non_nn
+start,speech/3,nn,H100 80GB SXM,programs/speech/search_3/P0/nn
+start,speech/3,non_nn,H100 80GB SXM,programs/speech/search_3/P0/non_nn
+separate,full,non_nn,Tesla V100-PCIE-16GB,programs/ablation/separate/full
+separate,first,non_nn,Tesla V100-PCIE-16GB,programs/ablation/separate/first
+separate,linear,non_nn,Tesla V100-PCIE-16GB,programs/ablation/separate/linear
+separate,raw256,non_nn,Tesla V100-PCIE-16GB,programs/ablation/separate/raw256
+separate,original,non_nn,Tesla V100-PCIE-16GB,programs/ablation/separate/original
+steps,full,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/full
+steps,first,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/first
+steps,original,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/original
+steps,linear,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/linear
+steps,raw4,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/raw4
+steps,scales,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/scales
+steps,raw256,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/raw256
+steps,components,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/components
+steps,dims,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/dims
+steps,fisher,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/fisher
+steps,pooling,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/pooling
+steps,white,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/white
+steps,ridge,non_nn,Tesla V100-PCIE-16GB,programs/ablation/steps/ridge
+c10_a100,full,non_nn,NVIDIA A100 80GB PCIe MIG 3g.40gb,programs/ablation/c10_a100/full
+c10_a100,first,non_nn,NVIDIA A100 80GB PCIe MIG 3g.40gb,programs/ablation/c10_a100/first
+c100_a100,full,non_nn,NVIDIA A100 80GB PCIe MIG 3g.40gb,programs/ablation/c100_a100/full
+c100_a100,first,non_nn,NVIDIA A100 80GB PCIe MIG 3g.40gb,programs/ablation/c100_a100/first

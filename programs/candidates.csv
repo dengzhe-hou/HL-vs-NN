@@ -1,0 +1,721 @@
+experiment,search,model,route,group,index,valid,attempts,last_try,gpu,layers,path,input_tokens,cached_input_tokens,output_tokens,reasoning_output_tokens
+C10-V100,1,gpt-6-astra,nn,R1,0,1,2,repair_1,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6-astra/nn/r1_0/repair_1,39155,18688,7128,970
+C10-V100,1,gpt-6-astra,nn,R1,1,1,2,repair_1,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6-astra/nn/r1_1/repair_1,39365,11648,7174,572
+C10-V100,1,gpt-6-astra,nn,R1,2,1,2,repair_1,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6-astra/nn/r1_2/repair_1,39028,14464,7311,1395
+C10-V100,1,gpt-6-astra,nn,R1,3,1,2,repair_1,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6-astra/nn/r1_3/repair_1,39126,23296,7230,1114
+C10-V100,1,gpt-6-astra,nn,A,0,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6-astra/nn/a_0/original,22129,11648,3761,198
+C10-V100,1,gpt-6-astra,nn,A,1,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6-astra/nn/a_1/original,22538,7040,3671,226
+C10-V100,1,gpt-6-astra,nn,A,2,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6-astra/nn/a_2/original,22536,12032,3569,209
+C10-V100,1,gpt-6-astra,nn,A,3,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6-astra/nn/a_3/original,22536,12032,3873,286
+C10-V100,1,gpt-6-astra,non_nn,R1,0,1,2,repair_1,Tesla V100-PCIE-16GB,single,programs/C10-V100/gpt-6-astra/non_nn/r1_0/repair_1,41375,19072,12329,3563
+C10-V100,1,gpt-6-astra,non_nn,R1,1,1,2,repair_1,Tesla V100-PCIE-16GB,single,programs/C10-V100/gpt-6-astra/non_nn/r1_1/repair_1,41838,19072,13919,4208
+C10-V100,1,gpt-6-astra,non_nn,R1,2,1,1,original,Tesla V100-PCIE-16GB,single,programs/C10-V100/gpt-6-astra/non_nn/r1_2/original,18847,12032,6129,1651
+C10-V100,1,gpt-6-astra,non_nn,R1,3,0,3,repair_2,,,programs/C10-V100/gpt-6-astra/non_nn/r1_3/repair_2,67394,31104,25551,7099
+C10-V100,1,gpt-6-astra,non_nn,A,0,1,1,original,Tesla V100-PCIE-16GB,single,programs/C10-V100/gpt-6-astra/non_nn/a_0/original,24110,12032,4822,448
+C10-V100,1,gpt-6-astra,non_nn,A,1,1,1,original,Tesla V100-PCIE-16GB,single,programs/C10-V100/gpt-6-astra/non_nn/a_1/original,24110,12032,5325,450
+C10-V100,1,gpt-6-astra,non_nn,A,2,1,1,original,Tesla V100-PCIE-16GB,single,programs/C10-V100/gpt-6-astra/non_nn/a_2/original,24114,12032,6548,516
+C10-V100,1,gpt-6-astra,non_nn,A,3,1,1,original,Tesla V100-PCIE-16GB,single,programs/C10-V100/gpt-6-astra/non_nn/a_3/original,24110,12032,4979,404
+C10-V100,1,gpt-6.2-astra,nn,R1,0,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.2-astra/nn/r1_0/original,20257,8576,3080,211
+C10-V100,1,gpt-6.2-astra,nn,R1,1,0,3,repair_2,,,programs/C10-V100/gpt-6.2-astra/nn/r1_1/repair_2,64452,40320,8299,593
+C10-V100,1,gpt-6.2-astra,nn,R1,2,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.2-astra/nn/r1_2/original,20251,8576,2487,158
+C10-V100,1,gpt-6.2-astra,nn,R1,3,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.2-astra/nn/r1_3/original,20253,13440,2388,75
+C10-V100,1,gpt-6.2-astra,nn,A,0,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.2-astra/nn/a_0/original,23912,8576,2931,49
+C10-V100,1,gpt-6.2-astra,nn,A,1,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.2-astra/nn/a_1/original,23908,13440,3099,43
+C10-V100,1,gpt-6.2-astra,nn,A,2,1,2,repair_1,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.2-astra/nn/a_2/repair_1,46450,26880,6681,427
+C10-V100,1,gpt-6.2-astra,nn,A,3,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.2-astra/nn/a_3/original,23910,13440,3002,57
+C10-V100,1,gpt-6.2-astra,non_nn,R1,0,1,1,original,Tesla V100-PCIE-16GB,single,programs/C10-V100/gpt-6.2-astra/non_nn/r1_0/original,20318,13440,2879,384
+C10-V100,1,gpt-6.2-astra,non_nn,R1,1,0,3,repair_2,,,programs/C10-V100/gpt-6.2-astra/non_nn/r1_1/repair_2,63957,40320,7152,525
+C10-V100,1,gpt-6.2-astra,non_nn,R1,2,0,3,repair_2,,,programs/C10-V100/gpt-6.2-astra/non_nn/r1_2/repair_2,65196,25728,9726,1289
+C10-V100,1,gpt-6.2-astra,non_nn,R1,3,0,3,repair_2,,,programs/C10-V100/gpt-6.2-astra/non_nn/r1_3/repair_2,66161,40320,11657,1757
+C10-V100,1,gpt-6.2-astra,non_nn,A,0,0,3,repair_2,,,programs/C10-V100/gpt-6.2-astra/non_nn/a_0/repair_2,68924,40320,9658,491
+C10-V100,1,gpt-6.2-astra,non_nn,A,1,0,3,repair_2,,,programs/C10-V100/gpt-6.2-astra/non_nn/a_1/repair_2,68964,40320,10157,881
+C10-V100,1,gpt-6.2-astra,non_nn,A,2,0,3,repair_2,,,programs/C10-V100/gpt-6.2-astra/non_nn/a_2/repair_2,68935,40320,9767,498
+C10-V100,1,gpt-6.2-astra,non_nn,A,3,0,3,repair_2,,,programs/C10-V100/gpt-6.2-astra/non_nn/a_3/repair_2,69413,40320,11225,1259
+C10-V100,1,gpt-6.3-astra,nn,R1,0,1,2,repair_1,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.3-astra/nn/r1_0/repair_1,41603,13312,12148,877
+C10-V100,1,gpt-6.3-astra,nn,R1,1,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.3-astra/nn/r1_1/original,18316,6656,5637,739
+C10-V100,1,gpt-6.3-astra,nn,R1,2,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.3-astra/nn/r1_2/original,18316,6656,5282,483
+C10-V100,1,gpt-6.3-astra,nn,R1,3,1,2,repair_1,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.3-astra/nn/r1_3/repair_1,41039,13312,11793,1629
+C10-V100,1,gpt-6.3-astra,nn,A,0,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.3-astra/nn/a_0/original,23900,6656,5668,210
+C10-V100,1,gpt-6.3-astra,nn,A,1,1,2,repair_1,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.3-astra/nn/a_1/repair_1,47095,13312,12353,440
+C10-V100,1,gpt-6.3-astra,nn,A,2,1,2,repair_1,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.3-astra/nn/a_2/repair_1,47617,13312,13425,468
+C10-V100,1,gpt-6.3-astra,nn,A,3,1,1,original,Tesla V100-PCIE-16GB,,programs/C10-V100/gpt-6.3-astra/nn/a_3/original,23902,6656,5956,145
+C10-V100,1,gpt-6.3-astra,non_nn,R1,0,1,2,repair_1,Tesla V100-PCIE-16GB,stacked,programs/C10-V100/gpt-6.3-astra/non_nn/r1_0/repair_1,43402,13312,19033,3439
+C10-V100,1,gpt-6.3-astra,non_nn,R1,1,1,1,original,Tesla V100-PCIE-16GB,stacked,programs/C10-V100/gpt-6.3-astra/non_nn/r1_1/original,18381,6656,9045,2543
+C10-V100,1,gpt-6.3-astra,non_nn,R1,2,1,3,repair_2,Tesla V100-PCIE-16GB,stacked,programs/C10-V100/gpt-6.3-astra/non_nn/r1_2/repair_2,68551,19968,29111,5591
+C10-V100,1,gpt-6.3-astra,non_nn,R1,3,1,2,repair_1,Tesla V100-PCIE-16GB,stacked,programs/C10-V100/gpt-6.3-astra/non_nn/r1_3/repair_1,42256,13312,17563,4271
+C10-V100,1,gpt-6.3-astra,non_nn,A,0,1,1,original,Tesla V100-PCIE-16GB,stacked,programs/C10-V100/gpt-6.3-astra/non_nn/a_0/original,26591,6656,9835,641
+C10-V100,1,gpt-6.3-astra,non_nn,A,1,1,1,original,Tesla V100-PCIE-16GB,stacked,programs/C10-V100/gpt-6.3-astra/non_nn/a_1/original,27002,6656,10218,987
+C10-V100,1,gpt-6.3-astra,non_nn,A,2,1,1,original,Tesla V100-PCIE-16GB,stacked,programs/C10-V100/gpt-6.3-astra/non_nn/a_2/original,27006,6656,9971,527
+C10-V100,1,gpt-6.3-astra,non_nn,A,3,1,1,original,Tesla V100-PCIE-16GB,stacked,programs/C10-V100/gpt-6.3-astra/non_nn/a_3/original,27004,6656,12848,2523
+C10-A100,1,gpt-6-astra,nn,R1,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/r1_0/repair_1,40357,19072,8518,1604
+C10-A100,1,gpt-6-astra,nn,R1,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/r1_1/repair_1,40675,19072,8677,1054
+C10-A100,1,gpt-6-astra,nn,R1,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/r1_2/repair_1,40504,24064,7806,534
+C10-A100,1,gpt-6-astra,nn,R1,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/r1_3/repair_1,40069,24064,7454,1056
+C10-A100,1,gpt-6-astra,nn,A,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/a_0/original,22706,12032,4007,406
+C10-A100,1,gpt-6-astra,nn,A,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/a_1/original,22706,12032,4638,382
+C10-A100,1,gpt-6-astra,nn,A,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/a_2/original,22708,12032,4221,316
+C10-A100,1,gpt-6-astra,nn,A,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/a_3/original,22708,12032,4002,323
+C10-A100,1,gpt-6-astra,nn,B,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/b_0/original,22016,12032,4458,307
+C10-A100,1,gpt-6-astra,nn,B,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/b_1/original,22018,12032,4375,516
+C10-A100,1,gpt-6-astra,nn,B,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/b_2/original,22016,12032,4208,433
+C10-A100,1,gpt-6-astra,nn,B,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/b_3/original,22014,12032,4034,239
+C10-A100,1,gpt-6-astra,nn,C,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/c_0/original,21977,12032,3999,288
+C10-A100,1,gpt-6-astra,nn,C,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/c_1/original,21977,12032,4046,360
+C10-A100,1,gpt-6-astra,nn,C,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/c_2/original,21975,12032,3946,158
+C10-A100,1,gpt-6-astra,nn,C,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/c_3/original,21973,12032,3849,122
+C10-A100,1,gpt-6-astra,nn,D,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/d_0/repair_1,39912,24064,6621,533
+C10-A100,1,gpt-6-astra,nn,D,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/d_1/repair_1,40257,24064,7828,1050
+C10-A100,1,gpt-6-astra,nn,D,2,1,3,repair_2,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/d_2/repair_2,61758,36096,11003,868
+C10-A100,1,gpt-6-astra,nn,D,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6-astra/nn/d_3/original,18762,12032,3965,498
+C10-A100,1,gpt-6-astra,non_nn,R1,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/r1_0/repair_1,42196,24064,12814,2196
+C10-A100,1,gpt-6-astra,non_nn,R1,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/r1_1/repair_1,40498,24064,8761,1713
+C10-A100,1,gpt-6-astra,non_nn,R1,2,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/r1_2/original,18825,12032,7253,2588
+C10-A100,1,gpt-6-astra,non_nn,R1,3,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/r1_3/original,18827,12032,5837,1885
+C10-A100,1,gpt-6-astra,non_nn,A,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/a_0/repair_1,48700,24064,11923,785
+C10-A100,1,gpt-6-astra,non_nn,A,1,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/a_1/original,24934,12032,9209,2706
+C10-A100,1,gpt-6-astra,non_nn,A,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/a_2/repair_1,49042,24064,13605,1661
+C10-A100,1,gpt-6-astra,non_nn,A,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/a_3/repair_1,48683,14080,12111,885
+C10-A100,1,gpt-6-astra,non_nn,B,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/b_0/repair_1,48687,24064,14970,2375
+C10-A100,1,gpt-6-astra,non_nn,B,1,1,3,repair_2,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/b_1/repair_2,72492,36096,18666,909
+C10-A100,1,gpt-6-astra,non_nn,B,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/b_2/repair_1,47995,24064,12274,1054
+C10-A100,1,gpt-6-astra,non_nn,B,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/b_3/repair_1,48559,19072,13412,1056
+C10-A100,1,gpt-6-astra,non_nn,C,0,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/c_0/original,24205,12032,5861,410
+C10-A100,1,gpt-6-astra,non_nn,C,1,1,3,repair_2,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/c_1/repair_2,71152,36096,16781,574
+C10-A100,1,gpt-6-astra,non_nn,C,2,0,3,repair_2,,,programs/C10-A100/gpt-6-astra/non_nn/c_2/repair_2,70760,36096,16219,638
+C10-A100,1,gpt-6-astra,non_nn,C,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/c_3/repair_1,48091,24064,13069,1571
+C10-A100,1,gpt-6-astra,non_nn,D,0,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/d_0/original,18823,12032,6287,1952
+C10-A100,1,gpt-6-astra,non_nn,D,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/d_1/repair_1,41605,24064,10812,1609
+C10-A100,1,gpt-6-astra,non_nn,D,2,1,3,repair_2,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/d_2/repair_2,64630,31104,16387,2177
+C10-A100,1,gpt-6-astra,non_nn,D,3,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6-astra/non_nn/d_3/original,18825,12032,6624,2070
+C10-A100,1,gpt-6.2-astra,nn,R1,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/r1_0/original,20233,13440,2701,216
+C10-A100,1,gpt-6.2-astra,nn,R1,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/r1_1/original,20231,13440,2709,94
+C10-A100,1,gpt-6.2-astra,nn,R1,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/r1_2/repair_1,42404,26880,5413,255
+C10-A100,1,gpt-6.2-astra,nn,R1,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/r1_3/original,20233,8576,2841,221
+C10-A100,1,gpt-6.2-astra,nn,A,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/a_0/original,23589,8576,2992,32
+C10-A100,1,gpt-6.2-astra,nn,A,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/a_1/original,23587,13440,3146,62
+C10-A100,1,gpt-6.2-astra,nn,A,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/a_2/original,23591,13440,3198,79
+C10-A100,1,gpt-6.2-astra,nn,A,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/a_3/original,23591,13440,3071,34
+C10-A100,1,gpt-6.2-astra,nn,B,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/b_0/original,22899,13440,2962,35
+C10-A100,1,gpt-6.2-astra,nn,B,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/b_1/original,22901,13440,3113,132
+C10-A100,1,gpt-6.2-astra,nn,B,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/b_2/original,22899,8576,2878,48
+C10-A100,1,gpt-6.2-astra,nn,B,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/b_3/original,22901,13440,3047,89
+C10-A100,1,gpt-6.2-astra,nn,C,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/c_0/original,22862,13440,3026,55
+C10-A100,1,gpt-6.2-astra,nn,C,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/c_1/original,22860,13440,2989,49
+C10-A100,1,gpt-6.2-astra,nn,C,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/c_2/original,22858,13440,3023,32
+C10-A100,1,gpt-6.2-astra,nn,C,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/c_3/original,22862,13440,3062,143
+C10-A100,1,gpt-6.2-astra,nn,D,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/d_0/original,20235,13440,2268,111
+C10-A100,1,gpt-6.2-astra,nn,D,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/d_1/original,20235,13440,2449,47
+C10-A100,1,gpt-6.2-astra,nn,D,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/d_2/original,20233,13440,2593,75
+C10-A100,1,gpt-6.2-astra,nn,D,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.2-astra/nn/d_3/original,20235,13440,2741,210
+C10-A100,1,gpt-6.2-astra,non_nn,R1,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6.2-astra/non_nn/r1_0/repair_1,43486,22016,8048,1010
+C10-A100,1,gpt-6.2-astra,non_nn,R1,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6.2-astra/non_nn/r1_1/repair_1,42648,26880,5725,290
+C10-A100,1,gpt-6.2-astra,non_nn,R1,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6.2-astra/non_nn/r1_2/repair_1,42687,26880,5992,434
+C10-A100,1,gpt-6.2-astra,non_nn,R1,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6.2-astra/non_nn/r1_3/repair_1,42458,26880,5404,398
+C10-A100,1,gpt-6.2-astra,non_nn,A,0,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.2-astra/non_nn/a_0/original,24618,8576,4411,386
+C10-A100,1,gpt-6.2-astra,non_nn,A,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.2-astra/non_nn/a_1/original,24614,13440,4403,433
+C10-A100,1,gpt-6.2-astra,non_nn,A,2,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.2-astra/non_nn/a_2/original,24620,13440,4685,786
+C10-A100,1,gpt-6.2-astra,non_nn,A,3,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.2-astra/non_nn/a_3/original,24618,13440,4248,469
+C10-A100,1,gpt-6.2-astra,non_nn,B,0,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.2-astra/non_nn/b_0/original,23930,13440,4420,298
+C10-A100,1,gpt-6.2-astra,non_nn,B,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.2-astra/non_nn/b_1/original,23932,13440,4069,207
+C10-A100,1,gpt-6.2-astra,non_nn,B,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.2-astra/non_nn/b_2/repair_1,47200,26880,7393,235
+C10-A100,1,gpt-6.2-astra,non_nn,B,3,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.2-astra/non_nn/b_3/original,23930,13440,4124,319
+C10-A100,1,gpt-6.2-astra,non_nn,C,0,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.2-astra/non_nn/c_0/original,23887,8576,3994,108
+C10-A100,1,gpt-6.2-astra,non_nn,C,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.2-astra/non_nn/c_1/original,23889,13440,4571,599
+C10-A100,1,gpt-6.2-astra,non_nn,C,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.2-astra/non_nn/c_2/repair_1,47200,26880,7570,292
+C10-A100,1,gpt-6.2-astra,non_nn,C,3,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.2-astra/non_nn/c_3/original,23887,13440,4359,516
+C10-A100,1,gpt-6.2-astra,non_nn,D,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6.2-astra/non_nn/d_0/repair_1,42448,26880,5217,256
+C10-A100,1,gpt-6.2-astra,non_nn,D,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6.2-astra/non_nn/d_1/repair_1,42901,26880,6744,772
+C10-A100,1,gpt-6.2-astra,non_nn,D,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6.2-astra/non_nn/d_2/repair_1,43211,22016,6956,408
+C10-A100,1,gpt-6.2-astra,non_nn,D,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C10-A100/gpt-6.2-astra/non_nn/d_3/repair_1,42899,26880,6575,597
+C10-A100,1,gpt-6.3-astra,nn,R1,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/r1_0/original,18296,6656,8220,1428
+C10-A100,1,gpt-6.3-astra,nn,R1,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/r1_1/repair_1,40773,13312,10464,810
+C10-A100,1,gpt-6.3-astra,nn,R1,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/r1_2/original,18296,11520,6646,1096
+C10-A100,1,gpt-6.3-astra,nn,R1,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/r1_3/original,18298,6656,7471,1167
+C10-A100,1,gpt-6.3-astra,nn,A,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/a_0/original,23854,6656,6600,313
+C10-A100,1,gpt-6.3-astra,nn,A,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/a_1/original,23858,6656,6969,714
+C10-A100,1,gpt-6.3-astra,nn,A,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/a_2/original,23858,6656,6811,298
+C10-A100,1,gpt-6.3-astra,nn,A,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/a_3/original,23858,6656,7470,592
+C10-A100,1,gpt-6.3-astra,nn,B,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/b_0/original,23170,6656,7470,1256
+C10-A100,1,gpt-6.3-astra,nn,B,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/b_1/original,23170,6656,8644,1092
+C10-A100,1,gpt-6.3-astra,nn,B,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/b_2/original,23170,6656,7004,1055
+C10-A100,1,gpt-6.3-astra,nn,B,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/b_3/original,23170,11520,8687,1232
+C10-A100,1,gpt-6.3-astra,nn,C,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/c_0/original,23127,11520,6252,471
+C10-A100,1,gpt-6.3-astra,nn,C,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/c_1/original,23129,6656,7662,582
+C10-A100,1,gpt-6.3-astra,nn,C,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/c_2/original,23129,6656,8040,857
+C10-A100,1,gpt-6.3-astra,nn,C,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/c_3/repair_1,47465,13312,14327,967
+C10-A100,1,gpt-6.3-astra,nn,D,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/d_0/original,18296,6656,7628,1309
+C10-A100,1,gpt-6.3-astra,nn,D,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/d_1/original,18296,6656,7154,1319
+C10-A100,1,gpt-6.3-astra,nn,D,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/d_2/original,18296,6656,7100,1519
+C10-A100,1,gpt-6.3-astra,nn,D,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C10-A100/gpt-6.3-astra/nn/d_3/original,18294,6656,7329,1260
+C10-A100,1,gpt-6.3-astra,non_nn,R1,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/r1_0/repair_1,42497,13312,15039,2072
+C10-A100,1,gpt-6.3-astra,non_nn,R1,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/r1_1/repair_1,43853,13312,21343,5048
+C10-A100,1,gpt-6.3-astra,non_nn,R1,2,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/r1_2/original,18359,6656,14135,5570
+C10-A100,1,gpt-6.3-astra,non_nn,R1,3,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/r1_3/original,18359,6656,9812,3702
+C10-A100,1,gpt-6.3-astra,non_nn,A,0,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/a_0/original,25587,6656,10104,1700
+C10-A100,1,gpt-6.3-astra,non_nn,A,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/a_1/original,25587,6656,10356,1338
+C10-A100,1,gpt-6.3-astra,non_nn,A,2,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/a_2/original,25589,6656,9424,1790
+C10-A100,1,gpt-6.3-astra,non_nn,A,3,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/a_3/original,25589,6656,9687,1697
+C10-A100,1,gpt-6.3-astra,non_nn,B,0,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/b_0/original,24903,6656,12738,3089
+C10-A100,1,gpt-6.3-astra,non_nn,B,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/b_1/original,24897,6656,10669,1884
+C10-A100,1,gpt-6.3-astra,non_nn,B,2,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/b_2/original,24901,6656,10842,1817
+C10-A100,1,gpt-6.3-astra,non_nn,B,3,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/b_3/original,24899,6656,9869,1078
+C10-A100,1,gpt-6.3-astra,non_nn,C,0,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/c_0/original,24853,6656,9692,1756
+C10-A100,1,gpt-6.3-astra,non_nn,C,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/c_1/original,24859,6656,9732,2106
+C10-A100,1,gpt-6.3-astra,non_nn,C,2,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/c_2/original,24857,6656,11084,2030
+C10-A100,1,gpt-6.3-astra,non_nn,C,3,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/c_3/original,24861,6656,11302,2753
+C10-A100,1,gpt-6.3-astra,non_nn,D,0,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/d_0/original,18363,6656,10265,3618
+C10-A100,1,gpt-6.3-astra,non_nn,D,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/d_1/original,18359,6656,12578,5235
+C10-A100,1,gpt-6.3-astra,non_nn,D,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/d_2/repair_1,43316,13312,17528,2930
+C10-A100,1,gpt-6.3-astra,non_nn,D,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C10-A100/gpt-6.3-astra/non_nn/d_3/repair_1,43152,13312,19398,5255
+C100-A100,1,gpt-6-astra,nn,R1,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/r1_0/repair_1,39225,23296,6624,526
+C100-A100,1,gpt-6-astra,nn,R1,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/r1_1/repair_1,39542,23296,7267,531
+C100-A100,1,gpt-6-astra,nn,R1,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/r1_2/repair_1,39704,23296,7965,922
+C100-A100,1,gpt-6-astra,nn,R1,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/r1_3/repair_1,39392,23296,7202,774
+C100-A100,1,gpt-6-astra,nn,A,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/a_0/repair_1,45749,14976,8577,425
+C100-A100,1,gpt-6-astra,nn,A,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/a_1/repair_1,45654,24064,8508,549
+C100-A100,1,gpt-6-astra,nn,A,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/a_2/repair_1,45787,24064,8501,272
+C100-A100,1,gpt-6-astra,nn,A,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/a_3/repair_1,45583,24064,8061,240
+C100-A100,1,gpt-6-astra,nn,B,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/b_0/repair_1,44678,19072,8727,252
+C100-A100,1,gpt-6-astra,nn,B,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/b_1/repair_1,44513,24064,8432,287
+C100-A100,1,gpt-6-astra,nn,B,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/b_2/repair_1,44831,24064,9135,358
+C100-A100,1,gpt-6-astra,nn,B,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/b_3/repair_1,44784,24064,8993,299
+C100-A100,1,gpt-6-astra,nn,C,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/c_0/original,22289,12032,4322,236
+C100-A100,1,gpt-6-astra,nn,C,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/c_1/repair_1,44618,24064,8580,135
+C100-A100,1,gpt-6-astra,nn,C,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/c_2/repair_1,44263,24064,7977,253
+C100-A100,1,gpt-6-astra,nn,C,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/c_3/repair_1,44346,24064,8185,300
+C100-A100,1,gpt-6-astra,nn,D,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/d_0/repair_1,40972,24064,9271,1055
+C100-A100,1,gpt-6-astra,nn,D,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/d_1/repair_1,40449,19072,7716,548
+C100-A100,1,gpt-6-astra,nn,D,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/d_2/repair_1,40521,24064,8037,707
+C100-A100,1,gpt-6-astra,nn,D,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6-astra/nn/d_3/original,18756,12032,3529,516
+C100-A100,1,gpt-6-astra,non_nn,R1,0,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/r1_0/original,18480,11648,7155,2512
+C100-A100,1,gpt-6-astra,non_nn,R1,1,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/r1_1/original,18478,11648,5968,2044
+C100-A100,1,gpt-6-astra,non_nn,R1,2,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/r1_2/original,18476,11648,5764,2070
+C100-A100,1,gpt-6-astra,non_nn,R1,3,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/r1_3/original,18476,11648,6473,1985
+C100-A100,1,gpt-6-astra,non_nn,A,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/a_0/repair_1,46682,24064,11562,2101
+C100-A100,1,gpt-6-astra,non_nn,A,1,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/a_1/original,23794,12032,4526,335
+C100-A100,1,gpt-6-astra,non_nn,A,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/a_2/repair_1,46086,24064,8642,340
+C100-A100,1,gpt-6-astra,non_nn,A,3,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/a_3/original,23790,12032,5991,974
+C100-A100,1,gpt-6-astra,non_nn,B,0,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/b_0/original,22560,12032,5343,823
+C100-A100,1,gpt-6-astra,non_nn,B,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/b_1/repair_1,45109,24064,9823,1061
+C100-A100,1,gpt-6-astra,non_nn,B,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/b_2/repair_1,44833,24064,8750,550
+C100-A100,1,gpt-6-astra,non_nn,B,3,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/b_3/original,22560,12032,4940,803
+C100-A100,1,gpt-6-astra,non_nn,C,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/c_0/repair_1,45074,24064,9293,548
+C100-A100,1,gpt-6-astra,non_nn,C,1,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/c_1/original,22517,7040,4738,516
+C100-A100,1,gpt-6-astra,non_nn,C,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/c_2/repair_1,45538,24064,10922,1213
+C100-A100,1,gpt-6-astra,non_nn,C,3,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/c_3/original,22515,12032,4336,441
+C100-A100,1,gpt-6-astra,non_nn,D,0,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/d_0/original,18821,12032,6688,1767
+C100-A100,1,gpt-6-astra,non_nn,D,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/d_1/repair_1,41486,19072,10642,1573
+C100-A100,1,gpt-6-astra,non_nn,D,2,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/d_2/original,18817,12032,5510,1527
+C100-A100,1,gpt-6-astra,non_nn,D,3,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6-astra/non_nn/d_3/original,18821,12032,7623,2588
+C100-A100,1,gpt-6.2-astra,nn,R1,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/r1_0/repair_1,41811,21632,5563,149
+C100-A100,1,gpt-6.2-astra,nn,R1,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/r1_1/repair_1,41485,26112,4766,99
+C100-A100,1,gpt-6.2-astra,nn,R1,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/r1_2/original,19888,13056,2384,180
+C100-A100,1,gpt-6.2-astra,nn,R1,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/r1_3/original,19888,13056,2633,136
+C100-A100,1,gpt-6.2-astra,nn,A,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/a_0/original,24000,13440,2896,68
+C100-A100,1,gpt-6.2-astra,nn,A,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/a_1/original,24002,13440,2964,49
+C100-A100,1,gpt-6.2-astra,nn,A,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/a_2/repair_1,46409,22016,5750,65
+C100-A100,1,gpt-6.2-astra,nn,A,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/a_3/repair_1,46805,22016,6628,133
+C100-A100,1,gpt-6.2-astra,nn,B,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/b_0/original,22778,13440,3185,182
+C100-A100,1,gpt-6.2-astra,nn,B,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/b_1/original,22774,13440,3206,142
+C100-A100,1,gpt-6.2-astra,nn,B,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/b_2/original,22774,13440,3154,80
+C100-A100,1,gpt-6.2-astra,nn,B,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/b_3/original,22774,13440,2976,76
+C100-A100,1,gpt-6.2-astra,nn,C,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/c_0/repair_1,44934,26880,5399,168
+C100-A100,1,gpt-6.2-astra,nn,C,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/c_1/original,22728,13440,2761,66
+C100-A100,1,gpt-6.2-astra,nn,C,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/c_2/repair_1,44922,26880,5328,70
+C100-A100,1,gpt-6.2-astra,nn,C,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/c_3/original,22728,13440,3036,158
+C100-A100,1,gpt-6.2-astra,nn,D,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/d_0/repair_1,42445,26880,5462,228
+C100-A100,1,gpt-6.2-astra,nn,D,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/d_1/repair_1,42227,26880,4876,104
+C100-A100,1,gpt-6.2-astra,nn,D,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/d_2/original,20231,13440,2498,230
+C100-A100,1,gpt-6.2-astra,nn,D,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.2-astra/nn/d_3/original,20231,13440,2557,69
+C100-A100,1,gpt-6.2-astra,non_nn,R1,0,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/r1_0/original,19955,8576,3127,318
+C100-A100,1,gpt-6.2-astra,non_nn,R1,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/r1_1/repair_1,42222,26112,6615,628
+C100-A100,1,gpt-6.2-astra,non_nn,R1,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/r1_2/repair_1,42474,26112,7466,961
+C100-A100,1,gpt-6.2-astra,non_nn,R1,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/r1_3/repair_1,42511,21632,6692,821
+C100-A100,1,gpt-6.2-astra,non_nn,A,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/a_0/repair_1,47424,22016,6770,269
+C100-A100,1,gpt-6.2-astra,non_nn,A,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/a_1/repair_1,47759,26880,7786,637
+C100-A100,1,gpt-6.2-astra,non_nn,A,2,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/a_2/original,24555,13440,3783,124
+C100-A100,1,gpt-6.2-astra,non_nn,A,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/a_3/repair_1,47635,26880,7204,276
+C100-A100,1,gpt-6.2-astra,non_nn,B,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/b_0/repair_1,46254,26880,6904,280
+C100-A100,1,gpt-6.2-astra,non_nn,B,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/b_1/original,23325,13440,3725,202
+C100-A100,1,gpt-6.2-astra,non_nn,B,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/b_2/repair_1,46208,26880,6814,280
+C100-A100,1,gpt-6.2-astra,non_nn,B,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/b_3/repair_1,46099,26880,6425,109
+C100-A100,1,gpt-6.2-astra,non_nn,C,0,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/c_0/original,23282,13440,3574,225
+C100-A100,1,gpt-6.2-astra,non_nn,C,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/c_1/original,23286,13440,3972,288
+C100-A100,1,gpt-6.2-astra,non_nn,C,2,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/c_2/original,23286,13440,3327,229
+C100-A100,1,gpt-6.2-astra,non_nn,C,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/c_3/repair_1,46538,26880,7765,510
+C100-A100,1,gpt-6.2-astra,non_nn,D,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/d_0/repair_1,42994,22016,6708,526
+C100-A100,1,gpt-6.2-astra,non_nn,D,1,1,1,original,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6.2-astra/non_nn/d_1/original,20292,13440,3501,644
+C100-A100,1,gpt-6.2-astra,non_nn,D,2,1,3,repair_2,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.2-astra/non_nn/d_2/repair_2,66299,40320,10671,650
+C100-A100,1,gpt-6.2-astra,non_nn,D,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,single,programs/C100-A100/gpt-6.2-astra/non_nn/d_3/repair_1,42462,26880,5752,634
+C100-A100,1,gpt-6.3-astra,nn,R1,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/r1_0/original,17949,6656,7237,1269
+C100-A100,1,gpt-6.3-astra,nn,R1,1,1,2,rerun_unchanged,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/r1_1/rerun_unchanged,17949,6656,6596,1365
+C100-A100,1,gpt-6.3-astra,nn,R1,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/r1_2/original,17951,6656,7054,1333
+C100-A100,1,gpt-6.3-astra,nn,R1,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/r1_3/original,17949,6656,5463,546
+C100-A100,1,gpt-6.3-astra,nn,A,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/a_0/original,25538,6656,7251,402
+C100-A100,1,gpt-6.3-astra,nn,A,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/a_1/original,25536,6656,8298,839
+C100-A100,1,gpt-6.3-astra,nn,A,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/a_2/original,25536,6656,7283,235
+C100-A100,1,gpt-6.3-astra,nn,A,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/a_3/original,25534,6656,7496,611
+C100-A100,1,gpt-6.3-astra,nn,B,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/b_0/original,24306,6656,7587,785
+C100-A100,1,gpt-6.3-astra,nn,B,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/b_1/original,24304,6656,7437,774
+C100-A100,1,gpt-6.3-astra,nn,B,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/b_2/repair_1,49352,13312,17177,2372
+C100-A100,1,gpt-6.3-astra,nn,B,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/b_3/original,24304,6656,7414,433
+C100-A100,1,gpt-6.3-astra,nn,C,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/c_0/original,24264,6656,7345,350
+C100-A100,1,gpt-6.3-astra,nn,C,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/c_1/original,24262,6656,7144,530
+C100-A100,1,gpt-6.3-astra,nn,C,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/c_2/repair_1,49507,13312,16067,1010
+C100-A100,1,gpt-6.3-astra,nn,C,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/c_3/original,24262,6656,7302,314
+C100-A100,1,gpt-6.3-astra,nn,D,0,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/d_0/original,18290,6656,6321,1025
+C100-A100,1,gpt-6.3-astra,nn,D,1,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/d_1/original,18288,6656,6596,1181
+C100-A100,1,gpt-6.3-astra,nn,D,2,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/d_2/original,18288,6656,7364,1392
+C100-A100,1,gpt-6.3-astra,nn,D,3,1,1,original,NVIDIA A100-SXM4-40GB,,programs/C100-A100/gpt-6.3-astra/nn/d_3/original,18290,6656,5899,859
+C100-A100,1,gpt-6.3-astra,non_nn,R1,0,1,3,repair_2,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/r1_0/repair_2,68202,19968,25060,2767
+C100-A100,1,gpt-6.3-astra,non_nn,R1,1,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/r1_1/repair_1,42455,13312,15539,2139
+C100-A100,1,gpt-6.3-astra,non_nn,R1,2,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/r1_2/repair_1,42436,13312,17213,3673
+C100-A100,1,gpt-6.3-astra,non_nn,R1,3,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/r1_3/repair_1,42129,13312,17354,4294
+C100-A100,1,gpt-6.3-astra,non_nn,A,0,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/a_0/original,26394,6656,10389,1490
+C100-A100,1,gpt-6.3-astra,non_nn,A,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/a_1/original,26392,6656,10372,1466
+C100-A100,1,gpt-6.3-astra,non_nn,A,2,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/a_2/original,26390,6656,11915,2298
+C100-A100,1,gpt-6.3-astra,non_nn,A,3,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/a_3/original,26394,6656,10532,1414
+C100-A100,1,gpt-6.3-astra,non_nn,B,0,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/b_0/original,25162,6656,14464,3909
+C100-A100,1,gpt-6.3-astra,non_nn,B,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/b_1/original,25162,6656,11689,2179
+C100-A100,1,gpt-6.3-astra,non_nn,B,2,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/b_2/original,25164,6656,10365,1661
+C100-A100,1,gpt-6.3-astra,non_nn,B,3,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/b_3/original,25160,6656,12312,2857
+C100-A100,1,gpt-6.3-astra,non_nn,C,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/c_0/repair_1,51933,13312,20893,2735
+C100-A100,1,gpt-6.3-astra,non_nn,C,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/c_1/original,25121,6656,10346,1813
+C100-A100,1,gpt-6.3-astra,non_nn,C,2,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/c_2/original,25117,6656,11136,2606
+C100-A100,1,gpt-6.3-astra,non_nn,C,3,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/c_3/original,25121,6656,12201,2442
+C100-A100,1,gpt-6.3-astra,non_nn,D,0,1,2,repair_1,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/d_0/repair_1,43592,13312,20019,4861
+C100-A100,1,gpt-6.3-astra,non_nn,D,1,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/d_1/original,18359,6656,10606,4540
+C100-A100,1,gpt-6.3-astra,non_nn,D,2,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/d_2/original,18353,6656,11997,3976
+C100-A100,1,gpt-6.3-astra,non_nn,D,3,1,1,original,NVIDIA A100-SXM4-40GB,stacked,programs/C100-A100/gpt-6.3-astra/non_nn/d_3/original,18353,6656,11072,4144
+tabular,1,gpt-6-astra,nn,R1,0,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/nn/r1_0/original,18323,12032,3869,1034
+tabular,1,gpt-6-astra,nn,R1,1,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/nn/r1_1/original,18321,7040,3597,1017
+tabular,1,gpt-6-astra,nn,R1,2,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/nn/r1_2/original,18321,12032,3946,1034
+tabular,1,gpt-6-astra,nn,R1,3,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/nn/r1_3/original,18323,12032,2779,516
+tabular,1,gpt-6-astra,nn,A,0,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/nn/a_0/original,21417,7040,3532,516
+tabular,1,gpt-6-astra,nn,A,1,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/nn/a_1/original,21415,7040,3287,329
+tabular,1,gpt-6-astra,nn,A,2,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/nn/a_2/original,21419,7040,3061,148
+tabular,1,gpt-6-astra,nn,A,3,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/nn/a_3/original,21419,12032,3431,288
+tabular,1,gpt-6-astra,non_nn,R1,0,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/non_nn/r1_0/original,18140,12032,3452,992
+tabular,1,gpt-6-astra,non_nn,R1,1,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/non_nn/r1_1/original,18140,12032,3024,1391
+tabular,1,gpt-6-astra,non_nn,R1,2,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/non_nn/r1_2/original,18140,12032,2620,771
+tabular,1,gpt-6-astra,non_nn,R1,3,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/non_nn/r1_3/original,18140,12032,2867,994
+tabular,1,gpt-6-astra,non_nn,A,0,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/non_nn/a_0/original,20763,12032,4005,942
+tabular,1,gpt-6-astra,non_nn,A,1,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/non_nn/a_1/original,20761,12032,3651,419
+tabular,1,gpt-6-astra,non_nn,A,2,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/non_nn/a_2/original,20765,12032,4052,851
+tabular,1,gpt-6-astra,non_nn,A,3,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6-astra/non_nn/a_3/original,20763,12032,4187,954
+tabular,1,gpt-6.2-astra,nn,R1,0,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/nn/r1_0/original,19800,13440,2580,311
+tabular,1,gpt-6.2-astra,nn,R1,1,1,2,repair_1,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/nn/r1_1/repair_1,41383,26880,4387,217
+tabular,1,gpt-6.2-astra,nn,R1,2,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/nn/r1_2/original,19798,13440,2682,409
+tabular,1,gpt-6.2-astra,nn,R1,3,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/nn/r1_3/original,19792,13440,2114,128
+tabular,1,gpt-6.2-astra,nn,A,0,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/nn/a_0/original,22677,8576,2830,123
+tabular,1,gpt-6.2-astra,nn,A,1,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/nn/a_1/original,22681,13440,2831,47
+tabular,1,gpt-6.2-astra,nn,A,2,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/nn/a_2/original,22681,13440,3229,173
+tabular,1,gpt-6.2-astra,nn,A,3,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/nn/a_3/original,22677,13440,3116,181
+tabular,1,gpt-6.2-astra,non_nn,R1,0,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/non_nn/r1_0/original,19613,13440,2201,261
+tabular,1,gpt-6.2-astra,non_nn,R1,1,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/non_nn/r1_1/original,19615,13440,2659,273
+tabular,1,gpt-6.2-astra,non_nn,R1,2,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/non_nn/r1_2/original,19615,13440,1677,426
+tabular,1,gpt-6.2-astra,non_nn,R1,3,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/non_nn/r1_3/original,19613,13440,2681,390
+tabular,1,gpt-6.2-astra,non_nn,A,0,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/non_nn/a_0/original,22329,13440,4039,1048
+tabular,1,gpt-6.2-astra,non_nn,A,1,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/non_nn/a_1/original,22325,13440,2617,171
+tabular,1,gpt-6.2-astra,non_nn,A,2,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/non_nn/a_2/original,22325,13440,3336,586
+tabular,1,gpt-6.2-astra,non_nn,A,3,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.2-astra/non_nn/a_3/original,22327,13440,3215,358
+tabular,1,gpt-6.3-astra,nn,R1,0,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/nn/r1_0/original,17859,11520,8648,2233
+tabular,1,gpt-6.3-astra,nn,R1,1,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/nn/r1_1/original,17855,6656,8662,1741
+tabular,1,gpt-6.3-astra,nn,R1,2,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/nn/r1_2/original,17857,6656,8411,2245
+tabular,1,gpt-6.3-astra,nn,R1,3,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/nn/r1_3/original,17859,6656,7175,1999
+tabular,1,gpt-6.3-astra,nn,A,0,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/nn/a_0/original,25613,6656,11745,1935
+tabular,1,gpt-6.3-astra,nn,A,1,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/nn/a_1/original,25615,6656,12554,1701
+tabular,1,gpt-6.3-astra,nn,A,2,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/nn/a_2/original,25615,6656,11578,1412
+tabular,1,gpt-6.3-astra,nn,A,3,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/nn/a_3/original,25615,6656,11907,1857
+tabular,1,gpt-6.3-astra,non_nn,R1,0,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/non_nn/r1_0/original,17676,6656,8990,2850
+tabular,1,gpt-6.3-astra,non_nn,R1,1,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/non_nn/r1_1/original,17676,6656,10909,2823
+tabular,1,gpt-6.3-astra,non_nn,R1,2,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/non_nn/r1_2/original,17676,6656,9414,2095
+tabular,1,gpt-6.3-astra,non_nn,R1,3,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/non_nn/r1_3/original,17678,6656,9144,2918
+tabular,1,gpt-6.3-astra,non_nn,A,0,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/non_nn/a_0/original,26595,6656,16223,2021
+tabular,1,gpt-6.3-astra,non_nn,A,1,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/non_nn/a_1/original,26595,6656,17151,1689
+tabular,1,gpt-6.3-astra,non_nn,A,2,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/non_nn/a_2/original,26597,6656,14459,928
+tabular,1,gpt-6.3-astra,non_nn,A,3,1,1,original,A100 80GB SXM,,programs/tabular/search_1/gpt-6.3-astra/non_nn/a_3/original,26599,6656,16011,1498
+tabular,2,gpt-6-astra,nn,R1,0,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/nn/r1_0/original,18321,12032,3621,874
+tabular,2,gpt-6-astra,nn,R1,1,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/nn/r1_1/original,18323,12032,4286,1034
+tabular,2,gpt-6-astra,nn,R1,2,1,2,repair_1,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/nn/r1_2/repair_1,39358,24064,7123,1298
+tabular,2,gpt-6-astra,nn,R1,3,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/nn/r1_3/original,18325,12032,4139,967
+tabular,2,gpt-6-astra,nn,A,0,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/nn/a_0/original,22075,12032,3709,288
+tabular,2,gpt-6-astra,nn,A,1,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/nn/a_1/original,22075,12032,3590,208
+tabular,2,gpt-6-astra,nn,A,2,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/nn/a_2/original,22075,12032,4339,516
+tabular,2,gpt-6-astra,nn,A,3,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/nn/a_3/original,22079,12032,4035,448
+tabular,2,gpt-6-astra,non_nn,R1,0,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/non_nn/r1_0/original,18142,12032,2623,1034
+tabular,2,gpt-6-astra,non_nn,R1,1,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/non_nn/r1_1/original,18142,12032,3570,1034
+tabular,2,gpt-6-astra,non_nn,R1,2,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/non_nn/r1_2/original,18142,12032,3121,1034
+tabular,2,gpt-6-astra,non_nn,R1,3,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/non_nn/r1_3/original,18140,12032,3703,1299
+tabular,2,gpt-6-astra,non_nn,A,0,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/non_nn/a_0/original,21514,12032,4284,516
+tabular,2,gpt-6-astra,non_nn,A,1,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/non_nn/a_1/original,21512,12032,3783,473
+tabular,2,gpt-6-astra,non_nn,A,2,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/non_nn/a_2/original,21514,12032,4612,491
+tabular,2,gpt-6-astra,non_nn,A,3,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6-astra/non_nn/a_3/original,21514,12032,5499,1552
+tabular,2,gpt-6.2-astra,nn,R1,0,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/nn/r1_0/original,19796,13440,2056,92
+tabular,2,gpt-6.2-astra,nn,R1,1,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/nn/r1_1/original,19794,13440,2230,221
+tabular,2,gpt-6.2-astra,nn,R1,2,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/nn/r1_2/original,19796,13440,2138,182
+tabular,2,gpt-6.2-astra,nn,R1,3,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/nn/r1_3/original,19796,13440,2324,225
+tabular,2,gpt-6.2-astra,nn,A,0,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/nn/a_0/original,22730,13440,3121,81
+tabular,2,gpt-6.2-astra,nn,A,1,1,2,repair_1,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/nn/a_1/repair_1,45330,22016,6051,57
+tabular,2,gpt-6.2-astra,nn,A,2,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/nn/a_2/original,22734,13440,3007,73
+tabular,2,gpt-6.2-astra,nn,A,3,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/nn/a_3/original,22730,13440,3043,72
+tabular,2,gpt-6.2-astra,non_nn,R1,0,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/non_nn/r1_0/original,19613,13440,1871,465
+tabular,2,gpt-6.2-astra,non_nn,R1,1,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/non_nn/r1_1/original,19613,13440,1898,204
+tabular,2,gpt-6.2-astra,non_nn,R1,2,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/non_nn/r1_2/original,19615,13440,1424,264
+tabular,2,gpt-6.2-astra,non_nn,R1,3,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/non_nn/r1_3/original,19619,13440,1909,514
+tabular,2,gpt-6.2-astra,non_nn,A,0,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/non_nn/a_0/original,21846,13440,2285,177
+tabular,2,gpt-6.2-astra,non_nn,A,1,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/non_nn/a_1/original,21846,13440,2149,89
+tabular,2,gpt-6.2-astra,non_nn,A,2,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/non_nn/a_2/original,21844,13440,2751,707
+tabular,2,gpt-6.2-astra,non_nn,A,3,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.2-astra/non_nn/a_3/original,21846,13440,3380,659
+tabular,2,gpt-6.3-astra,nn,R1,0,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/nn/r1_0/original,17857,6656,8844,2239
+tabular,2,gpt-6.3-astra,nn,R1,1,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/nn/r1_1/original,17855,6656,8400,2086
+tabular,2,gpt-6.3-astra,nn,R1,2,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/nn/r1_2/original,17855,6656,10994,2001
+tabular,2,gpt-6.3-astra,nn,R1,3,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/nn/r1_3/original,17857,6656,9523,2549
+tabular,2,gpt-6.3-astra,nn,A,0,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/nn/a_0/original,25663,6656,10824,1430
+tabular,2,gpt-6.3-astra,nn,A,1,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/nn/a_1/original,25663,6656,11615,1625
+tabular,2,gpt-6.3-astra,nn,A,2,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/nn/a_2/original,25661,6656,10447,1272
+tabular,2,gpt-6.3-astra,nn,A,3,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/nn/a_3/original,25659,6656,12286,1163
+tabular,2,gpt-6.3-astra,non_nn,R1,0,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/non_nn/r1_0/original,17676,11520,8477,2460
+tabular,2,gpt-6.3-astra,non_nn,R1,1,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/non_nn/r1_1/original,17674,6656,7849,2254
+tabular,2,gpt-6.3-astra,non_nn,R1,2,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/non_nn/r1_2/original,17678,6656,9383,2208
+tabular,2,gpt-6.3-astra,non_nn,R1,3,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/non_nn/r1_3/original,17678,6656,9222,2765
+tabular,2,gpt-6.3-astra,non_nn,A,0,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/non_nn/a_0/original,24969,6656,13583,1672
+tabular,2,gpt-6.3-astra,non_nn,A,1,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/non_nn/a_1/original,24969,6656,13328,1677
+tabular,2,gpt-6.3-astra,non_nn,A,2,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/non_nn/a_2/original,24969,6656,10957,1120
+tabular,2,gpt-6.3-astra,non_nn,A,3,1,1,original,A100 40GB PCIe,,programs/tabular/search_2/gpt-6.3-astra/non_nn/a_3/original,24969,6656,12408,1668
+tabular,3,gpt-6-astra,nn,R1,0,1,2,repair_1,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/nn/r1_0/repair_1,39001,14080,6215,1115
+tabular,3,gpt-6-astra,nn,R1,1,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/nn/r1_1/original,18325,12032,3782,928
+tabular,3,gpt-6-astra,nn,R1,2,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/nn/r1_2/original,18319,12032,2787,516
+tabular,3,gpt-6-astra,nn,R1,3,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/nn/r1_3/original,18319,12032,3133,877
+tabular,3,gpt-6-astra,nn,A,0,1,4,repair_3,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/nn/a_0/repair_3,85908,43136,14076,979
+tabular,3,gpt-6-astra,nn,A,1,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/nn/a_1/original,21428,12032,3456,468
+tabular,3,gpt-6-astra,nn,A,2,1,2,repair_1,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/nn/a_2/repair_1,42573,24064,7229,1198
+tabular,3,gpt-6-astra,nn,A,3,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/nn/a_3/original,21430,12032,3346,516
+tabular,3,gpt-6-astra,non_nn,R1,0,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/non_nn/r1_0/original,18138,12032,2387,516
+tabular,3,gpt-6-astra,non_nn,R1,1,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/non_nn/r1_1/original,18140,12032,2108,834
+tabular,3,gpt-6-astra,non_nn,R1,2,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/non_nn/r1_2/original,18142,12032,2960,913
+tabular,3,gpt-6-astra,non_nn,R1,3,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/non_nn/r1_3/original,18142,12032,3080,1034
+tabular,3,gpt-6-astra,non_nn,A,0,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/non_nn/a_0/original,21025,12032,3482,516
+tabular,3,gpt-6-astra,non_nn,A,1,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/non_nn/a_1/original,21023,12032,6073,1811
+tabular,3,gpt-6-astra,non_nn,A,2,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/non_nn/a_2/original,21021,12032,4174,724
+tabular,3,gpt-6-astra,non_nn,A,3,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6-astra/non_nn/a_3/original,21025,12032,3849,982
+tabular,3,gpt-6.2-astra,nn,R1,0,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/nn/r1_0/original,19794,13440,2465,215
+tabular,3,gpt-6.2-astra,nn,R1,1,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/nn/r1_1/original,19794,13440,1968,133
+tabular,3,gpt-6.2-astra,nn,R1,2,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/nn/r1_2/original,19798,13440,2150,173
+tabular,3,gpt-6.2-astra,nn,R1,3,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/nn/r1_3/original,19796,13440,2286,350
+tabular,3,gpt-6.2-astra,nn,A,0,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/nn/a_0/original,22880,13440,3307,118
+tabular,3,gpt-6.2-astra,nn,A,1,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/nn/a_1/original,22880,8576,3433,114
+tabular,3,gpt-6.2-astra,nn,A,2,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/nn/a_2/original,22880,13440,3672,283
+tabular,3,gpt-6.2-astra,nn,A,3,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/nn/a_3/original,22882,13440,3194,141
+tabular,3,gpt-6.2-astra,non_nn,R1,0,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/non_nn/r1_0/original,19613,13440,3182,491
+tabular,3,gpt-6.2-astra,non_nn,R1,1,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/non_nn/r1_1/original,19613,13440,1572,162
+tabular,3,gpt-6.2-astra,non_nn,R1,2,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/non_nn/r1_2/original,19617,13440,1924,257
+tabular,3,gpt-6.2-astra,non_nn,R1,3,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/non_nn/r1_3/original,19617,13440,2114,494
+tabular,3,gpt-6.2-astra,non_nn,A,0,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/non_nn/a_0/original,22069,13440,2808,210
+tabular,3,gpt-6.2-astra,non_nn,A,1,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/non_nn/a_1/original,22069,13440,1980,133
+tabular,3,gpt-6.2-astra,non_nn,A,2,1,2,repair_1,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/non_nn/a_2/repair_1,44343,26880,5938,611
+tabular,3,gpt-6.2-astra,non_nn,A,3,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.2-astra/non_nn/a_3/original,22073,13440,3074,286
+tabular,3,gpt-6.3-astra,nn,R1,0,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/nn/r1_0/original,17859,6656,9775,2265
+tabular,3,gpt-6.3-astra,nn,R1,1,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/nn/r1_1/original,17859,6656,7491,801
+tabular,3,gpt-6.3-astra,nn,R1,2,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/nn/r1_2/original,17857,6656,7247,1531
+tabular,3,gpt-6.3-astra,nn,R1,3,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/nn/r1_3/original,17857,6656,9035,2095
+tabular,3,gpt-6.3-astra,nn,A,0,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/nn/a_0/original,25384,6656,11627,1059
+tabular,3,gpt-6.3-astra,nn,A,1,1,2,repair_1,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/nn/a_1/repair_1,53842,13312,24436,2858
+tabular,3,gpt-6.3-astra,nn,A,2,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/nn/a_2/original,25384,6656,11569,1150
+tabular,3,gpt-6.3-astra,nn,A,3,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/nn/a_3/original,25384,6656,10872,690
+tabular,3,gpt-6.3-astra,non_nn,R1,0,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/non_nn/r1_0/original,17680,6656,5994,1775
+tabular,3,gpt-6.3-astra,non_nn,R1,1,1,2,repair_1,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/non_nn/r1_1/repair_1,40804,18176,13778,2804
+tabular,3,gpt-6.3-astra,non_nn,R1,2,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/non_nn/r1_2/original,17672,6656,8173,2016
+tabular,3,gpt-6.3-astra,non_nn,R1,3,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/non_nn/r1_3/original,17680,6656,10574,3109
+tabular,3,gpt-6.3-astra,non_nn,A,0,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/non_nn/a_0/original,25969,11520,15255,1984
+tabular,3,gpt-6.3-astra,non_nn,A,1,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/non_nn/a_1/original,25971,6656,13472,919
+tabular,3,gpt-6.3-astra,non_nn,A,2,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/non_nn/a_2/original,25973,6656,13315,1122
+tabular,3,gpt-6.3-astra,non_nn,A,3,1,1,original,A100 40GB SXM,,programs/tabular/search_3/gpt-6.3-astra/non_nn/a_3/original,25971,6656,15607,2113
+text,1,gpt-6-astra,nn,R1,0,1,2,repair_1,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/nn/r1_0/repair_1,39271,24064,6529,1339
+text,1,gpt-6-astra,nn,R1,1,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/nn/r1_1/original,18547,12032,4685,1980
+text,1,gpt-6-astra,nn,R1,2,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/nn/r1_2/original,18549,12032,5424,1552
+text,1,gpt-6-astra,nn,R1,3,1,2,repair_1,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/nn/r1_3/repair_1,38893,24064,6230,1792
+text,1,gpt-6-astra,nn,A,0,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/nn/a_0/original,23058,12032,4861,421
+text,1,gpt-6-astra,nn,A,1,1,2,repair_1,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/nn/a_1/repair_1,45781,24064,9729,571
+text,1,gpt-6-astra,nn,A,2,1,2,repair_1,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/nn/a_2/repair_1,45175,24064,8554,590
+text,1,gpt-6-astra,nn,A,3,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/nn/a_3/original,23058,12032,5077,758
+text,1,gpt-6-astra,non_nn,R1,0,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/non_nn/r1_0/original,18172,12032,2146,848
+text,1,gpt-6-astra,non_nn,R1,1,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/non_nn/r1_1/original,18170,12032,1683,516
+text,1,gpt-6-astra,non_nn,R1,2,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/non_nn/r1_2/original,18170,12032,1859,516
+text,1,gpt-6-astra,non_nn,R1,3,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/non_nn/r1_3/original,18168,12032,1832,744
+text,1,gpt-6-astra,non_nn,A,0,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/non_nn/a_0/original,20105,12032,2090,339
+text,1,gpt-6-astra,non_nn,A,1,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/non_nn/a_1/original,20107,12032,1623,254
+text,1,gpt-6-astra,non_nn,A,2,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/non_nn/a_2/original,20107,12032,2015,285
+text,1,gpt-6-astra,non_nn,A,3,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6-astra/non_nn/a_3/original,20107,12032,2726,516
+text,1,gpt-6.2-astra,nn,R1,0,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/nn/r1_0/original,20020,13440,3620,674
+text,1,gpt-6.2-astra,nn,R1,1,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/nn/r1_1/original,20022,13440,3023,296
+text,1,gpt-6.2-astra,nn,R1,2,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/nn/r1_2/original,20018,13440,3862,649
+text,1,gpt-6.2-astra,nn,R1,3,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/nn/r1_3/original,20022,13440,3336,399
+text,1,gpt-6.2-astra,nn,A,0,1,2,repair_1,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/nn/a_0/repair_1,47433,26880,9060,586
+text,1,gpt-6.2-astra,nn,A,1,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/nn/a_1/original,23598,13440,4851,339
+text,1,gpt-6.2-astra,nn,A,2,1,2,repair_1,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/nn/a_2/repair_1,47070,26880,8009,261
+text,1,gpt-6.2-astra,nn,A,3,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/nn/a_3/original,23596,13440,4221,241
+text,1,gpt-6.2-astra,non_nn,R1,0,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/non_nn/r1_0/original,19643,13440,2490,672
+text,1,gpt-6.2-astra,non_nn,R1,1,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/non_nn/r1_1/original,19645,13440,2711,676
+text,1,gpt-6.2-astra,non_nn,R1,2,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/non_nn/r1_2/original,19643,13440,2644,707
+text,1,gpt-6.2-astra,non_nn,R1,3,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/non_nn/r1_3/original,19641,13440,1728,225
+text,1,gpt-6.2-astra,non_nn,A,0,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/non_nn/a_0/original,22332,13440,3204,329
+text,1,gpt-6.2-astra,non_nn,A,1,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/non_nn/a_1/original,22332,13440,2940,178
+text,1,gpt-6.2-astra,non_nn,A,2,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/non_nn/a_2/original,22330,13440,2437,103
+text,1,gpt-6.2-astra,non_nn,A,3,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.2-astra/non_nn/a_3/original,22334,13440,2697,204
+text,1,gpt-6.3-astra,nn,R1,0,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/nn/r1_0/original,18083,6656,7443,1944
+text,1,gpt-6.3-astra,nn,R1,1,1,2,repair_1,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/nn/r1_1/repair_1,43271,13312,17064,1928
+text,1,gpt-6.3-astra,nn,R1,2,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/nn/r1_2/original,18081,6656,9596,3017
+text,1,gpt-6.3-astra,nn,R1,3,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/nn/r1_3/original,18081,11520,10949,2534
+text,1,gpt-6.3-astra,nn,A,0,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/nn/a_0/original,25310,6656,12988,1537
+text,1,gpt-6.3-astra,nn,A,1,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/nn/a_1/original,25310,11520,11994,1248
+text,1,gpt-6.3-astra,nn,A,2,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/nn/a_2/original,25310,6656,12418,1846
+text,1,gpt-6.3-astra,nn,A,3,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/nn/a_3/original,25310,6656,11066,986
+text,1,gpt-6.3-astra,non_nn,R1,0,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/non_nn/r1_0/original,17704,11520,11221,6030
+text,1,gpt-6.3-astra,non_nn,R1,1,1,2,repair_1,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/non_nn/r1_1/repair_1,40396,13312,12978,2858
+text,1,gpt-6.3-astra,non_nn,R1,2,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/non_nn/r1_2/original,17704,6656,6555,2379
+text,1,gpt-6.3-astra,non_nn,R1,3,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/non_nn/r1_3/original,17704,6656,6600,2908
+text,1,gpt-6.3-astra,non_nn,A,0,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/non_nn/a_0/original,23542,6656,10110,2086
+text,1,gpt-6.3-astra,non_nn,A,1,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/non_nn/a_1/original,23544,6656,12257,2199
+text,1,gpt-6.3-astra,non_nn,A,2,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/non_nn/a_2/original,23540,6656,10317,1302
+text,1,gpt-6.3-astra,non_nn,A,3,1,1,original,A100 80GB SXM,,programs/text/search_1/gpt-6.3-astra/non_nn/a_3/original,23544,11520,10551,2253
+text,2,gpt-6-astra,nn,R1,0,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/nn/r1_0/original,18549,12032,3421,1034
+text,2,gpt-6-astra,nn,R1,1,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/nn/r1_1/original,18549,12032,4238,857
+text,2,gpt-6-astra,nn,R1,2,1,2,repair_1,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/nn/r1_2/repair_1,40014,24064,8800,2108
+text,2,gpt-6-astra,nn,R1,3,1,2,repair_1,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/nn/r1_3/repair_1,39302,24064,6395,1139
+text,2,gpt-6-astra,nn,A,0,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/nn/a_0/original,21589,12032,3604,431
+text,2,gpt-6-astra,nn,A,1,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/nn/a_1/original,21587,12032,3738,516
+text,2,gpt-6-astra,nn,A,2,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/nn/a_2/original,21581,12032,4065,790
+text,2,gpt-6-astra,nn,A,3,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/nn/a_3/original,21581,12032,3397,393
+text,2,gpt-6-astra,non_nn,R1,0,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/non_nn/r1_0/original,18168,12032,2722,997
+text,2,gpt-6-astra,non_nn,R1,1,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/non_nn/r1_1/original,18168,12032,1741,516
+text,2,gpt-6-astra,non_nn,R1,2,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/non_nn/r1_2/original,18170,12032,1419,454
+text,2,gpt-6-astra,non_nn,R1,3,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/non_nn/r1_3/original,18172,12032,2425,925
+text,2,gpt-6-astra,non_nn,A,0,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/non_nn/a_0/original,20310,12032,2687,422
+text,2,gpt-6-astra,non_nn,A,1,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/non_nn/a_1/original,20312,12032,3345,820
+text,2,gpt-6-astra,non_nn,A,2,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/non_nn/a_2/original,20314,12032,3255,462
+text,2,gpt-6-astra,non_nn,A,3,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6-astra/non_nn/a_3/original,20312,12032,2653,387
+text,2,gpt-6.2-astra,nn,R1,0,1,2,repair_1,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/nn/r1_0/repair_1,42529,26880,6676,836
+text,2,gpt-6.2-astra,nn,R1,1,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/nn/r1_1/original,20020,13440,3372,351
+text,2,gpt-6.2-astra,nn,R1,2,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/nn/r1_2/original,20020,13440,3145,445
+text,2,gpt-6.2-astra,nn,R1,3,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/nn/r1_3/original,20020,13440,3471,516
+text,2,gpt-6.2-astra,nn,A,0,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/nn/a_0/original,23687,13440,4377,141
+text,2,gpt-6.2-astra,nn,A,1,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/nn/a_1/original,23685,13440,3800,137
+text,2,gpt-6.2-astra,nn,A,2,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/nn/a_2/original,23685,8576,3971,157
+text,2,gpt-6.2-astra,nn,A,3,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/nn/a_3/original,23685,13440,4348,183
+text,2,gpt-6.2-astra,non_nn,R1,0,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/non_nn/r1_0/original,19645,13440,1699,480
+text,2,gpt-6.2-astra,non_nn,R1,1,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/non_nn/r1_1/original,19645,13440,2006,445
+text,2,gpt-6.2-astra,non_nn,R1,2,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/non_nn/r1_2/original,19643,13440,1397,257
+text,2,gpt-6.2-astra,non_nn,R1,3,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/non_nn/r1_3/original,19643,13440,2096,436
+text,2,gpt-6.2-astra,non_nn,A,0,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/non_nn/a_0/original,21940,13440,2430,127
+text,2,gpt-6.2-astra,non_nn,A,1,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/non_nn/a_1/original,21940,13440,3163,968
+text,2,gpt-6.2-astra,non_nn,A,2,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/non_nn/a_2/original,21942,13440,2589,309
+text,2,gpt-6.2-astra,non_nn,A,3,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.2-astra/non_nn/a_3/original,21942,13440,2743,608
+text,2,gpt-6.3-astra,nn,R1,0,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/nn/r1_0/original,18083,6656,11982,3101
+text,2,gpt-6.3-astra,nn,R1,1,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/nn/r1_1/original,18083,6656,8834,2002
+text,2,gpt-6.3-astra,nn,R1,2,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/nn/r1_2/original,18083,6656,7979,2133
+text,2,gpt-6.3-astra,nn,R1,3,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/nn/r1_3/original,18081,11520,10371,2343
+text,2,gpt-6.3-astra,nn,A,0,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/nn/a_0/original,27607,6656,12886,1153
+text,2,gpt-6.3-astra,nn,A,1,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/nn/a_1/original,27607,6656,13139,1244
+text,2,gpt-6.3-astra,nn,A,2,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/nn/a_2/original,27607,6656,14266,1620
+text,2,gpt-6.3-astra,nn,A,3,1,2,repair_1,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/nn/a_3/repair_1,59317,13312,30104,1970
+text,2,gpt-6.3-astra,non_nn,R1,0,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/non_nn/r1_0/original,17704,11520,6790,2999
+text,2,gpt-6.3-astra,non_nn,R1,1,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/non_nn/r1_1/original,17700,11520,5897,2490
+text,2,gpt-6.3-astra,non_nn,R1,2,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/non_nn/r1_2/original,17702,11520,5959,3037
+text,2,gpt-6.3-astra,non_nn,R1,3,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/non_nn/r1_3/original,17702,6656,8388,3430
+text,2,gpt-6.3-astra,non_nn,A,0,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/non_nn/a_0/original,21265,6656,8342,1191
+text,2,gpt-6.3-astra,non_nn,A,1,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/non_nn/a_1/original,21265,6656,8589,1662
+text,2,gpt-6.3-astra,non_nn,A,2,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/non_nn/a_2/original,21261,6656,7417,1168
+text,2,gpt-6.3-astra,non_nn,A,3,1,1,original,A100 40GB SXM,,programs/text/search_2/gpt-6.3-astra/non_nn/a_3/original,21261,6656,9269,2102
+text,3,gpt-6-astra,nn,R1,0,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/nn/r1_0/original,18551,12032,3634,1034
+text,3,gpt-6-astra,nn,R1,1,1,2,repair_1,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/nn/r1_1/repair_1,39619,24064,7535,1649
+text,3,gpt-6-astra,nn,R1,2,1,3,repair_2,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/nn/r1_2/repair_2,60168,36096,9980,1876
+text,3,gpt-6-astra,nn,R1,3,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/nn/r1_3/original,18547,12032,3351,1034
+text,3,gpt-6-astra,nn,A,0,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/nn/a_0/original,22135,12032,3804,516
+text,3,gpt-6-astra,nn,A,1,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/nn/a_1/original,22139,12032,4121,891
+text,3,gpt-6-astra,nn,A,2,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/nn/a_2/original,22135,12032,4192,516
+text,3,gpt-6-astra,nn,A,3,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/nn/a_3/original,22139,12032,4015,809
+text,3,gpt-6-astra,non_nn,R1,0,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/non_nn/r1_0/original,18168,12032,2122,1009
+text,3,gpt-6-astra,non_nn,R1,1,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/non_nn/r1_1/original,18168,12032,1760,692
+text,3,gpt-6-astra,non_nn,R1,2,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/non_nn/r1_2/original,18168,12032,1949,718
+text,3,gpt-6-astra,non_nn,R1,3,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/non_nn/r1_3/original,18168,12032,1452,516
+text,3,gpt-6-astra,non_nn,A,0,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/non_nn/a_0/original,19894,12032,1394,203
+text,3,gpt-6-astra,non_nn,A,1,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/non_nn/a_1/original,19894,7040,2129,414
+text,3,gpt-6-astra,non_nn,A,2,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/non_nn/a_2/original,19890,12032,1669,247
+text,3,gpt-6-astra,non_nn,A,3,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6-astra/non_nn/a_3/original,19890,12032,1860,325
+text,3,gpt-6.2-astra,nn,R1,0,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/nn/r1_0/original,20024,13440,2982,345
+text,3,gpt-6.2-astra,nn,R1,1,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/nn/r1_1/original,20024,13440,3358,598
+text,3,gpt-6.2-astra,nn,R1,2,1,2,repair_1,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/nn/r1_2/repair_1,42387,26880,6137,603
+text,3,gpt-6.2-astra,nn,R1,3,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/nn/r1_3/original,20020,13440,3761,713
+text,3,gpt-6.2-astra,nn,A,0,1,2,repair_1,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/nn/a_0/repair_1,47070,26880,8923,869
+text,3,gpt-6.2-astra,nn,A,1,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/nn/a_1/original,23441,13440,3819,143
+text,3,gpt-6.2-astra,nn,A,2,1,2,repair_1,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/nn/a_2/repair_1,46823,26880,8232,658
+text,3,gpt-6.2-astra,nn,A,3,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/nn/a_3/original,23435,13440,3913,339
+text,3,gpt-6.2-astra,non_nn,R1,0,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/non_nn/r1_0/original,19641,13440,1355,263
+text,3,gpt-6.2-astra,non_nn,R1,1,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/non_nn/r1_1/original,19643,13440,2337,422
+text,3,gpt-6.2-astra,non_nn,R1,2,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/non_nn/r1_2/original,19643,13440,2467,392
+text,3,gpt-6.2-astra,non_nn,R1,3,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/non_nn/r1_3/original,19641,13440,1192,223
+text,3,gpt-6.2-astra,non_nn,A,0,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/non_nn/a_0/original,22210,13440,2289,86
+text,3,gpt-6.2-astra,non_nn,A,1,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/non_nn/a_1/original,22212,13440,2887,602
+text,3,gpt-6.2-astra,non_nn,A,2,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/non_nn/a_2/original,22208,13440,2298,235
+text,3,gpt-6.2-astra,non_nn,A,3,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.2-astra/non_nn/a_3/original,22210,8576,2433,137
+text,3,gpt-6.3-astra,nn,R1,0,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/nn/r1_0/original,18081,6656,10244,2974
+text,3,gpt-6.3-astra,nn,R1,1,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/nn/r1_1/original,18085,6656,8973,1980
+text,3,gpt-6.3-astra,nn,R1,2,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/nn/r1_2/original,18083,6656,9835,2047
+text,3,gpt-6.3-astra,nn,R1,3,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/nn/r1_3/original,18085,6656,9934,2265
+text,3,gpt-6.3-astra,nn,A,0,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/nn/a_0/original,26001,6656,14241,1598
+text,3,gpt-6.3-astra,nn,A,1,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/nn/a_1/original,25999,6656,13280,1529
+text,3,gpt-6.3-astra,nn,A,2,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/nn/a_2/original,26001,6656,12225,1275
+text,3,gpt-6.3-astra,nn,A,3,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/nn/a_3/original,26005,6656,12104,1459
+text,3,gpt-6.3-astra,non_nn,R1,0,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/non_nn/r1_0/original,17706,6656,10902,5422
+text,3,gpt-6.3-astra,non_nn,R1,1,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/non_nn/r1_1/original,17702,11520,8166,2479
+text,3,gpt-6.3-astra,non_nn,R1,2,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/non_nn/r1_2/original,17702,6656,8610,4245
+text,3,gpt-6.3-astra,non_nn,R1,3,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/non_nn/r1_3/original,17702,6656,9302,4606
+text,3,gpt-6.3-astra,non_nn,A,0,1,2,repair_1,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/non_nn/a_0/repair_1,52008,13312,22467,1865
+text,3,gpt-6.3-astra,non_nn,A,1,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/non_nn/a_1/original,24044,6656,13812,2644
+text,3,gpt-6.3-astra,non_nn,A,2,1,1,original,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/non_nn/a_2/original,24046,6656,13206,2494
+text,3,gpt-6.3-astra,non_nn,A,3,1,2,repair_1,A100 40GB SXM,,programs/text/search_3/gpt-6.3-astra/non_nn/a_3/repair_1,52426,13312,23261,1918
+speech,1,gpt-6-astra,nn,R1,0,1,2,repair_1,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/nn/r1_0/repair_1,41120,24064,8525,1242
+speech,1,gpt-6-astra,nn,R1,1,1,2,repair_1,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/nn/r1_1/repair_1,41089,24064,8379,1158
+speech,1,gpt-6-astra,nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/nn/r1_2/original,19346,12032,4525,1034
+speech,1,gpt-6-astra,nn,R1,3,1,2,repair_1,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/nn/r1_3/repair_1,41144,24064,8826,1510
+speech,1,gpt-6-astra,nn,A,0,1,2,repair_1,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/nn/a_0/repair_1,46355,24064,8474,750
+speech,1,gpt-6-astra,nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/nn/a_1/original,24329,12032,4202,241
+speech,1,gpt-6-astra,nn,A,2,1,2,repair_1,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/nn/a_2/repair_1,46442,24064,8658,770
+speech,1,gpt-6-astra,nn,A,3,1,2,repair_1,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/nn/a_3/repair_1,46576,24064,8628,383
+speech,1,gpt-6-astra,non_nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/non_nn/r1_0/original,19409,12032,5053,1034
+speech,1,gpt-6-astra,non_nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/non_nn/r1_1/original,19411,12032,5462,1707
+speech,1,gpt-6-astra,non_nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/non_nn/r1_2/original,19407,12032,8455,3624
+speech,1,gpt-6-astra,non_nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/non_nn/r1_3/original,19409,12032,4591,1034
+speech,1,gpt-6-astra,non_nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/non_nn/a_0/original,24798,12032,4890,394
+speech,1,gpt-6-astra,non_nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/non_nn/a_1/original,24798,12032,6551,1441
+speech,1,gpt-6-astra,non_nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/non_nn/a_2/original,24798,12032,5425,840
+speech,1,gpt-6-astra,non_nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6-astra/non_nn/a_3/original,24800,12032,6586,1552
+speech,1,gpt-6.2-astra,nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/nn/r1_0/original,20819,13440,2530,170
+speech,1,gpt-6.2-astra,nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/nn/r1_1/original,20825,13440,2527,129
+speech,1,gpt-6.2-astra,nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/nn/r1_2/original,20819,13440,2952,210
+speech,1,gpt-6.2-astra,nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/nn/r1_3/original,20819,13440,2674,154
+speech,1,gpt-6.2-astra,nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/nn/a_0/original,24918,13440,2951,83
+speech,1,gpt-6.2-astra,nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/nn/a_1/original,24914,13440,3118,60
+speech,1,gpt-6.2-astra,nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/nn/a_2/original,24918,13440,3064,123
+speech,1,gpt-6.2-astra,nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/nn/a_3/original,24918,13440,3290,46
+speech,1,gpt-6.2-astra,non_nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/non_nn/r1_0/original,20882,13440,3233,183
+speech,1,gpt-6.2-astra,non_nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/non_nn/r1_1/original,20884,13440,3453,443
+speech,1,gpt-6.2-astra,non_nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/non_nn/r1_2/original,20878,13440,3408,267
+speech,1,gpt-6.2-astra,non_nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/non_nn/r1_3/original,20882,13440,3888,678
+speech,1,gpt-6.2-astra,non_nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/non_nn/a_0/original,25467,13440,3777,400
+speech,1,gpt-6.2-astra,non_nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/non_nn/a_1/original,25465,13440,3742,128
+speech,1,gpt-6.2-astra,non_nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/non_nn/a_2/original,25469,13440,3829,87
+speech,1,gpt-6.2-astra,non_nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.2-astra/non_nn/a_3/original,25465,13440,3889,269
+speech,1,gpt-6.3-astra,nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/nn/r1_0/original,18882,11520,6323,843
+speech,1,gpt-6.3-astra,nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/nn/r1_1/original,18880,6656,7639,1377
+speech,1,gpt-6.3-astra,nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/nn/r1_2/original,18880,6656,6970,1038
+speech,1,gpt-6.3-astra,nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/nn/r1_3/original,18886,6656,6967,789
+speech,1,gpt-6.3-astra,nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/nn/a_0/original,25707,6656,8122,691
+speech,1,gpt-6.3-astra,nn,A,1,1,2,repair_1,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/nn/a_1/repair_1,50630,13312,14964,456
+speech,1,gpt-6.3-astra,nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/nn/a_2/original,25707,6656,8598,746
+speech,1,gpt-6.3-astra,nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/nn/a_3/original,25711,6656,8558,633
+speech,1,gpt-6.3-astra,non_nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/non_nn/r1_0/original,18941,6656,10421,3371
+speech,1,gpt-6.3-astra,non_nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/non_nn/r1_1/original,18945,11520,12154,5179
+speech,1,gpt-6.3-astra,non_nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/non_nn/r1_2/original,18939,6656,11842,3436
+speech,1,gpt-6.3-astra,non_nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/non_nn/r1_3/original,18943,11520,11776,5420
+speech,1,gpt-6.3-astra,non_nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/non_nn/a_0/original,27355,6656,11816,1419
+speech,1,gpt-6.3-astra,non_nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/non_nn/a_1/original,27355,6656,11599,1284
+speech,1,gpt-6.3-astra,non_nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/non_nn/a_2/original,27361,3072,14161,2940
+speech,1,gpt-6.3-astra,non_nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_1/gpt-6.3-astra/non_nn/a_3/original,27357,6656,12528,2468
+speech,2,gpt-6-astra,nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/nn/r1_0/original,19346,12032,4871,1552
+speech,2,gpt-6-astra,nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/nn/r1_1/original,19344,12032,4933,986
+speech,2,gpt-6-astra,nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/nn/r1_2/original,19350,12032,4024,906
+speech,2,gpt-6-astra,nn,R1,3,1,4,repair_3,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/nn/r1_3/repair_3,83371,48128,13449,1022
+speech,2,gpt-6-astra,nn,A,0,1,2,repair_1,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/nn/a_0/repair_1,47063,24064,10568,2030
+speech,2,gpt-6-astra,nn,A,1,1,2,repair_1,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/nn/a_1/repair_1,47552,24064,11020,1488
+speech,2,gpt-6-astra,nn,A,2,1,2,repair_1,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/nn/a_2/repair_1,47218,24064,10393,1479
+speech,2,gpt-6-astra,nn,A,3,1,3,repair_2,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/nn/a_3/repair_2,68788,36096,13090,1273
+speech,2,gpt-6-astra,non_nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/non_nn/r1_0/original,19411,12032,8475,3624
+speech,2,gpt-6-astra,non_nn,R1,1,1,2,repair_1,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/non_nn/r1_1/repair_1,41890,24064,11210,2626
+speech,2,gpt-6-astra,non_nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/non_nn/r1_2/original,19409,12032,8949,3675
+speech,2,gpt-6-astra,non_nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/non_nn/r1_3/original,19409,12032,8390,3106
+speech,2,gpt-6-astra,non_nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/non_nn/a_0/original,25626,12032,6381,981
+speech,2,gpt-6-astra,non_nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/non_nn/a_1/original,25628,12032,6872,1453
+speech,2,gpt-6-astra,non_nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/non_nn/a_2/original,25626,12032,5755,684
+speech,2,gpt-6-astra,non_nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6-astra/non_nn/a_3/original,25626,12032,5687,480
+speech,2,gpt-6.2-astra,nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/nn/r1_0/original,20825,13440,2395,46
+speech,2,gpt-6.2-astra,nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/nn/r1_1/original,20821,13440,2491,86
+speech,2,gpt-6.2-astra,nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/nn/r1_2/original,20821,13440,2625,199
+speech,2,gpt-6.2-astra,nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/nn/r1_3/original,20821,13440,2414,88
+speech,2,gpt-6.2-astra,nn,A,0,1,2,repair_1,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/nn/a_0/repair_1,46942,26880,5895,333
+speech,2,gpt-6.2-astra,nn,A,1,1,2,repair_1,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/nn/a_1/repair_1,46978,26880,5835,261
+speech,2,gpt-6.2-astra,nn,A,2,1,2,repair_1,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/nn/a_2/repair_1,46990,26880,5868,263
+speech,2,gpt-6.2-astra,nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/nn/a_3/original,24578,13440,2860,33
+speech,2,gpt-6.2-astra,non_nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/non_nn/r1_0/original,20884,13440,4460,835
+speech,2,gpt-6.2-astra,non_nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/non_nn/r1_1/original,20880,13440,3483,304
+speech,2,gpt-6.2-astra,non_nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/non_nn/r1_2/original,20880,13440,4221,498
+speech,2,gpt-6.2-astra,non_nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/non_nn/r1_3/original,20880,13440,3415,374
+speech,2,gpt-6.2-astra,non_nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/non_nn/a_0/original,25873,13440,4457,338
+speech,2,gpt-6.2-astra,non_nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/non_nn/a_1/original,25881,13440,3809,156
+speech,2,gpt-6.2-astra,non_nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/non_nn/a_2/original,25873,13440,4134,301
+speech,2,gpt-6.2-astra,non_nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.2-astra/non_nn/a_3/original,25875,13440,4259,190
+speech,2,gpt-6.3-astra,nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/nn/r1_0/original,18884,6656,6293,1293
+speech,2,gpt-6.3-astra,nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/nn/r1_1/original,18884,11520,7408,1285
+speech,2,gpt-6.3-astra,nn,R1,2,1,2,repair_1,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/nn/r1_2/repair_1,41534,13312,11058,1280
+speech,2,gpt-6.3-astra,nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/nn/r1_3/original,18882,6656,7746,1436
+speech,2,gpt-6.3-astra,nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/nn/a_0/original,26536,6656,8444,674
+speech,2,gpt-6.3-astra,nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/nn/a_1/original,26536,6656,8648,423
+speech,2,gpt-6.3-astra,nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/nn/a_2/original,26534,6656,9283,994
+speech,2,gpt-6.3-astra,nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/nn/a_3/original,26538,6656,8895,534
+speech,2,gpt-6.3-astra,non_nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/non_nn/r1_0/original,18941,6656,9793,3099
+speech,2,gpt-6.3-astra,non_nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/non_nn/r1_1/original,18943,6656,13461,5322
+speech,2,gpt-6.3-astra,non_nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/non_nn/r1_2/original,18943,6656,10697,3515
+speech,2,gpt-6.3-astra,non_nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/non_nn/r1_3/original,18943,6656,12506,3791
+speech,2,gpt-6.3-astra,non_nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/non_nn/a_0/original,29029,6656,11214,1081
+speech,2,gpt-6.3-astra,non_nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/non_nn/a_1/original,29031,6656,14303,2199
+speech,2,gpt-6.3-astra,non_nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/non_nn/a_2/original,29027,6656,12786,1869
+speech,2,gpt-6.3-astra,non_nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_2/gpt-6.3-astra/non_nn/a_3/original,29029,6656,11203,1821
+speech,3,gpt-6-astra,nn,R1,0,1,3,repair_2,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/nn/r1_0/repair_2,62268,36096,12381,2393
+speech,3,gpt-6-astra,nn,R1,1,1,2,repair_1,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/nn/r1_1/repair_1,41029,24064,8416,1334
+speech,3,gpt-6-astra,nn,R1,2,1,2,repair_1,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/nn/r1_2/repair_1,40754,24064,7307,779
+speech,3,gpt-6-astra,nn,R1,3,1,2,repair_1,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/nn/r1_3/repair_1,41048,24064,8907,1777
+speech,3,gpt-6-astra,nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/nn/a_0/original,24041,12032,3980,163
+speech,3,gpt-6-astra,nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/nn/a_1/original,24041,12032,4164,161
+speech,3,gpt-6-astra,nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/nn/a_2/original,24043,12032,4042,206
+speech,3,gpt-6-astra,nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/nn/a_3/original,24045,12032,4158,287
+speech,3,gpt-6-astra,non_nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/non_nn/r1_0/original,19407,12032,6166,2070
+speech,3,gpt-6-astra,non_nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/non_nn/r1_1/original,19409,12032,6892,2467
+speech,3,gpt-6-astra,non_nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/non_nn/r1_2/original,19409,12032,7528,2070
+speech,3,gpt-6-astra,non_nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/non_nn/r1_3/original,19409,12032,5991,1552
+speech,3,gpt-6-astra,non_nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/non_nn/a_0/original,24875,12032,4829,505
+speech,3,gpt-6-astra,non_nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/non_nn/a_1/original,24875,12032,5119,427
+speech,3,gpt-6-astra,non_nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/non_nn/a_2/original,24873,12032,5278,516
+speech,3,gpt-6-astra,non_nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6-astra/non_nn/a_3/original,24873,12032,7379,1969
+speech,3,gpt-6.2-astra,nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/nn/r1_0/original,20819,13440,2790,207
+speech,3,gpt-6.2-astra,nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/nn/r1_1/original,20819,13440,2375,92
+speech,3,gpt-6.2-astra,nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/nn/r1_2/original,20819,13440,2486,42
+speech,3,gpt-6.2-astra,nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/nn/r1_3/original,20825,13440,2367,79
+speech,3,gpt-6.2-astra,nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/nn/a_0/original,24759,13440,2845,48
+speech,3,gpt-6.2-astra,nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/nn/a_1/original,24763,13440,3189,39
+speech,3,gpt-6.2-astra,nn,A,2,1,2,repair_1,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/nn/a_2/repair_1,47342,26880,6161,216
+speech,3,gpt-6.2-astra,nn,A,3,1,2,repair_1,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/nn/a_3/repair_1,47366,26880,6149,154
+speech,3,gpt-6.2-astra,non_nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/non_nn/r1_0/original,20880,13440,4080,678
+speech,3,gpt-6.2-astra,non_nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/non_nn/r1_1/original,20882,13440,3750,387
+speech,3,gpt-6.2-astra,non_nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/non_nn/r1_2/original,20878,13440,2821,223
+speech,3,gpt-6.2-astra,non_nn,R1,3,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/non_nn/r1_3/original,20888,13440,4003,688
+speech,3,gpt-6.2-astra,non_nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/non_nn/a_0/original,25660,13440,4652,438
+speech,3,gpt-6.2-astra,non_nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/non_nn/a_1/original,25662,13440,4582,283
+speech,3,gpt-6.2-astra,non_nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/non_nn/a_2/original,25666,13440,4252,273
+speech,3,gpt-6.2-astra,non_nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.2-astra/non_nn/a_3/original,25664,13440,5573,848
+speech,3,gpt-6.3-astra,nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/nn/r1_0/original,18882,11520,7035,1135
+speech,3,gpt-6.3-astra,nn,R1,1,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/nn/r1_1/original,18882,6656,7002,1001
+speech,3,gpt-6.3-astra,nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/nn/r1_2/original,18880,6656,6201,894
+speech,3,gpt-6.3-astra,nn,R1,3,1,2,repair_1,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/nn/r1_3/repair_1,42532,13312,12922,1215
+speech,3,gpt-6.3-astra,nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/nn/a_0/original,25530,11520,8470,1026
+speech,3,gpt-6.3-astra,nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/nn/a_1/original,25526,11520,7692,434
+speech,3,gpt-6.3-astra,nn,A,2,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/nn/a_2/original,25530,6656,8511,738
+speech,3,gpt-6.3-astra,nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/nn/a_3/original,25524,6656,7692,224
+speech,3,gpt-6.3-astra,non_nn,R1,0,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/non_nn/r1_0/original,18943,6656,11460,4135
+speech,3,gpt-6.3-astra,non_nn,R1,1,1,2,repair_1,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/non_nn/r1_1/repair_1,43566,13312,17510,3680
+speech,3,gpt-6.3-astra,non_nn,R1,2,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/non_nn/r1_2/original,18941,6656,15217,5794
+speech,3,gpt-6.3-astra,non_nn,R1,3,1,2,repair_1,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/non_nn/r1_3/repair_1,43018,13312,18339,5629
+speech,3,gpt-6.3-astra,non_nn,A,0,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/non_nn/a_0/original,26664,6656,12575,3962
+speech,3,gpt-6.3-astra,non_nn,A,1,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/non_nn/a_1/original,26668,11520,14570,3883
+speech,3,gpt-6.3-astra,non_nn,A,2,1,2,repair_1,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/non_nn/a_2/repair_1,54190,13312,22428,2832
+speech,3,gpt-6.3-astra,non_nn,A,3,1,1,original,H100 80GB SXM,,programs/speech/search_3/gpt-6.3-astra/non_nn/a_3/original,26664,6656,12201,2737

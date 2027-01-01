@@ -1,0 +1,605 @@
+import math
+import time
+
+import numpy as np
+import torch
+from torch import nn
+from torch.nn import functional as F
+
+
+class _SqueezeExcite(nn.Module):
+    def __init__(self, channels):
+        super().__init__()
+        hidden = max(32, channels // 8)
+        self.reduce = nn.Linear(channels, hidden)
+        self.expand = nn.Linear(hidden, channels)
+
+    def forward(self, x):
+        s = x.mean((2, 3))
+        s = self.expand(F.silu(self.reduce(s)))
+        return x * (2.0 * torch.sigmoid(s))[:, :, None, None]
+
+
+class _Block(nn.Module):
+    def __init__(self, cin, cout, stride, drop, se):
+        super().__init__()
+        self.bn1 = nn.BatchNorm2d(cin)
+        self.conv1 = nn.Conv2d(cin, cout, 3, stride, 1, bias=False)
+        self.bn2 = nn.BatchNorm2d(cout)
+        self.conv2 = nn.Conv2d(cout, cout, 3, 1, 1, bias=False)
+        self.shortcut = (
+            nn.Conv2d(cin, cout, 1, stride, bias=False)
+            if cin != cout or stride != 1 else None
+        )
+        self.se = _SqueezeExcite(cout) if se else nn.Identity()
+        self.drop = drop
+
+    def forward(self, x):
+        z = F.silu(self.bn1(x))
+        skip = x if self.shortcut is None else self.shortcut(z)
+        z = self.conv1(z)
+        z = self.conv2(F.silu(self.bn2(z)))
+        z = self.se(z)
+        if self.training and self.drop > 0:
+            mask = torch.rand(
+                (z.shape[0], 1, 1, 1), device=z.device
+            ) >= self.drop
+            z = z * mask.to(z.dtype) * (1.0 / (1.0 - self.drop))
+        return skip + z
+
+
+class _WideResNet(nn.Module):
+    def __init__(self, classes, width=8, depth=4, drop=0.08, se=True):
+        super().__init__()
+        self.stem = nn.Conv2d(3, 64, 3, 1, 1, bias=False)
+        cin = 64
+        layers = []
+        for stage, cout in enumerate((16 * width, 32 * width, 64 * width)):
+            for j in range(depth):
+                stride = 2 if stage > 0 and j == 0 else 1
+                rate = drop * (stage * depth + j + 1) / (3 * depth)
+                layers.append(
+                    _Block(cin, cout, stride, rate, se and stage > 0)
+                )
+                cin = cout
+        self.body = nn.Sequential(*layers)
+        self.bn = nn.BatchNorm2d(cin)
+        self.fc = nn.Linear(cin, classes)
+        for m in self.modules():
+            if isinstance(m, nn.Conv2d):
+                nn.init.kaiming_normal_(
+                    m.weight, mode="fan_out", nonlinearity="relu"
+                )
+            elif isinstance(m, nn.BatchNorm2d):
+                nn.init.ones_(m.weight)
+                nn.init.zeros_(m.bias)
+            elif isinstance(m, nn.Linear):
+                nn.init.normal_(m.weight, std=0.02)
+                nn.init.zeros_(m.bias)
+
+    def forward(self, x):
+        x = self.body(self.stem(x))
+        x = F.silu(self.bn(x)).mean((2, 3))
+        return self.fc(x)
+
+
+class _Augment:
+    def __init__(self, device, mean, std, batch):
+        self.device = device
+        self.mean = mean
+        self.std = std
+        self.batch = batch
+        axis = torch.arange(32, device=device, dtype=torch.float32)
+        self.x = axis.view(1, 1, 32)
+        self.y = axis.view(1, 32, 1)
+        self.gx = (self.x - 15.5) / 16.0
+        self.gy = (self.y - 15.5) / 16.0
+        self.gray = torch.tensor(
+            [0.299, 0.587, 0.114], device=device
+        ).view(1, 1, 1, 3)
+
+    def weak(self, x):
+        n = x.shape[0]
+        rand = torch.rand((3, n, 1, 1), device=self.device)
+        dx = (rand[0] * 9).floor() - 4
+        dy = (rand[1] * 9).floor() - 4
+        flip = torch.where(rand[2] < 0.5, -1.0, 1.0)
+        gx = self.gx * flip + dx / 16.0 + self.gy * 0.0
+        gy = self.gy + dy / 16.0 + self.gx * 0.0
+        grid = torch.stack((gx, gy), dim=-1)
+        x = F.grid_sample(
+            x.permute(0, 3, 1, 2), grid, mode="nearest",
+            padding_mode="reflection", align_corners=False
+        )
+        return ((x.permute(0, 2, 3, 1) - self.mean) / self.std).permute(
+            0, 3, 1, 2
+        ).contiguous(memory_format=torch.channels_last)
+
+    def __call__(self, x, target, control):
+        n = x.shape[0]
+        r = torch.rand((24, n, 1, 1), device=self.device)
+        strength = control[0]
+        dx = (r[0] * 9).floor() - 4
+        dy = (r[1] * 9).floor() - 4
+        flip = torch.where(r[2] < 0.5, -1.0, 1.0)
+        op = (r[3] * 10).floor()
+        mag = (r[4] * 2 - 1) * strength
+        angle = mag * 0.39 * (op < 2)
+        shear_x = mag * 0.25 * (op == 2)
+        shear_y = mag * 0.25 * (op == 3)
+        dx = dx + mag * 6.0 * (op == 4)
+        dy = dy + mag * 6.0 * (op == 5)
+        scale = 1.0 + mag * 0.15 * (op == 6)
+        a = angle.cos() * scale
+        b = angle.sin() * scale
+        gx = (a * self.gx + (shear_x - b) * self.gy) * flip + dx / 16.0
+        gy = (b + shear_y) * self.gx + a * self.gy + dy / 16.0
+        grid = torch.stack((gx, gy), dim=-1)
+        x = F.grid_sample(
+            x.permute(0, 3, 1, 2), grid, mode="bilinear",
+            padding_mode="reflection", align_corners=False
+        ).permute(0, 2, 3, 1)
+
+        photo = (r[5] * 12).floor().unsqueeze(-1)
+        v = ((r[6] * 2 - 1) * strength).unsqueeze(-1)
+        gray = (x * self.gray).sum(-1, keepdim=True)
+        center = gray.mean((1, 2), keepdim=True)
+        bright = 1.0 + 0.66 * v * (photo == 0)
+        contrast = 1.0 + 0.75 * v * (photo == 1)
+        saturation = 1.0 + 0.88 * v * (photo == 2)
+        x = (x - gray) * saturation + gray
+        x = ((x - center) * contrast + center) * bright
+
+        lo = x.amin((1, 2), keepdim=True)
+        hi = x.amax((1, 2), keepdim=True)
+        auto = (x - lo) / (hi - lo).clamp_min(0.08)
+        x = torch.where(photo == 3, x + strength * (auto - x), x)
+
+        threshold = 0.83 - 0.40 * r[7].unsqueeze(-1) * strength
+        x = torch.where((photo == 4) & (x > threshold), 1.0 - x, x)
+        x = torch.where(
+            photo == 5, (x * 15.0).round() / 15.0, x
+        )
+        x = torch.where(
+            (photo == 6) & (r[8].unsqueeze(-1) < 0.25 * strength),
+            1.0 - x, x
+        )
+        x = torch.where(
+            (photo == 7) & (r[9].unsqueeze(-1) < 0.45 * strength),
+            gray, x
+        )
+        x = x.clamp_(0.0, 1.0)
+
+        extra = (r[10] < 0.38 * strength).unsqueeze(-1)
+        extra_mag = ((r[11] - 0.5) * 0.58 * strength).unsqueeze(-1)
+        extra_op = r[12].unsqueeze(-1)
+        x = torch.where(
+            extra & (extra_op < 0.5),
+            x * (1.0 + extra_mag),
+            x
+        )
+        x = torch.where(
+            extra & (extra_op >= 0.5),
+            (x - 0.5) * (1.0 + extra_mag) + 0.5,
+            x
+        )
+        x = (x.clamp_(0.0, 1.0) - self.mean) / self.std
+
+        erase_size = (10.0 + 8.0 * r[13]).floor()
+        ex = (r[14] * 32).floor()
+        ey = (r[15] * 32).floor()
+        erase = (
+            ((self.x - ex).abs() < erase_size * 0.5)
+            & ((self.y - ey).abs() < erase_size * 0.5)
+            & (r[16] < control[1])
+        )
+        x = x.masked_fill(erase.unsqueeze(-1), 0.0)
+
+        other_x = x.flip(0)
+        other_y = target.flip(0)
+        cut = control[2]
+        mix = control[3]
+        ratio = control[4]
+        side = 32.0 * torch.sqrt(1.0 - ratio)
+        cx = (r[17] * 32).floor()
+        cy = (r[18] * 32).floor()
+        box = (
+            ((self.x - cx).abs() < side * 0.5)
+            & ((self.y - cy).abs() < side * 0.5)
+        )
+        mask = box.float() * cut + (1.0 - ratio) * mix
+        fraction = mask.mean((1, 2)).unsqueeze(1)
+        x = torch.lerp(x, other_x, mask.unsqueeze(-1))
+        target = torch.lerp(target, other_y, fraction)
+        return x.permute(0, 3, 1, 2).contiguous(
+            memory_format=torch.channels_last
+        ), target
+
+
+class Classifier:
+    def __init__(self):
+        self.models = []
+        self._graph = None
+        self._graph_input = None
+        self._graph_output = None
+
+    def _make_model(self, spec):
+        return _WideResNet(
+            len(self.classes), **spec
+        ).to(device=self.device, memory_format=torch.channels_last)
+
+    def _controls(self, rng, steps, progress, variant):
+        taper = min(1.0, max(0.0, (1.0 - progress) / 0.14))
+        strength = (0.93 if variant == 0 else 1.0) * (0.52 + 0.48 * taper)
+        cut_prob = (0.48 if variant == 0 else 0.38) * taper
+        mix_prob = (0.12 if variant == 0 else 0.20) * taper
+        p = rng.random(steps)
+        cut = p < cut_prob
+        mix = (p >= cut_prob) & (p < cut_prob + mix_prob)
+        lam = rng.beta(1.0, 1.0, steps)
+        mix_lam = rng.beta(0.35, 0.35, steps)
+        lam[mix] = np.maximum(mix_lam[mix], 1.0 - mix_lam[mix])
+        controls = np.empty((steps, 5), dtype=np.float32)
+        controls[:, 0] = strength
+        controls[:, 1] = np.where(cut | mix, 0.18, 0.48) * (
+            0.65 + 0.35 * taper
+        )
+        controls[:, 2] = cut
+        controls[:, 3] = mix
+        controls[:, 4] = lam
+        return torch.as_tensor(controls, device=self.device)
+
+    @torch.no_grad()
+    def _calibrate(self, model, images, augment):
+        model.train()
+        for layer in model.modules():
+            if isinstance(layer, _Block):
+                layer.drop = 0.0
+            elif isinstance(layer, nn.BatchNorm2d):
+                layer.reset_running_stats()
+                layer.momentum = None
+        count = min(len(images), self.batch * 48)
+        order = torch.randperm(len(images), device=self.device)[:count]
+        with torch.autocast(
+            device_type=self.device.type, dtype=torch.bfloat16,
+            enabled=self.cuda
+        ):
+            for idx in order.split(self.batch):
+                if idx.numel() > 1:
+                    model(augment.weak(images.index_select(0, idx)))
+        model.eval()
+
+    def _train_one(self, images, targets, seed, variant, deadline):
+        rng = np.random.default_rng(seed)
+        torch.manual_seed(seed)
+        if variant == 0:
+            spec = dict(width=8, depth=4, drop=0.08, se=True)
+        elif variant == 1:
+            spec = dict(width=8, depth=4, drop=0.06, se=False)
+        else:
+            spec = dict(width=8, depth=4, drop=0.10, se=True)
+
+        model = self._make_model(spec).train()
+        ema = self._make_model(spec).eval()
+        ema.load_state_dict(model.state_dict())
+        ema.requires_grad_(False)
+        params = list(model.parameters())
+        ema_params = list(ema.parameters())
+        decay = [p for p in params if p.ndim >= 2]
+        no_decay = [p for p in params if p.ndim < 2]
+        optimizer = torch.optim.SGD(
+            [
+                {"params": decay, "weight_decay": 5e-4},
+                {"params": no_decay, "weight_decay": 0.0},
+            ],
+            lr=0.01, momentum=0.9, nesterov=True, fused=self.cuda
+        )
+
+        n = len(images)
+        batch = self.batch
+        steps = (n + batch - 1) // batch
+        augment = _Augment(self.device, self.mean, self.std, batch)
+        static_idx = torch.empty(batch, dtype=torch.long, device=self.device)
+        static_ctrl = torch.empty(5, device=self.device)
+        graph = None
+
+        def forward_backward():
+            optimizer.zero_grad(set_to_none=True)
+            x = images.index_select(0, static_idx)
+            y = targets.index_select(0, static_idx)
+            x, y = augment(x, y, static_ctrl)
+            with torch.autocast(
+                device_type=self.device.type, dtype=torch.bfloat16,
+                enabled=self.cuda
+            ):
+                logits = model(x)
+                loss = -(F.log_softmax(logits.float(), dim=1) * y).sum(1).mean()
+            loss.backward()
+
+        epoch = 0
+        total_steps = 0
+        epoch_times = []
+        target_epochs = 320
+        warmup = 5
+        base_lr = 0.165 * batch / 256.0
+        ema_interval = 4
+        ema_started = False
+        planned_models = 1
+        local_deadline = deadline
+        last_progress = 0.0
+        last_ema_update = 0
+
+        while epoch < target_epochs:
+            now = time.monotonic()
+            if epoch_times:
+                expected = float(np.median(epoch_times[-6:]))
+                if now + expected * 1.12 + 4.0 >= local_deadline:
+                    break
+            elif now >= local_deadline:
+                break
+
+            epoch_start = now
+            if epoch >= 3 and epoch_times:
+                recent = float(np.median(epoch_times[-5:]))
+                if epoch == 3 and variant == 0:
+                    available = max(0.0, deadline - now - 20.0)
+                    capacity = available / max(recent * 1.055, 1e-3) + epoch
+                    if capacity >= 765:
+                        planned_models = 3
+                    elif capacity >= 405:
+                        planned_models = 2
+                    else:
+                        planned_models = 1
+                    local_deadline = now + (
+                        deadline - now
+                    ) / planned_models
+                    target_epochs = min(
+                        360, max(epoch + 1, int(capacity / planned_models))
+                    )
+                elif epoch == 3:
+                    capacity = (local_deadline - now - 8.0) / max(
+                        recent * 1.045, 1e-3
+                    )
+                    target_epochs = min(
+                        360, max(epoch + 1, epoch + int(capacity))
+                    )
+                elif epoch % 5 == 0:
+                    remaining = max(0.0, local_deadline - now - 7.0)
+                    possible = epoch + int(
+                        remaining / max(recent * 1.035, 1e-3)
+                    )
+                    target_epochs = min(
+                        target_epochs, max(epoch + 1, possible)
+                    )
+
+            progress = max(
+                last_progress, epoch / max(1, target_epochs - 1)
+            )
+            last_progress = progress
+            controls = self._controls(rng, steps, progress, variant)
+            order = torch.randperm(n, device=self.device)
+            needed = steps * batch - n
+            if needed:
+                extra = torch.randint(n, (needed,), device=self.device)
+                order = torch.cat((order, extra))
+            order = order.view(steps, batch)
+            interrupted = False
+
+            for j in range(steps):
+                fractional_epoch = epoch + j / steps
+                if fractional_epoch < warmup:
+                    lr = base_lr * (
+                        0.06 + 0.94 * fractional_epoch / warmup
+                    )
+                else:
+                    phase = min(
+                        1.0,
+                        (fractional_epoch - warmup)
+                        / max(1.0, target_epochs - warmup)
+                    )
+                    lr = base_lr * (
+                        0.002 + 0.998 * 0.5 * (1.0 + math.cos(math.pi * phase))
+                    )
+                for group in optimizer.param_groups:
+                    group["lr"] = lr
+
+                static_idx.copy_(order[j])
+                static_ctrl.copy_(controls[j])
+                if self.cuda and total_steps >= 5:
+                    if graph is None:
+                        graph = torch.cuda.CUDAGraph()
+                        with torch.cuda.graph(
+                            graph, stream=torch.cuda.current_stream()
+                        ):
+                            forward_backward()
+                    graph.replay()
+                else:
+                    forward_backward()
+
+                optimizer.step()
+                total_steps += 1
+
+                if total_steps % ema_interval == 0:
+                    with torch.no_grad():
+                        if not ema_started:
+                            torch._foreach_copy_(ema_params, params)
+                            ema_started = True
+                        else:
+                            window = min(
+                                3.0 * steps,
+                                max(ema_interval, total_steps * 0.16)
+                            )
+                            alpha = 1.0 - math.exp(-ema_interval / window)
+                            torch._foreach_lerp_(ema_params, params, alpha)
+                        last_ema_update = total_steps
+
+                if j % 64 == 63 and time.monotonic() >= local_deadline - 5.0:
+                    if self.cuda:
+                        torch.cuda.synchronize()
+                    interrupted = True
+                    break
+
+            if self.cuda:
+                torch.cuda.synchronize()
+            elapsed = time.monotonic() - epoch_start
+            if epoch > 0:
+                epoch_times.append(elapsed)
+            elif not self.cuda:
+                epoch_times.append(elapsed)
+            epoch += 1
+            if interrupted:
+                break
+            if time.monotonic() >= local_deadline - 5.0:
+                break
+
+        if not ema_started:
+            ema.load_state_dict(model.state_dict())
+        elif last_ema_update < total_steps:
+            with torch.no_grad():
+                alpha = 1.0 - math.exp(
+                    -(total_steps - last_ema_update) / max(1.0, 3.0 * steps)
+                )
+                torch._foreach_lerp_(ema_params, params, alpha)
+
+        del graph, optimizer, model, params, decay, no_decay, ema_params
+        self._calibrate(ema, images, augment)
+        if self.cuda:
+            ema.half()
+            torch.cuda.synchronize()
+        return ema, planned_models
+
+    def fit(self, X_train, y_train, seed):
+        start = time.monotonic()
+        deadline = start + 4090.0
+        torch.set_num_threads(1)
+        self.cuda = torch.cuda.is_available()
+        self.device = torch.device("cuda" if self.cuda else "cpu")
+        self.batch = 256 if self.cuda else 64
+        self.models = []
+        self._graph = None
+        self._graph_input = None
+        self._graph_output = None
+
+        seed = int(seed)
+        torch.manual_seed(seed)
+        if self.cuda:
+            torch.backends.cudnn.benchmark = True
+            torch.backends.cudnn.allow_tf32 = True
+            torch.backends.cuda.matmul.allow_tf32 = True
+            torch.set_float32_matmul_precision("high")
+
+        self.classes, labels = np.unique(
+            np.asarray(y_train).reshape(-1), return_inverse=True
+        )
+        self.classes = self.classes.astype(np.int64, copy=False)
+        images = torch.as_tensor(
+            np.ascontiguousarray(X_train), device=self.device
+        ).float().mul_(1.0 / 255.0)
+        self.mean = images.mean((0, 1, 2), keepdim=True)
+        self.std = images.std((0, 1, 2), keepdim=True).clamp_min_(1e-4)
+        ids = torch.as_tensor(
+            labels.reshape(-1), dtype=torch.long, device=self.device
+        )
+        targets = F.one_hot(ids, len(self.classes)).float()
+        targets.mul_(0.95).add_(0.05 / len(self.classes))
+
+        if self.cuda:
+            stream = torch.cuda.Stream()
+            stream.wait_stream(torch.cuda.current_stream())
+            with torch.cuda.stream(stream):
+                first, count = self._train_one(
+                    images, targets, seed, 0, deadline
+                )
+                self.models.append(first)
+                for variant in range(1, count):
+                    now = time.monotonic()
+                    if deadline - now < 60.0:
+                        break
+                    portion = (deadline - now) / (count - variant)
+                    net, _ = self._train_one(
+                        images, targets, seed + variant * 104729,
+                        variant, now + portion
+                    )
+                    self.models.append(net)
+            torch.cuda.current_stream().wait_stream(stream)
+            torch.cuda.synchronize()
+        else:
+            net, _ = self._train_one(images, targets, seed, 0, deadline)
+            self.models.append(net)
+
+        del images, targets, ids
+        self._prepare_inference()
+        return self
+
+    def _views(self, x):
+        x = (x.float() * (1.0 / 255.0) - self.mean) / self.std
+        x = x.permute(0, 3, 1, 2)
+        padded = F.pad(x, (2, 2, 2, 2), mode="reflect")
+        views = torch.cat(
+            (
+                x,
+                padded[:, :, 0:32, 2:34],
+                padded[:, :, 4:36, 2:34],
+                padded[:, :, 2:34, 0:32],
+                padded[:, :, 2:34, 4:36],
+            ),
+            dim=0
+        )
+        views = torch.cat((views, views.flip(3)), dim=0)
+        if self.cuda:
+            views = views.half()
+        return views.contiguous(memory_format=torch.channels_last)
+
+    def _infer_one(self, x):
+        views = self._views(x)
+        scores = None
+        for model in self.models:
+            logits = model(views).float()
+            logits = (logits[:5] + logits[5:]) * 0.5
+            combined = logits[0] * 0.60 + logits[1:].mean(0) * 0.40
+            scores = combined if scores is None else scores + combined
+        return scores.argmax().reshape(1)
+
+    @torch.inference_mode()
+    def _prepare_inference(self):
+        if not self.cuda:
+            return
+        self._graph_input = torch.zeros(
+            (1, 32, 32, 3), dtype=torch.uint8, device=self.device
+        )
+        stream = torch.cuda.Stream()
+        stream.wait_stream(torch.cuda.current_stream())
+        with torch.cuda.stream(stream):
+            for _ in range(4):
+                self._infer_one(self._graph_input)
+            self._graph = torch.cuda.CUDAGraph()
+            with torch.cuda.graph(self._graph, stream=stream):
+                self._graph_output = self._infer_one(self._graph_input)
+            self._graph.replay()
+        torch.cuda.current_stream().wait_stream(stream)
+        torch.cuda.synchronize()
+
+    @torch.inference_mode()
+    def predict(self, X):
+        x = np.asarray(X, dtype=np.uint8)
+        if x.ndim == 3:
+            x = x[None]
+        n = len(x)
+        if n == 0:
+            return np.empty(0, dtype=np.int64)
+        x = torch.as_tensor(np.ascontiguousarray(x), device=self.device)
+        if self.cuda:
+            if n == 1:
+                self._graph_input.copy_(x)
+                self._graph.replay()
+                return self.classes[self._graph_output.cpu().numpy()]
+            indices = torch.empty(n, device=self.device, dtype=torch.long)
+            for i in range(n):
+                self._graph_input.copy_(x[i:i + 1])
+                self._graph.replay()
+                indices[i:i + 1].copy_(self._graph_output)
+            return self.classes[indices.cpu().numpy()]
+        indices = torch.cat(
+            [self._infer_one(x[i:i + 1]) for i in range(n)]
+        )
+        return self.classes[indices.numpy()]

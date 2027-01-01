@@ -1,0 +1,5 @@
+part,step,n,ref,full_n,full_gain,full_loss,full_pp,full_low,full_high,full_changed,prev_n,prev_gain,prev_loss,prev_pp,prev_low,prev_high,prev_changed,archive_n,archive_gain,archive_loss,archive_pp,archive_low,archive_high,archive_changed
+select,full,3290,3290,3290,0,0,0.0,0.0,0.0,0,3290,0,0,0.0,0.0,0.0,0,3306,129,145,-0.32,-0.96,0.34,593
+select,first,3337,3290,3290,253,206,0.94,0.12,1.8,921,3290,253,206,0.94,0.12,1.8,921,3306,249,218,0.62,-0.22,1.48,931
+feedback,full,3282,3282,3282,0,0,0.0,0.0,0.0,0,3282,0,0,0.0,0.0,0.0,0,3256,166,140,0.52,-0.16,1.22,619
+feedback,first,3313,3282,3282,271,240,0.62,-0.24,1.5,1006,3282,271,240,0.62,-0.24,1.5,1006,3256,285,228,1.14,0.26,2.02,998

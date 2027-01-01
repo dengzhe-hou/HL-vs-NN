@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>HL-vs-NN · Dengzhe Hou</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fbfaf6;color:#172c40;font:17px/1.55 system-ui,sans-serif}main,nav,footer{width:min(1190px,90%);margin:auto}nav,footer,.heading,.links{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}nav,footer{padding:21px 0;font-size:15px}nav{border-bottom:1px solid #cccfc9}nav strong{font-size:21px;letter-spacing:-.04em}a{color:#075e69;text-underline-offset:4px}nav a{text-decoration:none}a:hover{text-decoration:underline}header,.grid{display:grid;grid-template-columns:1fr 1.14fr;gap:4%;align-items:center;padding:58px 0}h1,h2,h3{font-family:Georgia,serif;line-height:1.08;font-weight:500;margin:0;text-wrap:balance}h1{font-size:clamp(40px,4.1vw,65px);letter-spacing:-.042em}h2{font-size:clamp(33px,3.2vw,49px);letter-spacing:-.03em}h3{font-size:29px}small,figcaption,footer,.note{font-size:14px;color:#486077}figure{margin:0}img{width:100%;height:auto;display:block;border:1px solid #d7ddd9}figcaption{margin-top:9px}.tag,label,summary{font:600 13px/1.5 ui-monospace,monospace;color:#086865;letter-spacing:.065em;text-transform:uppercase}.tag{margin:0 0 15px}.links{justify-content:start;font-size:15px}section{border-top:1px solid #c5cfcf;padding:42px 0}select{display:block;background:white;color:inherit;font:16px system-ui;padding:10px;border:1px solid #98aeae;margin-top:6px;border-radius:4px}.grid{align-items:start;padding:26px 0 0}.chart{background:#112f43;color:white;padding:26px 32px;border-radius:8px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;font-weight:500;padding:11px 0}td:last-child{text-align:right}thead th{font-size:13px;color:#c2dbdf}tbody th{width:23%}.chart td:nth-child(2){width:54%}details th,details td{text-align:left!important;width:auto!important;font-size:14px;color:#172c40}i{display:block;background:#80d3c5;height:15px}output{display:block;font:30px Georgia;color:#ffd49d;margin-top:12px}.chart small{color:#c2dbdf}.text p:first-child{margin-top:0}article{border-top:3px solid #087c76;padding:20px 0}article+article{border-color:#bd6235}summary{cursor:pointer}footer{border-top:1px solid #c5cfcf}
+@media(max-width:850px){header,.grid{grid-template-columns:1fr;gap:24px}header{padding:32px 0}.chart{padding:18px 15px}body{font-size:16px}nav{gap:10px}nav .links{gap:12px}th,td{font-size:14px}.chart td:nth-child(2){width:46%}h1{font-size:clamp(37px,8vw,52px)}section{padding:30px 0}}
+</style></head><body>
+<nav><strong>HL-vs-NN</strong><div class="links"><a href="#results">Results</a><a href="#design">Design</a><a href="#programs">Programs</a></div></nav>
+<main>
+<header><div><p class="tag">Tohoku University · Private research</p>
+<h1>Heuristic Learning vs. Neural Networks as Coding Agents Get Stronger</h1>
+<p><a href="mailto:dengzhe.hou.a5@tohoku.ac.jp">Dengzhe Hou</a><br><small>Graduate School of Information Sciences, Tohoku University</small></p>
+<p>How does the accuracy gap change when a coding agent gets the same opportunity to improve both kinds of program?</p>
+<div class="links"><a href="https://github.com/dengzhe-hou/HL-vs-NN">GitHub ↗</a><a href="https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN">Hugging Face ↗</a></div></div>
+<figure><a href="fig1.png"><img src="fig1.png" width="1536" height="1024" alt="A fixed neural baseline on the left and parallel searches for neural and non-neural classifiers on the right."></a><figcaption>Fig. 1 · Both routes get the same search budget in our study (right). The bars illustrate the design. Click to enlarge.</figcaption></figure></header>
+<section id="results"><div class="heading"><div><p class="tag">01 / Development results</p><h2>Compare the accuracy gaps</h2></div>
+<label>Data and hardware<select><option>CIFAR-10 · V100</option><option>CIFAR-10 · A100</option><option>CIFAR-100 · A100</option></select></label></div>
+<div class="grid"><div class="text"><p>Subtract the non-neural program’s accuracy from the neural program’s accuracy. A positive gap means the neural program scored higher.</p><p id="explain"></p><details><summary>Correct predictions out of 5,000</summary><table><thead><tr><th>Agent</th><th>Neural</th><th>Non-neural</th></tr></thead><tbody id="counts"></tbody></table></details><p class="note">Each setting uses one search and one fitting seed. We chose the programs and measured their accuracy on the same development split, so these estimates may be optimistic.</p></div>
+<div class="chart" aria-live="polite"><table aria-label="Development accuracy gap in percentage points"><thead><tr><th>Agent</th><th colspan="2">Gap in percentage points</th></tr></thead><tbody></tbody></table><output></output><small>Change from GPT-6 to GPT-6.3 · R1+A</small></div></div></section>
+<section id="design"><p class="tag">02 / Study design</p><h2>How the search works</h2><div class="grid">
+<div>Each of three successive releases (GPT-6 Astra, GPT-6.2 Astra and GPT-6.3 Astra) revises the two starting programs separately. We use release order as a proxy for coding ability. Both routes share the same data, hardware, repair limits and 4,200-second fitting budget per candidate.</div>
+<div>Each route starts with four independent rewrites (R1). The best valid program on the feedback split becomes the parent for four revisions (A). We choose among all eight by correct count on a separate selection split hidden from the agent. Ties favor R1, then the earlier candidate.</div></div></section>
+<section id="programs"><p class="tag">03 / Image classification</p><h2>Two starting programs</h2><div class="grid">
+<article><h3>ResNet-18</h3><p>The neural route trains a residual network for 200 epochs. Gradients update the filters that turn pixels into features and the classifier that maps them to labels.</p></article>
+<article><h3>Fisher vectors and ridge regression</h3><p>The non-neural route summarizes local descriptors as a Fisher vector and fits a linear classifier with a ridge penalty. Programs may stack learned features, but cannot use neural modules or gradient descent.</p></article></div>
+<p class="note">Both routes exclude external training data and pretrained weights.</p></section></main>
+<footer><span>HL-vs-NN · Private materials</span><a href="https://github.com/dengzhe-hou/HL-vs-NN/blob/main/LICENSE">MIT-NC terms</a></footer>
+<script>
+const counts=[[[4827,4020],[4772,3787],[4877,4441]],[[4831,3868],[4809,4325],[4891,4364]],[[4109,2696],[4146,3015],[4380,3306]]];
+const data=counts.map(rows=>rows.map(([nn,hl])=>(nn-hl)/50));
+const selector=document.querySelector('select');
+function render(){
+ const a=data[selector.selectedIndex], delta=(a[2]-a[0]).toFixed(2);
+ document.querySelector('#counts').innerHTML=counts[selector.selectedIndex].map(([nn,hl],i)=>'<tr><th scope="row">'+['GPT-6','GPT-6.2','GPT-6.3'][i]+'</th><td>'+nn+'</td><td>'+hl+'</td></tr>').join('');
+ document.querySelector('.chart tbody').innerHTML=a.map((v,i)=>'<tr><th scope="row">'+['GPT-6','GPT-6.2','GPT-6.3'][i]+'</th><td><i style="width:'+v/30*100+'%"></i></td><td>'+v.toFixed(2)+'</td></tr>').join('');
+ document.querySelector('output').textContent=delta.replace('-','−')+' points';
+ document.querySelector('#explain').textContent='The gap '+(a[1]>a[0]?'first widened, then narrowed':a[2]>a[1]?'first narrowed, then widened':'narrowed with each release')+' and ended '+Math.abs(delta).toFixed(2)+' percentage points below its starting value.';
+}
+selector.onchange=render;render()
+</script></body></html>

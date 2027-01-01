@@ -1,0 +1,28 @@
+{
+ "feedback": {
+  "part": "feedback",
+  "correct": 4821,
+  "total": 5000,
+  "fit_seconds": 905.9474675375968,
+  "fit_limit_seconds": 4200,
+  "predict_seconds": 0.47827027179300785,
+  "process_peak_rss_kib": 2130532,
+  "cuda_peak_allocated_bytes": 2373780480,
+  "single_ok": true,
+  "shuffle_ok": true
+ },
+ "select": {
+  "part": "select",
+  "correct": 4821,
+  "total": 5000,
+  "fit_seconds": 905.9474675375968,
+  "fit_limit_seconds": 4200,
+  "predict_seconds": 0.3053758479654789,
+  "process_peak_rss_kib": 2145828,
+  "cuda_peak_allocated_bytes": 2373780480,
+  "single_ok": true,
+  "shuffle_ok": true
+ },
+ "gpu": "Tesla V100-PCIE-16GB",
+ "torch": "2.6.0+cu124"
+}

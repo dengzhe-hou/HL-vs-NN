@@ -1,0 +1,24 @@
+{
+ "feedback": {
+  "part": "feedback",
+  "correct": 2759,
+  "total": 5000,
+  "fit_seconds": 15.931686775758862,
+  "predict_seconds": 1.7224925551563501,
+  "process_peak_rss_kib": 588700,
+  "single_ok": true,
+  "shuffle_ok": true
+ },
+ "select": {
+  "part": "select",
+  "correct": 2636,
+  "total": 5000,
+  "fit_seconds": 15.931686775758862,
+  "predict_seconds": 1.7476823087781668,
+  "process_peak_rss_kib": 588700,
+  "single_ok": true,
+  "shuffle_ok": true
+ },
+ "gpu": "cpu",
+ "torch": null
+}
