@@ -1,7 +1,7 @@
 path,bytes
 .gitignore,84
 LICENSE,5171
-README.md,3805
+README.md,3829
 VALIDATION_ENVIRONMENT.json,457
 analysis/derive.py,12317
 analysis/figures/gen_gap.py,3716
@@ -1782,5 +1782,5 @@ programs/text/search_3/gpt-6.3-astra/non_nn/r1_3/original/metrics.json,863
 requirements.txt,76
 run_program.py,5979
 site/fig1.png,1695564
-site/index.html,13457
+site/index.html,13469
 LICENSE_SCOPE.md,1122
