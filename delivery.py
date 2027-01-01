@@ -13,6 +13,7 @@ import resource
 import sys
 import time
 import zipfile
+from decimal import Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -20,6 +21,16 @@ FIELDS = 'dataset policy model fit_pct metric round value paired_lo paired_hi ro
 CONTEXT = 'study kind split source'.split()
 KEY = CONTEXT[:3] + FIELDS[:6]
 KINDS = ('smoke', 'historical_replay', 'formal_test')
+ENDPOINTS = {'6.3-6': ('gpt-6.3-astra', 'gpt-6-astra')}
+
+
+def arithmetic_matches(value, terms):
+    # Inputs may be rounded to hundredths. Finer supplied precision is retained.
+    def uncertainty(v):
+        return min(Decimal('0.005'), Decimal(1).scaleb(Decimal(v).as_tuple().exponent) / 2)
+    expected = sum(Decimal(v) * weight for v, weight in terms)
+    tolerance = uncertainty(value) + sum(uncertainty(v) * abs(weight) for v, weight in terms)
+    return abs(Decimal(value) - expected) <= tolerance + Decimal('1e-9')
 
 
 def write_json(path, value):
@@ -158,8 +169,25 @@ def validate(rows):
             mean = group['mean']['value']
             if bool(mean) != all(bool(v) for v in rounds):
                 raise ValueError('Mean requires all three rounds; missing is not zero')
-            if mean and not math.isclose(float(mean), sum(map(float, rounds))/3, abs_tol=1e-9):
+            if mean and not arithmetic_matches(mean, [(v, Decimal(1)/3) for v in rounds]):
                 raise ValueError('Three-round mean differs')
+    index = {tuple(r[k] for k in KEY): r for r in rows}
+    for r in rows:
+        if r['metric'] == 'nn_minus_non_nn_pp':
+            operands = [dict(r, metric=m) for m in ('nn_pct', 'non_nn_pct')]
+        elif r['metric'] == 'change_pp' and r['model'] in ENDPOINTS:
+            operands = [dict(r, metric='nn_minus_non_nn_pp', model=m) for m in ENDPOINTS[r['model']]]
+        else:
+            continue
+        peers = [index.get(tuple(p[k] for k in KEY)) for p in operands]
+        # Rechecked over the whole ledger when the remaining fields arrive.
+        if any(p is None for p in peers):
+            continue
+        a, b = [p['value'] for p in peers]
+        if bool(r['value']) != bool(a and b):
+            raise ValueError('Difference requires both operands; missing is not zero')
+        if r['value'] and not arithmetic_matches(r['value'], [(a, 1), (b, -1)]):
+            raise ValueError('Signed difference differs: neural minus non-neural, newer minus older')
 
 
 def load_ledger(folder):

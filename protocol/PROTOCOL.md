@@ -22,7 +22,9 @@ A no-argument `Classifier` implements `fit(X_train, y_train, seed)` and `predict
 
 Score integer Top-1 correct counts over all evaluation rows. Batch, singleton and shuffled predictions must agree exactly. Covertype official accuracy uses all 565,892 rows, while singleton consistency uses the fixed 10,000-row PCG64 sample with seed 20261231. All other official datasets use full singleton checks. A 10,000-row consistency subset is not the scoring denominator and cannot rule out disagreements elsewhere.
 
-Keep failed slots and missing counts as missing, never zero. Do not average two available rounds in place of three. A comparison needs both routes; endpoint change needs both endpoint gaps. A three-round mean or interval is missing if any required round is unavailable. Keep the reason and attempted resource use in the local run record. The approved count table preserves six failed small-data evaluations.
+The frozen image and domain evaluators first make the whole-batch prediction, then time singleton predictions. On **feedback only**, after the first 100 singleton calls, they synchronize the device and reject the candidate if that elapsed prefix exceeds 30 seconds. Exactly 30 seconds passes this gate. It applies to both routes and to development candidate checks, including tuning through the inherited evaluators. It is not a new 30-second deadline for every 100 rows, the whole partition, select or official test. A partition shorter than 100 rows never reaches this gate. Batch/singleton/shuffle equality still applies separately, as do the fit limit and the documented official Covertype singleton subset. A candidate failing this gate consumes its opportunity under the existing failure/repair rules.
+
+Keep failed slots and missing counts as missing, never zero. Do not average two available rounds in place of three. A comparison needs both routes; endpoint change needs both endpoint gaps. A three-round mean or interval is missing if any required round is unavailable. Keep the reason and attempted resource use in the local run record. The approved count table preserves six failed small-data evaluations. [The failure and repair disclosure](../results/FAILURES.md) also records three official-stage program repairs and one unchanged platform retry.
 
 Routine candidate repairs were limited to two, with errors and code but no official scoring information. Before official opening, a separately approved extra repair covered all 13 search slots still failing after two repairs. It did not change fixed parents or existing descendants. This historical exception is not a new default. Platform failures may be retried unchanged under existing authorization. Official program failures follow the frozen two-repair rule, passing all development checks before test rerun. Small-data program failures remain unscored and unrepaired. If a full-data program is validly repaired, its 1% and 10% curves use that version. Preserve old results and replacement mappings.
 
@@ -36,11 +38,31 @@ The sample-resampling 95% interval pairs the same test row across routes, endpoi
 
 The between-round 95% interval is mean ± 4.303 × sample standard deviation / √3, with ddof 1 and two degrees of freedom. Only three rounds support it and it assumes an approximate normal distribution. It measures round variation, including search, fitting and hardware effects, conditional on the fixed split. Never estimate paired sample intervals from aggregate correct counts alone. This delivery preserves the previously approved endpoints and checks them against the independent aggregate recount.
 
+The frozen e6596 reporting instruction additionally retains three scales. For accuracy fractions n (neural) and h (non-neural), report 100(n − h), the error ratio (1 − h)/(1 − n), and log(n/(1 − n)) − log(h/(1 − h)). Calculate each scale and endpoint difference within each round before taking the three-round mean. Ratios and log-odds are dimensionless and must not be labeled percentage points. Undefined ratios or log-odds at boundary accuracies must be identified rather than replaced by finite values. These scales supplement the approved primary metric and e6940 wording rule.
+
+On the delivered full-data aggregates, the three endpoint-mean change directions agree for every dataset under both A and R1. Within rounds they can differ. CIFAR-10 A round 3 has decreasing percentage-point gap but increasing error ratio and log-odds gap. CIFAR-100 A rounds 1 and 3, and R1 round 3, have decreasing percentage-point and log-odds gaps but increasing error ratio. Keep these dataset/round qualifications when discussing scale dependence. The supplemental scales are not new importer metric names.
+
 ## Domain-specific interpretation
 
 Report all five datasets separately and never pool them into one score. CIFAR, balanced Covertype development versus imbalanced official rows, grouped news text and speaker-split speech differ in data, class count, starting program and compute behavior. Speech search used H100 while official evaluation used A100. The CPU smoke uses 16 fit rows per class and 64 select rows with unchanged P0 programs and a 60 second fit limit. Its purpose is interface verification. It cannot replace a full-data fit, a new coding search, or an official result.
 
 The 1% and 10% curves use frozen nested, stratified subsets of fit with seed 0, retaining original order, full class coverage and unchanged programs. The original automatic tuning comparison has eight trials per route and round with its preregistered discrete search space, not an agent search. Its existing aggregate rows remain under `policy=tuning`; P0 is `policy=p0`. Neither substitutes for the main A comparison.
+
+Official evaluation deduplicated identical source bytes within dataset, route, fitting subset and seed. The following tuning rounds share one fitted model and one prediction artifact, rather than independent refits. Round numbers below are 1-based.
+
+| Dataset | Route | Shared rounds |
+|---|---|---|
+| CIFAR-100 | NN | 1, 2 |
+| CIFAR-100 | Non-NN | 1, 3 |
+| Covertype | NN | 2, 3 |
+| AG News | NN | 1, 3 |
+| AG News | Non-NN | 1, 3 |
+| Speech Commands v2 | NN | 1, 3 |
+| Speech Commands v2 | Non-NN | 1, 2 |
+
+The tuning rows and existing three-round intervals are retained unchanged. Repeated contributions are not independent fitting replicates. Their intervals must not be interpreted as uncertainty from three independent fits.
+
+Under frozen e6644, a multilevel encoder remains non-neural when it meets the non-neural prohibition on neural layers and gradient descent on differentiable parameters. Report a separate single-layer control using the original candidate pool and select/tie rules, keeping the originally selected NN program and selecting the best eligible non-neural program. Count the maximum sequential local encoding stages actually used. Parallel scales/dictionaries, handcrafted features, pooling, normalization, PCA/whitening and the final classifier do not add levels. Locally encoded responses fed into another local encoder add a level. Whole-sample classifier-score stacking is annotated separately and does not add an encoding level. For tabular/text/speech, the frozen extension also retains zero-encoding methods with the single-layer control. List eligible and valid candidate counts. If no eligible program exists, report unavailable without borrowing another policy's candidates. Ambiguous single-versus-multilayer cases require both classifications. This records the existing control rule, not a new control run or an official single-layer result supplied by this delivery.
 
 ## Adding an agent or dataset
 
@@ -50,4 +72,4 @@ An external trusted evaluation/recount process exports only the CSV schema in `r
 
 ## Source record
 
-This translation was checked read-only against the project SPEC, the image repeated-search FROZEN_PLAN, the domain FROZEN sections and subsequent decisions, the extras preregistration (e6537, e6545, e6633 and authorized repair amendments), and the independent official recount specification (e6940/e6944). The approved official opening was January 1, 2027 at 13:39:25 JST. The independent Claude report subsequently confirmed the main and statistics summaries. Local evidence locations are supplied to the coordinator outside the distributable repository. No paper or claim was edited.
+This translation was checked read-only against the project SPEC, the image repeated-search FROZEN_PLAN, the domain FROZEN sections and subsequent decisions, the extras preregistration (e6537, e6545, e6596, e6633, e6644 and authorized repair amendments), and the independent official recount specification (e6940/e6944). The approved official opening was January 1, 2027 at 13:39:25 JST. The independent Claude report subsequently confirmed the main and statistics summaries. Local evidence locations are supplied to the coordinator outside the distributable repository. No paper or claim was edited.

@@ -33,7 +33,16 @@
     "single_check": "All rows except Covertype official test uses fixed 10000 of 565892 rows",
     "tabular_single_seed": 20261231,
     "score": "Top-1 integer correct / total on all evaluation rows",
-    "batch_single_shuffle_equal": true
+    "batch_single_shuffle_equal": true,
+    "singleton_speed_gate": {
+      "partition": "feedback only",
+      "after": "whole-batch prediction",
+      "prefix_calls": 100,
+      "seconds": 30,
+      "reject_if": "synchronized elapsed prefix > 30 seconds",
+      "shorter_partition": "gate not reached",
+      "scope": "both routes; development checks including tuning; not select or official test"
+    }
   },
   "datasets": {
     "cifar10": {"fit":40000,"feedback":5000,"select":5000,"test":10000,"classes":10},
@@ -51,7 +60,54 @@
     "domains_pooled": false,
     "sample_interval": {"generator":"PCG64","seed":0,"resamples":10000,"percentiles":[2.5,97.5],"pairing":"Same test row across both routes, endpoints and rounds"},
     "round_interval": {"rounds":3,"ddof":1,"critical_value":4.303,"formula":"mean +/- 4.303 * sample_sd / sqrt(3)"},
-    "conclusion_rule": "e6940. If both absolute endpoint mean gaps are strictly below 1 pp, close to tied. Otherwise describe whether the initially leading side's advantage decreased. Initial exact tie outside threshold is undecided. Intervals do not change this rule."
+    "conclusion_rule": "e6940. If both absolute endpoint mean gaps are strictly below 1 pp, close to tied. Otherwise describe whether the initially leading side's advantage decreased. Initial exact tie outside threshold is undecided. Intervals do not change this rule.",
+    "additional_scales_e6596": {
+      "accuracy_unit": "fractions n=neural, h=non-neural",
+      "error_ratio": "(1-h)/(1-n)",
+      "log_odds_gap": "log(n/(1-n))-log(h/(1-h))",
+      "aggregation": "within-round endpoints and changes, then three-round arithmetic means",
+      "qualification": "identify dataset and round directions that differ; undefined boundary values remain identified"
+    },
+    "single_layer_control_e6644": "Non-gradient multilevel encoders remain non-neural. Separate original-pool select/tie-rule control keeps original NN, selects eligible non-neural; zero encoding included in domain extension. No eligible program means unavailable. See PROTOCOL.md.",
+    "tuning_shared_fits_1based": {
+      "cifar100": {
+        "nn": [
+          1,
+          2
+        ],
+        "non_nn": [
+          1,
+          3
+        ]
+      },
+      "tabular": {
+        "nn": [
+          2,
+          3
+        ]
+      },
+      "text": {
+        "nn": [
+          1,
+          3
+        ],
+        "non_nn": [
+          1,
+          3
+        ]
+      },
+      "speech": {
+        "nn": [
+          1,
+          3
+        ],
+        "non_nn": [
+          1,
+          2
+        ]
+      }
+    },
+    "tuning_interval_caveat": "Shared source/route/subset/seed uses one fit and prediction artifact. Existing three-round intervals do not represent three independent refits."
   },
   "smoke": {"dataset":"tabular","fit_per_class":16,"select_prefix":64,"seed":0,"fit_seconds":60,"device":"cpu","program":"unchanged tabular pilot/P0 for each route","formal_result":false}
 }

@@ -61,6 +61,97 @@ class DeliveryTests(unittest.TestCase):
                 with self.assertRaises(ValueError):delivery.import_summary(a)
                 self.assertFalse(a.ledger.exists())
 
+    def row(self, metric, value, model='gpt-6-astra', round='1', **kw):
+        r=dict(zip(delivery.FIELDS, ['new_dataset','A',model,'100',metric,round,value,'','','','']))
+        r.update(kw)
+        return r
+
+    def append_rows(self, a, rows, batch):
+        a.batch=batch
+        with a.csv.open('w', newline='') as f:
+            w=csv.DictWriter(f, fieldnames=delivery.FIELDS)
+            w.writeheader();w.writerows(rows)
+        delivery.import_summary(a)
+
+    def test_signed_differences_across_batches_in_every_order(self):
+        import itertools
+        cases=[
+            [self.row('nn_pct','90'), self.row('non_nn_pct','80'),
+             self.row('nn_minus_non_nn_pp','10')],
+            [self.row('nn_minus_non_nn_pp','10'),
+             self.row('nn_minus_non_nn_pp','3',model='gpt-6.3-astra'),
+             self.row('change_pp','-7',model='6.3-6')]]
+        for good in cases:
+            for order in itertools.permutations(range(3)):
+                for wrong in (False, True):
+                    with self.subTest(metric=good[-1]['metric'],order=order,wrong=wrong):
+                        with tempfile.TemporaryDirectory() as d:
+                            a=self.args(Path(d)); snapshots={}
+                            rows=[dict(r) for r in good]
+                            if wrong: rows[-1]['value']=str(-float(rows[-1]['value']))
+                            for i,j in enumerate(order):
+                                if i==2 and wrong:
+                                    with self.assertRaisesRegex(ValueError,'Signed difference'):
+                                        self.append_rows(a,[rows[j]],str(i))
+                                    self.assertFalse((a.ledger/(str(i)+'.json')).exists())
+                                else:
+                                    self.append_rows(a,[rows[j]],str(i))
+                                    snapshots[str(i)]=(a.ledger/(str(i)+'.json')).read_bytes()
+                            for name, content in snapshots.items():
+                                self.assertEqual((a.ledger/(name+'.json')).read_bytes(),content)
+
+    def test_negative_zero_rounded_and_missing_differences(self):
+        cases=[('79.99','90.00','-10.01'), ('80','80','0'),
+               ('90.00','80.00','10.01'), ('90.004','80.001','10.003'),
+               ('','80',''), ('90','',''), ('','','')]
+        for a,b,gap in cases:
+            with self.subTest(values=(a,b,gap)), tempfile.TemporaryDirectory() as d:
+                args=self.args(Path(d))
+                self.append_rows(args,[self.row('nn_pct',a),self.row('non_nn_pct',b),
+                                       self.row('nn_minus_non_nn_pp',gap)],'values')
+                self.assertEqual(delivery.load_ledger(args.ledger)[-1]['value'],gap)
+        for a,b,gap in [('90','80','-10'), ('90.004','80.001','10.01'),
+                        ('','80','0'), ('90','','10'), ('90','80','')]:
+            with self.subTest(invalid=(a,b,gap)), tempfile.TemporaryDirectory() as d:
+                args=self.args(Path(d))
+                with self.assertRaises(ValueError):
+                    self.append_rows(args,[self.row('nn_pct',a),self.row('non_nn_pct',b),
+                                           self.row('nn_minus_non_nn_pp',gap)],'bad')
+                self.assertFalse(args.ledger.exists())
+
+    def test_endpoint_rounding_zero_and_missing_in_one_batch(self):
+        for old,new,change in [('10.00','3.00','-7.01'), ('-5','-5','0'),
+                               ('-5','-8','-3'), ('','3','')]:
+            with self.subTest(values=(old,new,change)), tempfile.TemporaryDirectory() as d:
+                a=self.args(Path(d))
+                rows=[self.row('change_pp',change,model='6.3-6'),
+                      self.row('nn_minus_non_nn_pp',new,model='gpt-6.3-astra'),
+                      self.row('nn_minus_non_nn_pp',old)]
+                self.append_rows(a,rows,'endpoint')
+                self.assertEqual(delivery.load_ledger(a.ledger)[0]['value'],change)
+        with tempfile.TemporaryDirectory() as d:
+            a=self.args(Path(d))
+            with self.assertRaises(ValueError):
+                self.append_rows(a,[self.row('change_pp','0',model='6.3-6'),
+                                    self.row('nn_minus_non_nn_pp',''),
+                                    self.row('nn_minus_non_nn_pp','3',model='gpt-6.3-astra')],'bad')
+            self.assertFalse(a.ledger.exists())
+
+    def test_rounded_mean_and_partial_endpoint_scope(self):
+        with tempfile.TemporaryDirectory() as d:
+            a=self.args(Path(d))
+            rows=[self.row('nn_minus_non_nn_pp',v,round=r)
+                  for r,v in [('3','-1.00'),('1','-1.01'),('2','-1.01'),('mean','-1.01')]]
+            self.append_rows(a,rows,'rounded')
+            # Unknown endpoint identifiers have no endpoint mapping in this schema.
+            self.append_rows(a,[self.row('change_pp','-3',model='future-pair')],'unmapped')
+            # An explicit missing endpoint propagates to the mapped change.
+            self.append_rows(a,[self.row('nn_minus_non_nn_pp','',model='gpt-6.3-astra'),
+                                self.row('change_pp','',model='6.3-6')],'missing')
+            # A different study cannot supply an operand for this study.
+            a.study='other'
+            self.append_rows(a,[self.row('nn_pct','90'),self.row('non_nn_pct','80')],'other')
+
     def test_replay_detects_prediction_mismatch(self):
         import numpy as np
         z=dict(y_true=np.array([0,1]),y_pred=np.array([0,0]),single=np.array([0,0]),
