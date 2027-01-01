@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>Heuristic Learning vs. Neural Networks as Coding Agents Get Stronger | Dengzhe Hou</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fbfaf6;color:#172c40;font:17px/1.55 system-ui,sans-serif}main,nav,footer{width:min(1190px,90%);margin:auto}nav,footer,.heading,.links{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}nav,footer{padding:21px 0;font-size:15px}nav{border-bottom:1px solid #cccfc9}nav strong{font-size:21px;letter-spacing:-.04em}a{color:#075e69;text-underline-offset:4px}nav a{text-decoration:none}a:hover{text-decoration:underline}header,.grid{display:grid;grid-template-columns:1fr 1.14fr;gap:4%;align-items:center;padding:58px 0}h1,h2,h3{font-family:Georgia,serif;line-height:1.08;font-weight:500;margin:0;text-wrap:balance}h1{font-size:clamp(40px,4.1vw,65px);letter-spacing:-.042em}h2{font-size:clamp(33px,3.2vw,49px);letter-spacing:-.03em}h3{font-size:29px}small,figcaption,footer,.note{font-size:14px;color:#486077}figure{margin:0}img{width:100%;height:auto;display:block;border:1px solid #d7ddd9}figcaption{margin-top:9px}.tag,label,summary{font:600 13px/1.5 ui-monospace,monospace;color:#086865;letter-spacing:.065em;text-transform:uppercase}.tag{margin:0 0 15px}.links{justify-content:start;font-size:15px}section{border-top:1px solid #c5cfcf;padding:42px 0}select{display:block;background:white;color:inherit;font:16px system-ui;padding:10px;border:1px solid #98aeae;margin-top:6px;border-radius:4px}.grid{align-items:start;padding:26px 0 0}.chart{background:#112f43;color:white;padding:26px 32px;border-radius:8px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;font-weight:500;padding:11px 0}td:last-child{text-align:right}thead th{font-size:13px;color:#c2dbdf}tbody th{width:23%}.chart td:nth-child(2){width:54%}details th,details td{text-align:left!important;width:auto!important;font-size:14px;color:#172c40}i{display:block;background:#80d3c5;height:15px}output{display:block;font:30px Georgia;color:#ffd49d;margin-top:12px}.chart small{color:#c2dbdf}.text p:first-child{margin-top:0}article{border-top:3px solid #087c76;padding:20px 0}article+article{border-color:#bd6235}summary{cursor:pointer}footer{border-top:1px solid #c5cfcf}
+@media(max-width:850px){header,.grid{grid-template-columns:1fr;gap:24px}header{padding:32px 0}.chart{padding:18px 15px}body{font-size:16px}nav{gap:10px}nav .links{gap:12px}th,td{font-size:14px}.chart td:nth-child(2){width:46%}h1{font-size:clamp(37px,8vw,52px)}section{padding:30px 0}}
+#results thead th{color:#075e69;border-bottom:1px solid #adbebb}
+#results table :is(th,td){width:auto;text-align:right;font-size:clamp(13px,1.3vw,17px)}
+#results tr :first-child{text-align:left}
+#results .chart{align-self:start}
+#results .note{margin-bottom:0}
+#results .chart p{margin:8px 0;font-size:15px}
+#results .chart strong{color:#ffd49d}
+#results .chart small{display:block;margin-top:12px}
+</style></head><body>
+<nav><strong>HL-vs-NN</strong><div class="links"><a href="#results">Test</a><a href="#development">Development</a><a href="#design">Design</a><a href="#programs">Programs</a></div></nav>
+<main>
+<header><div><p class="tag">HL-vs-NN · Tohoku University</p>
+<h1>Heuristic Learning vs. Neural Networks as Coding Agents Get Stronger</h1>
+<p><a href="mailto:dengzhe.hou.a5@tohoku.ac.jp">Dengzhe Hou</a><br><small>Tohoku University</small></p>
+<p>How does the accuracy gap change when a coding agent gets the same opportunity to improve both kinds of program?</p>
+<div class="links"><a href="https://github.com/dengzhe-hou/HL-vs-NN/tree/64dab956ff33674724a80e68eea9a9c86b79b56a">Code ↗</a><a href="https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN-predictions">Hugging Face ↗</a></div></div>
+<figure><a href="fig1.png"><img src="fig1.png" width="1536" height="1024" alt="A fixed neural baseline on the left and parallel searches for neural and non-neural classifiers on the right."></a><figcaption>Fig. 1 · Both routes get the same search budget in our study (right). The bars illustrate the design. Click to enlarge.</figcaption></figure></header>
+<section id="results"><div class="heading"><div><p class="tag">01 / Official test · R1+A · Full training split</p><h2>How the gap changed</h2></div>
+<label>Dataset<select id="domain"><option>CIFAR-10</option><option>CIFAR-100</option><option>Speech Commands v2</option><option>Covertype</option><option>AG News</option></select></label></div>
+<div class="grid" aria-live="polite"><div class="text"><p id="finding"></p><table aria-label="Mean test accuracy and signed gap across three searches"><thead><tr><th>Agent</th><th>Neural</th><th>Non-neural</th><th>Gap (pp)</th></tr></thead><tbody id="scores"></tbody></table>
+<p class="note">Each row averages three searches. The gap is neural accuracy minus non-neural accuracy in percentage points (pp). We calculate differences before rounding.</p></div>
+<div class="chart"><small>Mean gap change · GPT-6.3 minus GPT-6</small><output id="delta"></output><p id="rounds"></p><small>95% intervals for the change (pp)</small><p id="paired"></p><p id="between"></p></div></div>
+<p class="note">The searches share a fitting seed and data splits. The paired bootstrap resamples test examples. The t interval measures variation across three searches. <a href="https://github.com/dengzhe-hou/HL-vs-NN/blob/64dab956ff33674724a80e68eea9a9c86b79b56a/results/MAIN.md">All five datasets ↗</a> · <a href="https://github.com/dengzhe-hou/HL-vs-NN/blob/64dab956ff33674724a80e68eea9a9c86b79b56a/protocol/PROTOCOL.md">Protocol ↗</a></p></section>
+<section id="development"><div class="heading"><div><p class="tag">02 / Development results</p><h2>Compare the accuracy gaps</h2></div>
+<label>Data and hardware<select><option>CIFAR-10 · V100</option><option>CIFAR-10 · A100</option><option>CIFAR-100 · A100</option></select></label></div>
+<div class="grid"><div class="text"><p>Subtract the non-neural program’s accuracy from the neural program’s accuracy. A positive gap means the neural program scored higher.</p><p id="explain"></p><details id="history"><summary>GPT-6.2 repair history</summary><p>Before repair, the non-neural program classified 3,787 of 5,000 examples correctly, a gap of 19.70 points. After repair, it classified 4,326 correctly. The neural program classified 4,772 correctly. The revised gap is 446 ÷ 5,000 × 100 = 8.92 points. The endpoint change is unchanged.</p></details><details><summary>Correct predictions out of 5,000</summary><table><thead><tr><th>Agent</th><th>Neural</th><th>Non-neural</th></tr></thead><tbody id="counts"></tbody></table></details><p class="note">Each setting uses one search and one fitting seed. We chose the programs and measured their accuracy on the same development split, so these estimates may be optimistic.</p></div>
+<div class="chart" aria-live="polite"><table aria-label="Development accuracy gap in percentage points"><thead><tr><th>Agent</th><th colspan="2">Gap in percentage points</th></tr></thead><tbody></tbody></table><output></output><small>Change from GPT-6 to GPT-6.3 · R1+A</small></div></div></section>
+<section id="design"><p class="tag">03 / Study design</p><h2>How the search works</h2><div class="grid">
+<div>Each of three successive releases (GPT-6 Astra, GPT-6.2 Astra and GPT-6.3 Astra) revises the two starting programs separately. We use release order as a proxy for coding ability. Both routes share the same data, hardware, repair limits and 4,200-second fitting budget per candidate.</div>
+<div>Each route starts with four independent rewrites (R1). The best valid program on the feedback split becomes the parent for four revisions (A). We choose among all eight by correct count on a separate selection split hidden from the agent. Ties favor R1, then the earlier candidate.</div></div></section>
+<section id="programs"><p class="tag">04 / Image classification</p><h2>Two starting programs</h2><div class="grid">
+<article><h3>ResNet-18</h3><p>The neural route trains a residual network for 200 epochs. Gradients update the filters that turn pixels into features and the classifier that maps them to labels.</p></article>
+<article><h3>Fisher vectors and ridge regression</h3><p>The non-neural route summarizes local descriptors as a Fisher vector and fits a linear classifier with a ridge penalty. Programs may stack learned features, but cannot use neural modules or gradient descent.</p></article></div>
+<p class="note">Both routes exclude external training data and pretrained weights. <a href="https://github.com/dengzhe-hou/HL-vs-NN/tree/64dab956ff33674724a80e68eea9a9c86b79b56a/provenance">Source maps and repair records ↗</a></p></section></main>
+<footer><span>HL-vs-NN · Research materials</span><a href="https://github.com/dengzhe-hou/HL-vs-NN/blob/main/LICENSE">MIT + NO CLAUDE License (MITNC-1.0)</a></footer>
+<script>
+const official=[[[[96.49, 78.56333333333333, 17.926666666666666], [96.43, 85.86666666666666, 10.563333333333333], [97.80666666666667, 87.80666666666667, 10.0]], [-7.926666666666667, -8.52, -7.336666666666667, -13.421736006393974, -2.4315973269393583], [-9.76, -8.55, -5.47]], [[[81.05333333333333, 53.07333333333333, 27.98], [82.05333333333333, 61.803333333333335, 20.25], [86.08, 66.05333333333333, 20.026666666666667]], [-7.953333333333333, -8.673416666666666, -7.23, -16.22622930339995, 0.3195626367332842], [-7.09, -11.63, -5.14]], [[[97.6980160533091, 86.87263365137059, 10.825382401938512], [97.90095411176738, 93.14856883234893, 4.752385279418446], [98.24322277752536, 95.84128426472816, 2.4019385127972135]], [-8.4234438891413, -8.896032106618204, -7.956989247311828, -12.863076799142554, -3.983810979140042], [-10.48614266242617, -7.442071785552022, -7.342117219445706]], [[[75.54662962779706, 78.26452161661, -2.717891988812942], [81.86915524517046, 82.94921999250741, -1.0800647473369478], [85.10469606685845, 84.2223722312149, 0.8823238356435503]], [3.6002158244564924, 3.517925387411968, 3.6809747560783093, -0.6573998035538957, 7.857831452466881], [1.8439914329942817, 3.688513002481039, 5.2681430378941565]], [[[92.91666666666667, 93.23245614035088, -0.3157894736842105], [93.03070175438596, 93.19736842105263, -0.16666666666666666], [94.28508771929825, 94.38157894736842, -0.09649122807017543]], [0.21929824561403508, -0.11842105263157894, 0.5482456140350878, -0.8932373202925334, 1.3318338115206036], [-0.13157894736842105, 0.06578947368421052, 0.7236842105263158]]];
+const domain=document.getElementById('domain');
+const fmt=x=>x.toFixed(2).replace('-','−');
+function showTest(){
+ const idx=domain.selectedIndex, [scores,[change,lo,hi,low,high],runs]=official[idx];
+ const put=(id,s)=>document.getElementById(id).textContent=s;
+ put('finding',[
+ 'The neural lead narrowed from 17.93 to 10.00 points on CIFAR-10. At 10% of the training data, the mean gap widened, though that change was uncertain.',
+ 'The neural lead narrowed from 27.98 to 20.03 points on CIFAR-100. The interval across searches includes zero. At 10% of the training data, the mean gap widened.',
+ 'The neural lead narrowed from 10.83 to 2.40 points on Speech Commands v2.',
+ 'On Covertype, a 2.72-point non-neural lead became a 0.88-point neural lead. The interval across searches includes zero.',
+ 'The two routes were within one point on AG News at both endpoints. The first search moved in the opposite direction from the mean.'
+ ][idx]);
+ document.getElementById('scores').innerHTML=scores.map(([n,h,g],i)=>'<tr><th scope="row">'+['GPT-6','GPT-6.2','GPT-6.3'][i]+'</th><td>'+fmt(n)+'%</td><td>'+fmt(h)+'%</td><td>'+fmt(g)+'</td></tr>').join('');
+ put('delta',fmt(change)+' percentage points');
+ put('rounds','Searches 1, 2 and 3 (pp)  ·  '+runs.map(fmt).join(' / '));
+ put('paired','Test examples  ·  ['+fmt(lo)+', '+fmt(hi)+']');
+ put('between','Searches  ·  ['+fmt(low)+', '+fmt(high)+']');
+}
+domain.onchange=showTest;showTest();
+
+const counts=[[[4827,4020],[4772,4326],[4877,4441]],[[4831,3868],[4809,4325],[4891,4364]],[[4109,2696],[4146,3015],[4380,3306]]];
+const data=counts.map(rows=>rows.map(([nn,hl])=>(nn-hl)/50));
+const selector=document.querySelector('#development select');
+function render(){
+ document.getElementById("history").hidden=selector.selectedIndex!==0;
+ const a=data[selector.selectedIndex], delta=(a[2]-a[0]).toFixed(2);
+ document.querySelector('#counts').innerHTML=counts[selector.selectedIndex].map(([nn,hl],i)=>'<tr><th scope="row">'+['GPT-6','GPT-6.2','GPT-6.3'][i]+'</th><td>'+nn+'</td><td>'+hl+'</td></tr>').join('');
+ document.querySelector('#development .chart tbody').innerHTML=a.map((v,i)=>'<tr><th scope="row">'+['GPT-6','GPT-6.2','GPT-6.3'][i]+'</th><td><i style="width:'+v/30*100+'%"></i></td><td>'+v.toFixed(2)+'</td></tr>').join('');
+ document.querySelector('#development output').textContent=delta.replace('-','−')+' points';
+ document.querySelector('#explain').textContent='The gap '+(a[1]>a[0]?'first widened, then narrowed':a[2]>a[1]?'first narrowed, then widened':'narrowed with each release')+' and ended '+Math.abs(delta).toFixed(2)+' percentage points below its starting value.';
+}
+selector.onchange=render;render()
+</script></body></html>
