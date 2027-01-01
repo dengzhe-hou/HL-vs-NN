@@ -5,3 +5,4 @@ data/raw/
 *.npz
 analysis/numbers.json
 analysis/results.json
+results/local/

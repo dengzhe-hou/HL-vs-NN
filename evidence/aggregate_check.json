@@ -1,0 +1,10 @@
+{
+  "aggregate_rows": 905,
+  "independent_gap_and_change_fields_compared": 1600,
+  "gap_and_endpoint_rows_checked": 320,
+  "logical_count_rows": 420,
+  "failed_count_rows": 6,
+  "result": "passed",
+  "scope": "Aggregate comparison and arithmetic only. No new prediction recount or model execution.",
+  "independent_report": "Claude Code report dated 2027-01-01, model requested claude-opus-5-6, effort medium; actual settings not independently verified here."
+}

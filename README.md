@@ -1,41 +1,52 @@
 # HL-vs-NN
 
-Reproducibility code for **Heuristic Learning vs. Neural Networks as Coding Agents Get Stronger**. Dengzhe Hou, Graduate School of Information Sciences, Tohoku University.
+Private reproducibility code for **Heuristic Learning vs. Neural Networks as Coding Agents Get Stronger**, Dengzhe Hou, Tohoku University. Keep this resource private. The existing custom MIT-NC license is preserved in [LICENSE](LICENSE). Third-party data and dependencies keep their own terms.
 
-Open [site/index.html](site/index.html) locally in a browser to compare the three image settings. No server or build step is required. The page uses development data only. Expand the correct counts to check each gap against 5,000 selection examples.
+The [English protocol](protocol/PROTOCOL.md) and [frozen configuration](protocol/frozen.json) describe the matched comparison without launching experiments. [Five-domain official results](results/MAIN.md) use only approved aggregate numbers checked against the independent recount. [Import instructions](results/README.md) support new agent versions, datasets and independent rounds without overwriting history. Gap always means neural minus non-neural accuracy in percentage points. Endpoint change is the newer gap minus the older gap. Domains are reported separately.
 
-The archive preserves unsuccessful attempts as well as scored programs. Two original, unscored text classifiers have syntax errors. See [historical_syntax_failures.json](historical_syntax_failures.json) for their paths and line numbers. Use the valid attempts in the candidate indexes for reruns.
+## One-command CPU check
 
-## Recount development results
-
-Use Python 3.11 or newer. For CPU recounting install NumPy and Matplotlib. For fitting, see `requirements.txt`. Those are the candidate package's existing pins, not an environment lock. Exact observed package versions from this delivery's checks are in `VALIDATION_ENVIRONMENT.json`.
-
-Download `development_artifacts.zip` from the private dataset https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN with your own authenticated account, and extract it into this checkout. It contains matching programs, development predictions and split indices. No third-party original inputs are bundled.
+Use the existing local Python environment with NumPy, PyTorch, torchvision and scikit-learn. The historical package requirements are in `requirements.txt`; observed versions are in `VALIDATION_ENVIRONMENT.json`. No installation, download or model request is performed by these commands. On Linux with user systemd, run from this checkout
 
 ```bash
-python analysis/recount.py
-python analysis/recount_more.py
-cd analysis
-python derive.py
-python make_tables.py
-python make_short.py
+bash tools/cpu.sh smoke --data-root "$HL_DEV_DATA" --out out/smoke-001
 ```
 
-Recounting asserts that predictions match recorded counts and that full-pass, single-example and shuffled predictions agree. It does not train models or read official test scores. Development scores served to choose programs and may be optimistic. Main image comparisons use one search and fitting seed per setting.
+`HL_DEV_DATA` must point to an authorized local directory containing prepared Covertype development inputs `tabular.npy` (float32, 15,120 × 54) and `tabular_y.npy` (integer labels 0–6). Keep inputs outside Git. Set `HL_PYTHON` to the existing interpreter if needed and `HL_CPU` to an admitted CPU (default 0). The wrapper enforces one CPU quota, one CPU affinity, 3 GiB RAM, zero swap and one thread per numerical library, and hides GPUs. If user systemd is unavailable, arrange equivalent hard limits before running; the wrapper stops on failure.
 
-## Fit a classifier
+This command fits both unchanged tabular P0 candidates, using the first 16 fit rows of each class under the frozen fit indices, then evaluates the same 64-row select prefix. Each fit has a 60 second limit. It saves candidate copies, subset indices, batch/single/shuffle predictions, metrics, route fit/prediction times and the signed gap in a fresh output directory. It independently recounts each prediction file. `cost.json` records observed wall/CPU time, RSS, effective hard limits and zero model calls. Reusing an output directory fails rather than overwriting it.
 
-Obtain source datasets under their own terms using `evaluate/download.sh`, then run `evaluate/prepare.py`. Downloads and training are separate user-run steps, not part of this private delivery validation.
+**Real-input fitting remains unverified in this delivery.** The assigned local dataset package contains development predictions and indices, but no third-party input arrays. The complete smoke command passed a clearly identified artificial interface fixture; that is not a real Covertype result. Authorized inputs are required before claiming this part complete. See [validation evidence](evidence/VALIDATION.md).
+
+## Replay existing development predictions
+
+The assigned private development archive is sufficient for a low-cost, measured two-route historical recount without fitting
 
 ```bash
-python run_program.py --dataset tabular --route non_nn \
-  --program programs/tabular/pilot/P0/non_nn/candidate.py --out out/tabular_p0
+bash tools/cpu.sh replay --archive "$HL_DEV_ARCHIVE" --out out/replay-001
 ```
 
-The default `--part dev` uses feedback and select sets. `--part test` is an explicit future test-scoring operation and has not been run in this delivery. Most image and speech programs require a suitable GPU. Programs execute in the scorer process. Source checks enforce research route rules, not process isolation. Hardware-dependent timed training may change outcomes.
+Point `HL_DEV_ARCHIVE` to the authorized local `development_artifacts.zip`. The command reads both tabular P0 select predictions directly from the archive, checks labels, recorded counts, singleton and shuffled agreement, and prints neural minus non-neural gap. The observed historical counts are 1,555 versus 1,627 out of 1,890, giving **−3.810 pp**. Measured replay cost was approximately 0.05 s inside Python and 0.10 s for the controlled service, with 18.6 MiB service peak memory in the final-wrapper rerun recorded in the evidence. Cost depends on the host and caches.
 
-## Contents
+Smoke fits existing candidates on a small development subset. Historical replay checks already saved predictions. Neither generates code or measures a new coding agent. A formal new-agent search requires all fixed candidate opportunities, independent rounds, hardware, information boundaries, failures and official-test isolation in the protocol, with separate authorization and recorded actual cost. No new official evaluation or model search was run here.
 
-`programs/` contains generated code, candidate indexes and measured development metadata. `data/splits/` contains index lists, not source data. `evaluate/` contains source checks, evaluators and data preparation. `analysis/` contains development recounting and table/figure scripts. Sanitized attempt traces and per-example predictions are in the private dataset. Raw prompts, conversations, failure logs, internal notes, third-party raw data and paper/supplement materials are excluded from this delivery.
+## Results and extension
 
-The existing custom **MIT-NC** license is preserved in `LICENSE`. It covers project code and generated outputs including development predictions. It is not standard MIT. Third-party data and dependencies retain their own terms. Keep this resource private. No Pages, Space or deployment has been configured by this package.
+```bash
+mkdir -p out
+python delivery.py table
+python delivery.py summarize > out/formal-results.csv
+python delivery.py import --csv new_summary.csv --study approved-next-study \
+  --source approved-local-recount --batch next-agent-round1 \
+  --kind formal_test --split test
+```
+
+The ledger is append-only. Formal test, smoke and historical replay records use different kinds and splits. Missing rounds remain missing and do not become zero or a two-round mean. New agent/model and dataset identifiers are accepted without changing historical rows. The importer checks arithmetic and record identity; it does not run experiments or infer sample intervals from aggregate scores. See [the schema and append rules](results/README.md).
+
+## Existing artifacts
+
+`programs/` preserves generated candidates, indexes and measured development metadata. `data/splits/` contains indices rather than source data. `evaluate/` preserves the existing evaluators. `run_program.py` remains the full existing-candidate fit entry point; it can access official tests only through its explicit `--part test` option and is not called by the delivery smoke. Most image and speech candidates require suitable authorized hardware.
+
+The private development archive supplies predictions for the existing `analysis/recount.py` and `analysis/recount_more.py` scripts. Development selection results can be optimistic. Two historical unscored text candidates retain syntax errors as recorded in [historical_syntax_failures.json](historical_syntax_failures.json). Use valid attempts from the candidate indexes. No candidate source was modified.
+
+`site/index.html` is the pre-existing local development-only comparison page and is not an official-result view. It was not edited or deployed. Official per-example predictions, raw third-party inputs, prompts, credentials and internal host paths are not added to this delivery. The receiving coordinator owns remote push, privacy readback and independent review.

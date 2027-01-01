@@ -1,0 +1,57 @@
+{
+  "id": "hl-five-domains-20270101",
+  "scope": "Frozen record for future adapters, not authorization to launch experiments",
+  "agents": ["gpt-6-astra", "gpt-6.2-astra", "gpt-6.3-astra"],
+  "routes": ["nn", "non_nn"],
+  "independent_search_rounds": [1, 2, 3],
+  "fit_seed": 0,
+  "search": {
+    "start": "Each agent and route starts independently from its frozen P0",
+    "r1_candidates_per_cell": 4,
+    "a_candidates_per_cell": 4,
+    "parent": "Highest feedback correct count among valid R1; lower index wins ties",
+    "r1_delivery": "Highest select correct count among valid R1; lower index wins ties",
+    "a_delivery": "Highest select correct count among valid R1 and A; ties prefer R1 then lower index",
+    "failure_consumes_slot": true,
+    "routine_repairs_per_candidate": 2,
+    "historical_exception": "One further authorized repair for all 13 search slots still failed after two repairs, before official opening. Parents and existing descendants frozen. Not a new standing allowance.",
+    "requested_effort": "medium",
+    "requested_speed": "ordinary/default",
+    "generation_tools": 0,
+    "generation_token_cap": null,
+    "generation_token_cap_note": "No common numerical token cap established by the read-only frozen records. Preserve original request settings and record actual usage. Do not invent or silently impose a new cap."
+  },
+  "evaluation": {
+    "fit_seconds": 4200,
+    "cpu_per_candidate": 1,
+    "library_threads": 1,
+    "gpu_per_candidate": 1,
+    "torch_memory_cap_gib": 40,
+    "gpu_reserved_gib_min": 4,
+    "gpu_reserved_fraction_min": 0.1,
+    "fit_shares_pct": [1, 10, 100],
+    "single_check": "All rows except Covertype official test uses fixed 10000 of 565892 rows",
+    "tabular_single_seed": 20261231,
+    "score": "Top-1 integer correct / total on all evaluation rows",
+    "batch_single_shuffle_equal": true
+  },
+  "datasets": {
+    "cifar10": {"fit":40000,"feedback":5000,"select":5000,"test":10000,"classes":10},
+    "cifar100": {"fit":40000,"feedback":5000,"select":5000,"test":10000,"classes":100},
+    "tabular": {"name":"Covertype","fit":11340,"feedback":1890,"select":1890,"test":565892,"classes":7},
+    "text": {"name":"AG News","fit":96000,"feedback":12000,"select":12000,"test":7600,"classes":4},
+    "speech": {"name":"Speech Commands v2","fit":84843,"feedback":4982,"select":4999,"test":11005,"classes":35}
+  },
+  "reporting": {
+    "primary_policy": "A means R1+A final delivery",
+    "gap": "100 * (nn_correct - non_nn_correct) / total",
+    "endpoint_change": "gap(gpt-6.3-astra) - gap(gpt-6-astra)",
+    "unit": "percentage points",
+    "round_average": "Arithmetic mean of all three rounds; missing if any required round missing",
+    "domains_pooled": false,
+    "sample_interval": {"generator":"PCG64","seed":0,"resamples":10000,"percentiles":[2.5,97.5],"pairing":"Same test row across both routes, endpoints and rounds"},
+    "round_interval": {"rounds":3,"ddof":1,"critical_value":4.303,"formula":"mean +/- 4.303 * sample_sd / sqrt(3)"},
+    "conclusion_rule": "e6940. If both absolute endpoint mean gaps are strictly below 1 pp, close to tied. Otherwise describe whether the initially leading side's advantage decreased. Initial exact tie outside threshold is undecided. Intervals do not change this rule."
+  },
+  "smoke": {"dataset":"tabular","fit_per_class":16,"select_prefix":64,"seed":0,"fit_seconds":60,"device":"cpu","program":"unchanged tabular pilot/P0 for each route","formal_result":false}
+}

@@ -1,0 +1,14 @@
+{
+  "wall_seconds": 6.751109939068556,
+  "cpu_seconds": 2.336755,
+  "peak_rss_kib": 632480,
+  "python": "3.13.12",
+  "affinity": [
+    0
+  ],
+  "cpu_max": "100000 100000",
+  "memory_max": "3221225472",
+  "paid_usd": 0,
+  "model_calls": 0,
+  "gpu_used": false
+}

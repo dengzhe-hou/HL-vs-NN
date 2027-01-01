@@ -1,0 +1,10 @@
+{
+  "kind": "historical_replay",
+  "split": "select",
+  "dataset": "tabular",
+  "program": "frozen P0",
+  "nn_correct": 1555,
+  "non_nn_correct": 1627,
+  "n": 1890,
+  "nn_minus_non_nn_pp": -3.8095238095238093
+}
