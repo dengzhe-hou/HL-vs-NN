@@ -10,7 +10,7 @@ The archive preserves unsuccessful attempts as well as scored programs. Two orig
 
 Use Python 3.11 or newer. For CPU recounting install NumPy and Matplotlib. For fitting, see `requirements.txt`. Those are the candidate package's existing pins, not an environment lock. Exact observed package versions from this delivery's checks are in `VALIDATION_ENVIRONMENT.json`.
 
-Download `development_artifacts.zip` from the private dataset https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN with your own authenticated account, and extract it into this checkout. It contains matching programs, development predictions and split indices. No third-party original inputs are bundled.
+Download `development_artifacts.zip` from the private dataset https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN-predictions with your own authenticated account, and extract it into this checkout. It contains matching programs, development predictions and split indices. No third-party original inputs are bundled.
 
 ```bash
 python analysis/recount.py
