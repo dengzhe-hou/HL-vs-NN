@@ -8,20 +8,46 @@ The archive preserves unsuccessful attempts as well as scored programs. Two orig
 
 ## Recount development results
 
-Use Python 3.11 or newer. For CPU recounting install NumPy and Matplotlib. For fitting, see `requirements.txt`. Those are the candidate package's existing pins, not an environment lock. Exact observed package versions from this delivery's checks are in `VALIDATION_ENVIRONMENT.json`.
+Download the [private prediction snapshot](https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN-predictions/tree/bb2996f1b7f9dd16666af70f4595179e80e9607b) with your authenticated account. Run the commands below from that snapshot with Python 3 and NumPy. Leave `development_artifacts.zip` intact alongside `development_index.json`, `development_source_map.json`, `prepare_labels.py` and `reproduce.py`. The archive omits ground truth. Extracting it into this checkout cannot restore the analysis inputs.
 
-Download `development_artifacts.zip` from the private dataset https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN-predictions with your own authenticated account, and extract it into this checkout. It contains matching programs, development predictions and split indices. No third-party original inputs are bundled.
+### Prepare labels locally
+
+Obtain the original datasets under their own terms. Follow [REPRODUCE.md](https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN-predictions/blob/bb2996f1b7f9dd16666af70f4595179e80e9607b/REPRODUCE.md) for dataset order and class encoding. Use zero-based, one-dimensional integer NPY vectors. Never use official test labels for development. Replace `/private` with a private working directory outside both repositories.
+
+Set numerical library threads to one for both workflows.
 
 ```bash
-python analysis/recount.py
-python analysis/recount_more.py
-cd analysis
-python derive.py
-python make_tables.py
-python make_short.py
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 ```
 
-Recounting asserts that predictions match recorded counts and that full-pass, single-example and shuffled predictions agree. It does not train models or read official test scores. Development scores served to choose programs and may be optimistic. Main image comparisons use one search and fitting seed per setting.
+If you already have labels in frozen partition order, put `feedback.npy` and `select.npy` under `/private/dev-labels/<dataset>/` for each of the five dataset IDs below and skip the loop. Otherwise, save each full development label vector in original protocol order as `/private/full-labels/<dataset>.npy`. Extract and encode these labels yourself. The helper slices by frozen indices without sorting, remapping classes or overwriting existing files.
+
+```bash
+for dataset in cifar10 cifar100 tabular text speech; do
+  python prepare_labels.py --dataset "$dataset" --full-labels "/private/full-labels/$dataset.npy" --output /private/dev-labels
+done
+```
+
+### Check predictions
+
+```bash
+python reproduce.py --labels /private/dev-labels --output /private/recount.json
+```
+
+This checks all 1,546 development files against the recorded counts and verifies single-example and shuffled predictions. The JSON compares historical and corrected CIFAR-10 V100 GPT-6.2 selections. Corrected R1+A scores are 4,772 neural and 4,326 non-neural out of 5,000, a gap of 8.92 percentage points. Selection scores may be optimistic because they also determined which programs were chosen.
+
+### Restore the original analysis
+
+For the full development analysis, obtain the [complete protocol checkout](https://github.com/dengzhe-hou/HL-vs-NN/tree/64dab956ff33674724a80e68eea9a9c86b79b56a) at that exact revision under `/private/full-protocol`. Run the prediction check separately, as restoration skips that check. Start in the prediction snapshot and choose a destination that does not yet exist.
+
+```bash
+python reproduce.py --labels /private/dev-labels --protocol /private/full-protocol --restore /private/restored-corrected
+cd /private/restored-corrected
+python analysis/recount.py
+python analysis/recount_more.py
+```
+
+For the pre-repair version, run the restore command from the snapshot with `--historical` and a different new destination. Run the same two analysis scripts there. Keep local labels, the restored workspace and its outputs (`analysis/numbers.json`, `analysis/dev_hits.npz` and `analysis/results.json`) private. These steps require no training.
 
 ## Fit a classifier
 
