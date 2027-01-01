@@ -2,7 +2,7 @@
 
 Reproducibility code for **Heuristic Learning vs. Neural Networks as Coding Agents Get Stronger**. Dengzhe Hou, Tohoku University.
 
-Open [site/index.html](site/index.html) locally in a browser to compare five official test datasets and three development settings. No server or build step is required. The official comparison uses three searches per dataset. See the [protocol and results](https://github.com/dengzhe-hou/HL-vs-NN/tree/delivery/protocol-8901) and the [private dataset](https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN). The development section displays the counts for 5,000 selection examples per setting.
+Open [site/index.html](site/index.html) locally in a browser to compare five official test datasets and three development settings. No server or build step is required. The official comparison uses three searches per dataset. See the [protocol and results](https://github.com/dengzhe-hou/HL-vs-NN/tree/64dab956ff33674724a80e68eea9a9c86b79b56a) and the [private dataset](https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN). The development section displays the counts for 5,000 selection examples per setting.
 
 The archive preserves unsuccessful attempts as well as scored programs. Two original, unscored text classifiers have syntax errors. See [historical_syntax_failures.json](historical_syntax_failures.json) for their paths and line numbers. Use the valid attempts in the candidate indexes for reruns.
 
@@ -10,18 +10,9 @@ The archive preserves unsuccessful attempts as well as scored programs. Two orig
 
 Use Python 3.11 or newer. For CPU recounting install NumPy and Matplotlib. For fitting, see `requirements.txt`. Those are the candidate package's existing pins, not an environment lock. Exact observed package versions from this delivery's checks are in `VALIDATION_ENVIRONMENT.json`.
 
-Download `development_artifacts.zip` from the private dataset https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN with your own authenticated account, and extract it into this checkout. It contains matching programs, development predictions and split indices. No third-party original inputs are bundled.
+Use the [private dataset card](https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN) for the prediction-only archive and recount instructions. Supply the labels locally from the original datasets. The historical analysis scripts in this checkout expect local labels. The [complete protocol source maps](https://github.com/dengzhe-hou/HL-vs-NN/tree/64dab956ff33674724a80e68eea9a9c86b79b56a/provenance) cover all searches, tuning and repairs. This site branch retains an earlier code snapshot.
 
-```bash
-python analysis/recount.py
-python analysis/recount_more.py
-cd analysis
-python derive.py
-python make_tables.py
-python make_short.py
-```
-
-Recounting asserts that predictions match recorded counts and that full-pass, single-example and shuffled predictions agree. It does not train models or read official test scores. Development scores served to choose programs and may be optimistic. These development image comparisons use one search and fitting seed per setting.
+For CIFAR-10 V100, the repaired GPT-6.2 non-neural selection scored 4,326/5,000 against 4,772/5,000 for the neural program. The gap is 8.92 percentage points. The earlier 3,787/5,000 and 19.70 points describe the pre-repair snapshot. The GPT-6 to GPT-6.3 change remains −7.42 points. Development results reuse the selection split and may be optimistic.
 
 ## Fit a classifier
 
