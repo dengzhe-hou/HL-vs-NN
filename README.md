@@ -1,8 +1,8 @@
 # HL-vs-NN
 
-Reproducibility code for **Heuristic Learning vs. Neural Networks as Coding Agents Get Stronger**. Dengzhe Hou, Graduate School of Information Sciences, Tohoku University.
+Reproducibility code for **Heuristic Learning vs. Neural Networks as Coding Agents Get Stronger**. Dengzhe Hou, Tohoku University.
 
-Open [site/index.html](site/index.html) locally in a browser to compare the three image settings. No server or build step is required. The page uses development data only. Expand the correct counts to check each gap against 5,000 selection examples.
+Open [site/index.html](site/index.html) locally in a browser to compare five official test datasets and three development settings. No server or build step is required. The official comparison uses three searches per dataset. See the [protocol and results](https://github.com/dengzhe-hou/HL-vs-NN/tree/delivery/protocol-8901) and the [private dataset](https://huggingface.co/datasets/dengzhe-hou/HL-vs-NN). The development section displays the counts for 5,000 selection examples per setting.
 
 The archive preserves unsuccessful attempts as well as scored programs. Two original, unscored text classifiers have syntax errors. See [historical_syntax_failures.json](historical_syntax_failures.json) for their paths and line numbers. Use the valid attempts in the candidate indexes for reruns.
 
@@ -21,7 +21,7 @@ python make_tables.py
 python make_short.py
 ```
 
-Recounting asserts that predictions match recorded counts and that full-pass, single-example and shuffled predictions agree. It does not train models or read official test scores. Development scores served to choose programs and may be optimistic. Main image comparisons use one search and fitting seed per setting.
+Recounting asserts that predictions match recorded counts and that full-pass, single-example and shuffled predictions agree. It does not train models or read official test scores. Development scores served to choose programs and may be optimistic. These development image comparisons use one search and fitting seed per setting.
 
 ## Fit a classifier
 
