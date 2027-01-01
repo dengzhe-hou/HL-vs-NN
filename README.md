@@ -2,7 +2,9 @@
 
 Reproducibility code for **Heuristic Learning vs. Neural Networks as Coding Agents Get Stronger**. Dengzhe Hou, Graduate School of Information Sciences, Tohoku University.
 
-Open [site/index.html](site/index.html) locally in a browser to compare the three image settings. No server or build step is required. The page uses development data only. Expand the correct counts to check each gap against 5,000 selection examples.
+[Project website](https://dengzhe-hou.github.io/HL-vs-NN/) · [Full source code](https://github.com/dengzhe-hou/HL-vs-NN/tree/64dab956ff33674724a80e68eea9a9c86b79b56a) · [Protocol](https://github.com/dengzhe-hou/HL-vs-NN/blob/64dab956ff33674724a80e68eea9a9c86b79b56a/protocol/PROTOCOL.md) · [Official results](https://github.com/dengzhe-hou/HL-vs-NN/blob/64dab956ff33674724a80e68eea9a9c86b79b56a/results/MAIN.md) · [Source maps](https://github.com/dengzhe-hou/HL-vs-NN/tree/64dab956ff33674724a80e68eea9a9c86b79b56a/provenance)
+
+The website compares five official test datasets and three development settings. Open [site/index.html](site/index.html) locally for the same comparison. The default branch contains the development snapshot. Use the full source code linked above for the official comparison.
 
 The archive preserves unsuccessful attempts as well as scored programs. Two original, unscored text classifiers have syntax errors. See [historical_syntax_failures.json](historical_syntax_failures.json) for their paths and line numbers. Use the valid attempts in the candidate indexes for reruns.
 
