@@ -73,3 +73,5 @@ An external trusted evaluation/recount process exports only the CSV schema in `r
 ## Source record
 
 This translation was checked read-only against the project SPEC, the image repeated-search FROZEN_PLAN, the domain FROZEN sections and subsequent decisions, the extras preregistration (e6537, e6545, e6596, e6633, e6644 and authorized repair amendments), and the independent official recount specification (e6940/e6944). The approved official opening was January 1, 2027 at 13:39:25 JST. The independent Claude report subsequently confirmed the main and statistics summaries. Local evidence locations are supplied to the coordinator outside the distributable repository. No paper or claim was edited.
+
+The subsequent source-only supplement maps all 420 frozen evaluation cells to their actual registered source, retains original selections and official repairs, and records candidate and tuning provenance in [the source guide](../provenance/README.md). It changes no protocol setting, score, split, experiment or claim. Saved source availability does not replace the protected execution and recount artifacts.

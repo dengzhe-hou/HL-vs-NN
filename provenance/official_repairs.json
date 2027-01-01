@@ -1,0 +1,53 @@
+[
+  {
+    "id": "o03123",
+    "kind": "official_repair",
+    "dataset": "cifar10",
+    "program": "p022",
+    "version": "fix1",
+    "source": "programs/recovered/s0498/candidate.py",
+    "state": "byte_equal",
+    "bytes": 14546,
+    "before_sources": [
+      "programs/recovered/s0218/candidate.py"
+    ],
+    "cells": [
+      "o02757",
+      "o02758",
+      "o02759",
+      "o02760"
+    ]
+  },
+  {
+    "id": "o03124",
+    "kind": "official_repair",
+    "dataset": "cifar100",
+    "program": "p018",
+    "version": "fix1",
+    "source": "programs/recovered/s0499/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10116,
+    "before_sources": [
+      "programs/recovered/s0172/candidate.py"
+    ],
+    "cells": [
+      "o02825"
+    ]
+  },
+  {
+    "id": "o03125",
+    "kind": "official_repair",
+    "dataset": "cifar100",
+    "program": "p029",
+    "version": "fix1",
+    "source": "programs/recovered/s0500/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10278,
+    "before_sources": [
+      "programs/recovered/s0312/candidate.py"
+    ],
+    "cells": [
+      "o02849"
+    ]
+  }
+]

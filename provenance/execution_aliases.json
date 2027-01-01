@@ -1,0 +1,209 @@
+[
+  {
+    "dataset": "cifar10",
+    "task": "p006_100",
+    "cells": [
+      "o02715",
+      "o02716"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "cifar10",
+    "task": "p007_100",
+    "cells": [
+      "o02719",
+      "o02720"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "cifar10",
+    "task": "p012_100",
+    "cells": [
+      "o02733",
+      "o02734"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "cifar10",
+    "task": "p021_100",
+    "cells": [
+      "o02753",
+      "o02754"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "cifar10",
+    "task": "p022_100",
+    "cells": [
+      "o02757",
+      "o02758"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "cifar10",
+    "task": "p027_100",
+    "cells": [
+      "o02769",
+      "o02770"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "cifar100",
+    "task": "p020_100",
+    "cells": [
+      "o02829",
+      "o02830"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "cifar100",
+    "task": "p037_100",
+    "cells": [
+      "o02865",
+      "o02866"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "cifar100",
+    "task": "p039_100",
+    "cells": [
+      "o02868",
+      "o02869"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "speech",
+    "task": "p000_100",
+    "cells": [
+      "o03039",
+      "o03040"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "speech",
+    "task": "p001_100",
+    "cells": [
+      "o03041",
+      "o03042"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "speech",
+    "task": "p004_100",
+    "cells": [
+      "o03045",
+      "o03046"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "speech",
+    "task": "p009_100",
+    "cells": [
+      "o03063",
+      "o03064"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "speech",
+    "task": "p013_100",
+    "cells": [
+      "o03068",
+      "o03069"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "speech",
+    "task": "p032_100",
+    "cells": [
+      "o03114",
+      "o03115"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "speech",
+    "task": "p035_100",
+    "cells": [
+      "o03120",
+      "o03121"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "tabular",
+    "task": "p001_100",
+    "cells": [
+      "o02872",
+      "o02873"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "tabular",
+    "task": "p037_100",
+    "cells": [
+      "o02947",
+      "o02948"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "text",
+    "task": "p003_100",
+    "cells": [
+      "o02958",
+      "o02959"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "text",
+    "task": "p012_100",
+    "cells": [
+      "o02980",
+      "o02981"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "text",
+    "task": "p025_100",
+    "cells": [
+      "o03006",
+      "o03007"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "text",
+    "task": "p034_100",
+    "cells": [
+      "o03030",
+      "o03031"
+    ],
+    "basis": "same_opening_index_task"
+  },
+  {
+    "dataset": "text",
+    "task": "p037_100",
+    "cells": [
+      "o03036",
+      "o03037"
+    ],
+    "basis": "same_opening_index_task"
+  }
+]

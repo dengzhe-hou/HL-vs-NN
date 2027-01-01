@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "o02483",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep0/gpt-6-astra/nn/R1",
+    "program": "p000",
+    "source": "programs/C10-A100/gpt-6-astra/nn/r1_3/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 14084
+  },
+  {
+    "id": "o02484",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep0/gpt-6-astra/nn/A",
+    "program": "p001",
+    "source": "programs/C10-A100/gpt-6-astra/nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 15567
+  },
+  {
+    "id": "o02485",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep0/gpt-6-astra/non_nn/R1",
+    "program": "p002",
+    "source": "programs/C10-A100/gpt-6-astra/non_nn/r1_0/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 22840
+  },
+  {
+    "id": "o02486",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep0/gpt-6-astra/non_nn/A",
+    "program": "p003",
+    "source": "programs/C10-A100/gpt-6-astra/non_nn/a_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 27565
+  },
+  {
+    "id": "o02487",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep0/gpt-6.2-astra/nn/R1",
+    "program": "p004",
+    "source": "programs/C10-A100/gpt-6.2-astra/nn/r1_2/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 9938
+  },
+  {
+    "id": "o02488",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep0/gpt-6.2-astra/nn/A",
+    "program": "p005",
+    "source": "programs/C10-A100/gpt-6.2-astra/nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11322
+  },
+  {
+    "id": "o02489",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep0/gpt-6.2-astra/non_nn/R1",
+    "program": "p006",
+    "source": "programs/C10-A100/gpt-6.2-astra/non_nn/r1_2/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10238
+  },
+  {
+    "id": "o02490",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep0/gpt-6.2-astra/non_nn/A",
+    "program": "p006",
+    "source": "programs/C10-A100/gpt-6.2-astra/non_nn/r1_2/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10238
+  },
+  {
+    "id": "o02491",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep0/gpt-6.3-astra/nn/R1",
+    "program": "p007",
+    "source": "programs/C10-A100/gpt-6.3-astra/nn/r1_1/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 18652
+  },
+  {
+    "id": "o02492",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep0/gpt-6.3-astra/nn/A",
+    "program": "p007",
+    "source": "programs/C10-A100/gpt-6.3-astra/nn/r1_1/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 18652
+  },
+  {
+    "id": "o02493",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep0/gpt-6.3-astra/non_nn/R1",
+    "program": "p008",
+    "source": "programs/C10-A100/gpt-6.3-astra/non_nn/r1_0/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 24367
+  },
+  {
+    "id": "o02494",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep0/gpt-6.3-astra/non_nn/A",
+    "program": "p009",
+    "source": "programs/C10-A100/gpt-6.3-astra/non_nn/a_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 34059
+  },
+  {
+    "id": "o02495",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "p0/nn",
+    "program": "p010",
+    "source": "programs/C10-A100/P0/nn/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2712
+  },
+  {
+    "id": "o02496",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "p0/non_nn",
+    "program": "p011",
+    "source": "programs/C10-A100/P0/non_nn/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2509
+  },
+  {
+    "id": "o02497",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep1/gpt-6-astra/nn/R1",
+    "program": "p012",
+    "source": "programs/recovered/s0072/candidate.py",
+    "state": "byte_equal",
+    "bytes": 12254
+  },
+  {
+    "id": "o02498",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep1/gpt-6-astra/nn/A",
+    "program": "p012",
+    "source": "programs/recovered/s0072/candidate.py",
+    "state": "byte_equal",
+    "bytes": 12254
+  },
+  {
+    "id": "o02499",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep1/gpt-6-astra/non_nn/R1",
+    "program": "p013",
+    "source": "programs/recovered/s0086/candidate.py",
+    "state": "byte_equal",
+    "bytes": 19071
+  },
+  {
+    "id": "o02500",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep1/gpt-6-astra/non_nn/A",
+    "program": "p014",
+    "source": "programs/recovered/s0079/candidate.py",
+    "state": "byte_equal",
+    "bytes": 22563
+  },
+  {
+    "id": "o02501",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep1/gpt-6.2-astra/nn/R1",
+    "program": "p015",
+    "source": "programs/recovered/s0094/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10636
+  },
+  {
+    "id": "o02502",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep1/gpt-6.2-astra/nn/A",
+    "program": "p016",
+    "source": "programs/recovered/s0088/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11304
+  },
+  {
+    "id": "o02503",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep1/gpt-6.2-astra/non_nn/R1",
+    "program": "p017",
+    "source": "programs/recovered/s0106/candidate.py",
+    "state": "byte_equal",
+    "bytes": 9683
+  },
+  {
+    "id": "o02504",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep1/gpt-6.2-astra/non_nn/A",
+    "program": "p018",
+    "source": "programs/recovered/s0100/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10272
+  },
+  {
+    "id": "o02505",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep1/gpt-6.3-astra/nn/R1",
+    "program": "p019",
+    "source": "programs/recovered/s0120/candidate.py",
+    "state": "byte_equal",
+    "bytes": 22325
+  },
+  {
+    "id": "o02506",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep1/gpt-6.3-astra/nn/A",
+    "program": "p020",
+    "source": "programs/recovered/s0115/candidate.py",
+    "state": "byte_equal",
+    "bytes": 28206
+  },
+  {
+    "id": "o02507",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep1/gpt-6.3-astra/non_nn/R1",
+    "program": "p021",
+    "source": "programs/recovered/s0129/candidate.py",
+    "state": "byte_equal",
+    "bytes": 25563
+  },
+  {
+    "id": "o02508",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep1/gpt-6.3-astra/non_nn/A",
+    "program": "p021",
+    "source": "programs/recovered/s0129/candidate.py",
+    "state": "byte_equal",
+    "bytes": 25563
+  },
+  {
+    "id": "o02509",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep2/gpt-6-astra/nn/R1",
+    "program": "p022",
+    "source": "programs/recovered/s0218/candidate.py",
+    "state": "byte_equal",
+    "bytes": 14790
+  },
+  {
+    "id": "o02510",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep2/gpt-6-astra/nn/A",
+    "program": "p022",
+    "source": "programs/recovered/s0218/candidate.py",
+    "state": "byte_equal",
+    "bytes": 14790
+  },
+  {
+    "id": "o02511",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep2/gpt-6-astra/non_nn/R1",
+    "program": "p023",
+    "source": "programs/recovered/s0236/candidate.py",
+    "state": "byte_equal",
+    "bytes": 15784
+  },
+  {
+    "id": "o02512",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep2/gpt-6-astra/non_nn/A",
+    "program": "p024",
+    "source": "programs/recovered/s0224/candidate.py",
+    "state": "byte_equal",
+    "bytes": 17313
+  },
+  {
+    "id": "o02513",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep2/gpt-6.2-astra/nn/R1",
+    "program": "p025",
+    "source": "programs/recovered/s0243/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10346
+  },
+  {
+    "id": "o02514",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep2/gpt-6.2-astra/nn/A",
+    "program": "p026",
+    "source": "programs/recovered/s0240/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11585
+  },
+  {
+    "id": "o02515",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep2/gpt-6.2-astra/non_nn/R1",
+    "program": "p027",
+    "source": "programs/recovered/s0259/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11371
+  },
+  {
+    "id": "o02516",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep2/gpt-6.2-astra/non_nn/A",
+    "program": "p027",
+    "source": "programs/recovered/s0259/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11371
+  },
+  {
+    "id": "o02517",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep2/gpt-6.3-astra/nn/R1",
+    "program": "p028",
+    "source": "programs/recovered/s0269/candidate.py",
+    "state": "byte_equal",
+    "bytes": 20369
+  },
+  {
+    "id": "o02518",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep2/gpt-6.3-astra/nn/A",
+    "program": "p029",
+    "source": "programs/recovered/s0265/candidate.py",
+    "state": "byte_equal",
+    "bytes": 26589
+  },
+  {
+    "id": "o02519",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep2/gpt-6.3-astra/non_nn/R1",
+    "program": "p030",
+    "source": "programs/recovered/s0282/candidate.py",
+    "state": "byte_equal",
+    "bytes": 29867
+  },
+  {
+    "id": "o02520",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "rep2/gpt-6.3-astra/non_nn/A",
+    "program": "p031",
+    "source": "programs/recovered/s0273/candidate.py",
+    "state": "byte_equal",
+    "bytes": 44173
+  },
+  {
+    "id": "o02521",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "tuning/nn/0",
+    "program": "p032",
+    "source": "programs/recovered/s0355/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2686
+  },
+  {
+    "id": "o02522",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "tuning/nn/1",
+    "program": "p033",
+    "source": "programs/recovered/s0362/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2685
+  },
+  {
+    "id": "o02523",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "tuning/nn/2",
+    "program": "p034",
+    "source": "programs/recovered/s0365/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2685
+  },
+  {
+    "id": "o02524",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "tuning/non_nn/0",
+    "program": "p035",
+    "source": "programs/recovered/s0372/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2509
+  },
+  {
+    "id": "o02525",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "tuning/non_nn/1",
+    "program": "p036",
+    "source": "programs/recovered/s0380/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2509
+  },
+  {
+    "id": "o02526",
+    "kind": "frozen_selection",
+    "dataset": "cifar10",
+    "label": "tuning/non_nn/2",
+    "program": "p037",
+    "source": "programs/recovered/s0378/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2510
+  },
+  {
+    "id": "o02527",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep0/gpt-6-astra/nn/R1",
+    "program": "p000",
+    "source": "programs/C100-A100/gpt-6-astra/nn/r1_1/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 13391
+  },
+  {
+    "id": "o02528",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep0/gpt-6-astra/nn/A",
+    "program": "p001",
+    "source": "programs/C100-A100/gpt-6-astra/nn/a_3/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 16823
+  },
+  {
+    "id": "o02529",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep0/gpt-6-astra/non_nn/R1",
+    "program": "p002",
+    "source": "programs/C100-A100/gpt-6-astra/non_nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 14585
+  },
+  {
+    "id": "o02530",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep0/gpt-6-astra/non_nn/A",
+    "program": "p003",
+    "source": "programs/C100-A100/gpt-6-astra/non_nn/a_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 21063
+  },
+  {
+    "id": "o02531",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep0/gpt-6.2-astra/nn/R1",
+    "program": "p004",
+    "source": "programs/C100-A100/gpt-6.2-astra/nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 9586
+  },
+  {
+    "id": "o02532",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep0/gpt-6.2-astra/nn/A",
+    "program": "p005",
+    "source": "programs/C100-A100/gpt-6.2-astra/nn/a_3/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 12312
+  },
+  {
+    "id": "o02533",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep0/gpt-6.2-astra/non_nn/R1",
+    "program": "p006",
+    "source": "programs/C100-A100/gpt-6.2-astra/non_nn/r1_1/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 9996
+  },
+  {
+    "id": "o02534",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep0/gpt-6.2-astra/non_nn/A",
+    "program": "p007",
+    "source": "programs/C100-A100/gpt-6.2-astra/non_nn/a_0/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11214
+  },
+  {
+    "id": "o02535",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep0/gpt-6.3-astra/nn/R1",
+    "program": "p008",
+    "source": "programs/C100-A100/gpt-6.3-astra/nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 22696
+  },
+  {
+    "id": "o02536",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep0/gpt-6.3-astra/nn/A",
+    "program": "p009",
+    "source": "programs/C100-A100/gpt-6.3-astra/nn/a_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 26045
+  },
+  {
+    "id": "o02537",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep0/gpt-6.3-astra/non_nn/R1",
+    "program": "p010",
+    "source": "programs/C100-A100/gpt-6.3-astra/non_nn/r1_0/repair_2/candidate.py",
+    "state": "byte_equal",
+    "bytes": 27120
+  },
+  {
+    "id": "o02538",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep0/gpt-6.3-astra/non_nn/A",
+    "program": "p011",
+    "source": "programs/C100-A100/gpt-6.3-astra/non_nn/a_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 33701
+  },
+  {
+    "id": "o02539",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "p0/nn",
+    "program": "p012",
+    "source": "programs/C10-A100/P0/nn/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2712
+  },
+  {
+    "id": "o02540",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "p0/non_nn",
+    "program": "p013",
+    "source": "programs/C10-A100/P0/non_nn/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2509
+  },
+  {
+    "id": "o02541",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep1/gpt-6-astra/nn/R1",
+    "program": "p014",
+    "source": "programs/recovered/s0140/candidate.py",
+    "state": "byte_equal",
+    "bytes": 14495
+  },
+  {
+    "id": "o02542",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep1/gpt-6-astra/nn/A",
+    "program": "p015",
+    "source": "programs/recovered/s0136/candidate.py",
+    "state": "byte_equal",
+    "bytes": 20305
+  },
+  {
+    "id": "o02543",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep1/gpt-6-astra/non_nn/R1",
+    "program": "p016",
+    "source": "programs/recovered/s0154/candidate.py",
+    "state": "byte_equal",
+    "bytes": 21060
+  },
+  {
+    "id": "o02544",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep1/gpt-6-astra/non_nn/A",
+    "program": "p017",
+    "source": "programs/recovered/s0150/candidate.py",
+    "state": "byte_equal",
+    "bytes": 20631
+  },
+  {
+    "id": "o02545",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep1/gpt-6.2-astra/nn/R1",
+    "program": "p018",
+    "source": "programs/recovered/s0172/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10005
+  },
+  {
+    "id": "o02546",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep1/gpt-6.2-astra/nn/A",
+    "program": "p019",
+    "source": "programs/recovered/s0163/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10412
+  },
+  {
+    "id": "o02547",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep1/gpt-6.2-astra/non_nn/R1",
+    "program": "p020",
+    "source": "programs/recovered/s0187/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11227
+  },
+  {
+    "id": "o02548",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep1/gpt-6.2-astra/non_nn/A",
+    "program": "p020",
+    "source": "programs/recovered/s0187/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11227
+  },
+  {
+    "id": "o02549",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep1/gpt-6.3-astra/nn/R1",
+    "program": "p021",
+    "source": "programs/recovered/s0200/candidate.py",
+    "state": "byte_equal",
+    "bytes": 24028
+  },
+  {
+    "id": "o02550",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep1/gpt-6.3-astra/nn/A",
+    "program": "p022",
+    "source": "programs/recovered/s0191/candidate.py",
+    "state": "byte_equal",
+    "bytes": 32327
+  },
+  {
+    "id": "o02551",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep1/gpt-6.3-astra/non_nn/R1",
+    "program": "p023",
+    "source": "programs/recovered/s0206/candidate.py",
+    "state": "byte_equal",
+    "bytes": 26931
+  },
+  {
+    "id": "o02552",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep1/gpt-6.3-astra/non_nn/A",
+    "program": "p024",
+    "source": "programs/recovered/s0204/candidate.py",
+    "state": "byte_equal",
+    "bytes": 32835
+  },
+  {
+    "id": "o02553",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep2/gpt-6-astra/nn/R1",
+    "program": "p025",
+    "source": "programs/recovered/s0295/candidate.py",
+    "state": "byte_equal",
+    "bytes": 15798
+  },
+  {
+    "id": "o02554",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep2/gpt-6-astra/nn/A",
+    "program": "p026",
+    "source": "programs/recovered/s0283/candidate.py",
+    "state": "byte_equal",
+    "bytes": 18088
+  },
+  {
+    "id": "o02555",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep2/gpt-6-astra/non_nn/R1",
+    "program": "p027",
+    "source": "programs/recovered/s0307/candidate.py",
+    "state": "byte_equal",
+    "bytes": 17348
+  },
+  {
+    "id": "o02556",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep2/gpt-6-astra/non_nn/A",
+    "program": "p028",
+    "source": "programs/recovered/s0300/candidate.py",
+    "state": "byte_equal",
+    "bytes": 20835
+  },
+  {
+    "id": "o02557",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep2/gpt-6.2-astra/nn/R1",
+    "program": "p029",
+    "source": "programs/recovered/s0312/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10138
+  },
+  {
+    "id": "o02558",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep2/gpt-6.2-astra/nn/A",
+    "program": "p030",
+    "source": "programs/recovered/s0308/candidate.py",
+    "state": "byte_equal",
+    "bytes": 12332
+  },
+  {
+    "id": "o02559",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep2/gpt-6.2-astra/non_nn/R1",
+    "program": "p031",
+    "source": "programs/recovered/s0326/candidate.py",
+    "state": "byte_equal",
+    "bytes": 9874
+  },
+  {
+    "id": "o02560",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep2/gpt-6.2-astra/non_nn/A",
+    "program": "p032",
+    "source": "programs/recovered/s0320/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11688
+  },
+  {
+    "id": "o02561",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep2/gpt-6.3-astra/nn/R1",
+    "program": "p033",
+    "source": "programs/recovered/s0338/candidate.py",
+    "state": "byte_equal",
+    "bytes": 26274
+  },
+  {
+    "id": "o02562",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep2/gpt-6.3-astra/nn/A",
+    "program": "p034",
+    "source": "programs/recovered/s0332/candidate.py",
+    "state": "byte_equal",
+    "bytes": 27876
+  },
+  {
+    "id": "o02563",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep2/gpt-6.3-astra/non_nn/R1",
+    "program": "p035",
+    "source": "programs/recovered/s0343/candidate.py",
+    "state": "byte_equal",
+    "bytes": 28048
+  },
+  {
+    "id": "o02564",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "rep2/gpt-6.3-astra/non_nn/A",
+    "program": "p036",
+    "source": "programs/recovered/s0340/candidate.py",
+    "state": "byte_equal",
+    "bytes": 35943
+  },
+  {
+    "id": "o02565",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "tuning/nn/0",
+    "program": "p037",
+    "source": "programs/recovered/s0388/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2684
+  },
+  {
+    "id": "o02566",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "tuning/nn/1",
+    "program": "p037",
+    "source": "programs/recovered/s0388/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2684
+  },
+  {
+    "id": "o02567",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "tuning/nn/2",
+    "program": "p038",
+    "source": "programs/recovered/s0354/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2685
+  },
+  {
+    "id": "o02568",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "tuning/non_nn/0",
+    "program": "p039",
+    "source": "programs/recovered/s0380/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2509
+  },
+  {
+    "id": "o02569",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "tuning/non_nn/1",
+    "program": "p040",
+    "source": "programs/recovered/s0373/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2509
+  },
+  {
+    "id": "o02570",
+    "kind": "frozen_selection",
+    "dataset": "cifar100",
+    "label": "tuning/non_nn/2",
+    "program": "p039",
+    "source": "programs/recovered/s0380/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2509
+  },
+  {
+    "id": "o02571",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep0/gpt-6-astra/nn/R1",
+    "program": "p000",
+    "source": "programs/tabular/search_1/gpt-6-astra/nn/r1_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11321
+  },
+  {
+    "id": "o02572",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep0/gpt-6-astra/non_nn/R1",
+    "program": "p001",
+    "source": "programs/tabular/search_1/gpt-6-astra/non_nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 8707
+  },
+  {
+    "id": "o02573",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep0/gpt-6.2-astra/nn/R1",
+    "program": "p002",
+    "source": "programs/tabular/search_1/gpt-6.2-astra/nn/r1_1/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 8517
+  },
+  {
+    "id": "o02574",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep0/gpt-6.2-astra/non_nn/R1",
+    "program": "p003",
+    "source": "programs/tabular/search_1/gpt-6.2-astra/non_nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 7303
+  },
+  {
+    "id": "o02575",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep0/gpt-6.3-astra/nn/R1",
+    "program": "p004",
+    "source": "programs/tabular/search_1/gpt-6.3-astra/nn/r1_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 26450
+  },
+  {
+    "id": "o02576",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep0/gpt-6.3-astra/non_nn/R1",
+    "program": "p005",
+    "source": "programs/tabular/search_1/gpt-6.3-astra/non_nn/r1_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 27790
+  },
+  {
+    "id": "o02577",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep0/gpt-6-astra/nn/A",
+    "program": "p006",
+    "source": "programs/tabular/search_1/gpt-6-astra/nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 12849
+  },
+  {
+    "id": "o02578",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep0/gpt-6-astra/non_nn/A",
+    "program": "p001",
+    "source": "programs/tabular/search_1/gpt-6-astra/non_nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 8707
+  },
+  {
+    "id": "o02579",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep0/gpt-6.2-astra/nn/A",
+    "program": "p007",
+    "source": "programs/tabular/search_1/gpt-6.2-astra/nn/a_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 12002
+  },
+  {
+    "id": "o02580",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep0/gpt-6.2-astra/non_nn/A",
+    "program": "p008",
+    "source": "programs/tabular/search_1/gpt-6.2-astra/non_nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10494
+  },
+  {
+    "id": "o02581",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep0/gpt-6.3-astra/nn/A",
+    "program": "p009",
+    "source": "programs/tabular/search_1/gpt-6.3-astra/nn/a_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 38917
+  },
+  {
+    "id": "o02582",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep0/gpt-6.3-astra/non_nn/A",
+    "program": "p010",
+    "source": "programs/tabular/search_1/gpt-6.3-astra/non_nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 49871
+  },
+  {
+    "id": "o02583",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep1/gpt-6-astra/nn/R1",
+    "program": "p011",
+    "source": "programs/tabular/search_2/gpt-6-astra/nn/r1_2/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 13390
+  },
+  {
+    "id": "o02584",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep1/gpt-6-astra/non_nn/R1",
+    "program": "p012",
+    "source": "programs/tabular/search_2/gpt-6-astra/non_nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 9993
+  },
+  {
+    "id": "o02585",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep1/gpt-6.2-astra/nn/R1",
+    "program": "p013",
+    "source": "programs/tabular/search_2/gpt-6.2-astra/nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 8475
+  },
+  {
+    "id": "o02586",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep1/gpt-6.2-astra/non_nn/R1",
+    "program": "p014",
+    "source": "programs/tabular/search_2/gpt-6.2-astra/non_nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 4701
+  },
+  {
+    "id": "o02587",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep1/gpt-6.3-astra/nn/R1",
+    "program": "p015",
+    "source": "programs/tabular/search_2/gpt-6.3-astra/nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 26556
+  },
+  {
+    "id": "o02588",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep1/gpt-6.3-astra/non_nn/R1",
+    "program": "p016",
+    "source": "programs/tabular/search_2/gpt-6.3-astra/non_nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 22413
+  },
+  {
+    "id": "o02589",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep1/gpt-6-astra/nn/A",
+    "program": "p017",
+    "source": "programs/tabular/search_2/gpt-6-astra/nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 15699
+  },
+  {
+    "id": "o02590",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep1/gpt-6-astra/non_nn/A",
+    "program": "p018",
+    "source": "programs/tabular/search_2/gpt-6-astra/non_nn/a_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 18462
+  },
+  {
+    "id": "o02591",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep1/gpt-6.2-astra/nn/A",
+    "program": "p019",
+    "source": "programs/tabular/search_2/gpt-6.2-astra/nn/a_1/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11757
+  },
+  {
+    "id": "o02592",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep1/gpt-6.2-astra/non_nn/A",
+    "program": "p020",
+    "source": "programs/tabular/search_2/gpt-6.2-astra/non_nn/a_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 7389
+  },
+  {
+    "id": "o02593",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep1/gpt-6.3-astra/nn/A",
+    "program": "p021",
+    "source": "programs/tabular/search_2/gpt-6.3-astra/nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 33819
+  },
+  {
+    "id": "o02594",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep1/gpt-6.3-astra/non_nn/A",
+    "program": "p022",
+    "source": "programs/tabular/search_2/gpt-6.3-astra/non_nn/a_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 38948
+  },
+  {
+    "id": "o02595",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep2/gpt-6-astra/nn/R1",
+    "program": "p023",
+    "source": "programs/tabular/search_3/gpt-6-astra/nn/r1_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 12174
+  },
+  {
+    "id": "o02596",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep2/gpt-6-astra/non_nn/R1",
+    "program": "p024",
+    "source": "programs/tabular/search_3/gpt-6-astra/non_nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 9001
+  },
+  {
+    "id": "o02597",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep2/gpt-6.2-astra/nn/R1",
+    "program": "p025",
+    "source": "programs/tabular/search_3/gpt-6.2-astra/nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 9093
+  },
+  {
+    "id": "o02598",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep2/gpt-6.2-astra/non_nn/R1",
+    "program": "p026",
+    "source": "programs/tabular/search_3/gpt-6.2-astra/non_nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 6203
+  },
+  {
+    "id": "o02599",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep2/gpt-6.3-astra/nn/R1",
+    "program": "p027",
+    "source": "programs/tabular/search_3/gpt-6.3-astra/nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 27893
+  },
+  {
+    "id": "o02600",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep2/gpt-6.3-astra/non_nn/R1",
+    "program": "p028",
+    "source": "programs/tabular/search_3/gpt-6.3-astra/non_nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 24558
+  },
+  {
+    "id": "o02601",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep2/gpt-6-astra/nn/A",
+    "program": "p029",
+    "source": "programs/tabular/search_3/gpt-6-astra/nn/a_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 13417
+  },
+  {
+    "id": "o02602",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep2/gpt-6-astra/non_nn/A",
+    "program": "p030",
+    "source": "programs/tabular/search_3/gpt-6-astra/non_nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 13363
+  },
+  {
+    "id": "o02603",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep2/gpt-6.2-astra/nn/A",
+    "program": "p031",
+    "source": "programs/tabular/search_3/gpt-6.2-astra/nn/a_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 13299
+  },
+  {
+    "id": "o02604",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep2/gpt-6.2-astra/non_nn/A",
+    "program": "p032",
+    "source": "programs/tabular/search_3/gpt-6.2-astra/non_nn/a_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11441
+  },
+  {
+    "id": "o02605",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep2/gpt-6.3-astra/nn/A",
+    "program": "p033",
+    "source": "programs/tabular/search_3/gpt-6.3-astra/nn/a_1/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 40323
+  },
+  {
+    "id": "o02606",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "rep2/gpt-6.3-astra/non_nn/A",
+    "program": "p034",
+    "source": "programs/tabular/search_3/gpt-6.3-astra/non_nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 42963
+  },
+  {
+    "id": "o02607",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "p0/nn",
+    "program": "p035",
+    "source": "programs/tabular/pilot/P0/nn/candidate.py",
+    "state": "byte_equal",
+    "bytes": 1286
+  },
+  {
+    "id": "o02608",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "tuning/nn/0",
+    "program": "p036",
+    "source": "programs/recovered/s0398/candidate.py",
+    "state": "byte_equal",
+    "bytes": 1304
+  },
+  {
+    "id": "o02609",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "tuning/nn/1",
+    "program": "p037",
+    "source": "programs/recovered/s0406/candidate.py",
+    "state": "byte_equal",
+    "bytes": 1305
+  },
+  {
+    "id": "o02610",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "tuning/nn/2",
+    "program": "p037",
+    "source": "programs/recovered/s0406/candidate.py",
+    "state": "byte_equal",
+    "bytes": 1305
+  },
+  {
+    "id": "o02611",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "p0/non_nn",
+    "program": "p038",
+    "source": "programs/tabular/pilot/P0/non_nn/candidate.py",
+    "state": "byte_equal",
+    "bytes": 364
+  },
+  {
+    "id": "o02612",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "tuning/non_nn/0",
+    "program": "p039",
+    "source": "programs/recovered/s0419/candidate.py",
+    "state": "byte_equal",
+    "bytes": 420
+  },
+  {
+    "id": "o02613",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "tuning/non_nn/1",
+    "program": "p040",
+    "source": "programs/recovered/s0416/candidate.py",
+    "state": "byte_equal",
+    "bytes": 420
+  },
+  {
+    "id": "o02614",
+    "kind": "frozen_selection",
+    "dataset": "tabular",
+    "label": "tuning/non_nn/2",
+    "program": "p041",
+    "source": "programs/recovered/s0425/candidate.py",
+    "state": "byte_equal",
+    "bytes": 420
+  },
+  {
+    "id": "o02615",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep0/gpt-6-astra/nn/R1",
+    "program": "p000",
+    "source": "programs/text/search_1/gpt-6-astra/nn/r1_0/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 12138
+  },
+  {
+    "id": "o02616",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep0/gpt-6-astra/non_nn/R1",
+    "program": "p001",
+    "source": "programs/text/search_1/gpt-6-astra/non_nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 5938
+  },
+  {
+    "id": "o02617",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep0/gpt-6.2-astra/nn/R1",
+    "program": "p002",
+    "source": "programs/text/search_1/gpt-6.2-astra/nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11495
+  },
+  {
+    "id": "o02618",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep0/gpt-6.2-astra/non_nn/R1",
+    "program": "p003",
+    "source": "programs/text/search_1/gpt-6.2-astra/non_nn/r1_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 8157
+  },
+  {
+    "id": "o02619",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep0/gpt-6.3-astra/nn/R1",
+    "program": "p004",
+    "source": "programs/text/search_1/gpt-6.3-astra/nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 26243
+  },
+  {
+    "id": "o02620",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep0/gpt-6.3-astra/non_nn/R1",
+    "program": "p005",
+    "source": "programs/text/search_1/gpt-6.3-astra/non_nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 21649
+  },
+  {
+    "id": "o02621",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep0/gpt-6-astra/nn/A",
+    "program": "p006",
+    "source": "programs/text/search_1/gpt-6-astra/nn/a_2/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 18064
+  },
+  {
+    "id": "o02622",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep0/gpt-6-astra/non_nn/A",
+    "program": "p007",
+    "source": "programs/text/search_1/gpt-6-astra/non_nn/a_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 5981
+  },
+  {
+    "id": "o02623",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep0/gpt-6.2-astra/nn/A",
+    "program": "p008",
+    "source": "programs/text/search_1/gpt-6.2-astra/nn/a_2/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 15537
+  },
+  {
+    "id": "o02624",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep0/gpt-6.2-astra/non_nn/A",
+    "program": "p003",
+    "source": "programs/text/search_1/gpt-6.2-astra/non_nn/r1_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 8157
+  },
+  {
+    "id": "o02625",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep0/gpt-6.3-astra/nn/A",
+    "program": "p009",
+    "source": "programs/text/search_1/gpt-6.3-astra/nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 45110
+  },
+  {
+    "id": "o02626",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep0/gpt-6.3-astra/non_nn/A",
+    "program": "p010",
+    "source": "programs/text/search_1/gpt-6.3-astra/non_nn/a_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 33670
+  },
+  {
+    "id": "o02627",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep1/gpt-6-astra/nn/R1",
+    "program": "p011",
+    "source": "programs/text/search_2/gpt-6-astra/nn/r1_3/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 12503
+  },
+  {
+    "id": "o02628",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep1/gpt-6-astra/non_nn/R1",
+    "program": "p012",
+    "source": "programs/text/search_2/gpt-6-astra/non_nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 7901
+  },
+  {
+    "id": "o02629",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep1/gpt-6.2-astra/nn/R1",
+    "program": "p013",
+    "source": "programs/text/search_2/gpt-6.2-astra/nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10894
+  },
+  {
+    "id": "o02630",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep1/gpt-6.2-astra/non_nn/R1",
+    "program": "p014",
+    "source": "programs/text/search_2/gpt-6.2-astra/non_nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 6686
+  },
+  {
+    "id": "o02631",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep1/gpt-6.3-astra/nn/R1",
+    "program": "p015",
+    "source": "programs/text/search_2/gpt-6.3-astra/nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 36746
+  },
+  {
+    "id": "o02632",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep1/gpt-6.3-astra/non_nn/R1",
+    "program": "p016",
+    "source": "programs/text/search_2/gpt-6.3-astra/non_nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 18340
+  },
+  {
+    "id": "o02633",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep1/gpt-6-astra/nn/A",
+    "program": "p017",
+    "source": "programs/text/search_2/gpt-6-astra/nn/a_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 14876
+  },
+  {
+    "id": "o02634",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep1/gpt-6-astra/non_nn/A",
+    "program": "p012",
+    "source": "programs/text/search_2/gpt-6-astra/non_nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 7901
+  },
+  {
+    "id": "o02635",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep1/gpt-6.2-astra/nn/A",
+    "program": "p018",
+    "source": "programs/text/search_2/gpt-6.2-astra/nn/a_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 16133
+  },
+  {
+    "id": "o02636",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep1/gpt-6.2-astra/non_nn/A",
+    "program": "p019",
+    "source": "programs/text/search_2/gpt-6.2-astra/non_nn/a_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 9098
+  },
+  {
+    "id": "o02637",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep1/gpt-6.3-astra/nn/A",
+    "program": "p020",
+    "source": "programs/text/search_2/gpt-6.3-astra/nn/a_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 49689
+  },
+  {
+    "id": "o02638",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep1/gpt-6.3-astra/non_nn/A",
+    "program": "p021",
+    "source": "programs/text/search_2/gpt-6.3-astra/non_nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 27220
+  },
+  {
+    "id": "o02639",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep2/gpt-6-astra/nn/R1",
+    "program": "p022",
+    "source": "programs/text/search_3/gpt-6-astra/nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 12069
+  },
+  {
+    "id": "o02640",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep2/gpt-6-astra/non_nn/R1",
+    "program": "p023",
+    "source": "programs/text/search_3/gpt-6-astra/non_nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 3810
+  },
+  {
+    "id": "o02641",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep2/gpt-6.2-astra/nn/R1",
+    "program": "p024",
+    "source": "programs/text/search_3/gpt-6.2-astra/nn/r1_2/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11126
+  },
+  {
+    "id": "o02642",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep2/gpt-6.2-astra/non_nn/R1",
+    "program": "p025",
+    "source": "programs/text/search_3/gpt-6.2-astra/non_nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 4139
+  },
+  {
+    "id": "o02643",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep2/gpt-6.3-astra/nn/R1",
+    "program": "p026",
+    "source": "programs/text/search_3/gpt-6.3-astra/nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 30532
+  },
+  {
+    "id": "o02644",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep2/gpt-6.3-astra/non_nn/R1",
+    "program": "p027",
+    "source": "programs/text/search_3/gpt-6.3-astra/non_nn/r1_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 20584
+  },
+  {
+    "id": "o02645",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep2/gpt-6-astra/nn/A",
+    "program": "p028",
+    "source": "programs/text/search_3/gpt-6-astra/nn/a_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 17250
+  },
+  {
+    "id": "o02646",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep2/gpt-6-astra/non_nn/A",
+    "program": "p029",
+    "source": "programs/text/search_3/gpt-6-astra/non_nn/a_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 7520
+  },
+  {
+    "id": "o02647",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep2/gpt-6.2-astra/nn/A",
+    "program": "p030",
+    "source": "programs/text/search_3/gpt-6.2-astra/nn/a_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 14348
+  },
+  {
+    "id": "o02648",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep2/gpt-6.2-astra/non_nn/A",
+    "program": "p025",
+    "source": "programs/text/search_3/gpt-6.2-astra/non_nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 4139
+  },
+  {
+    "id": "o02649",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep2/gpt-6.3-astra/nn/A",
+    "program": "p031",
+    "source": "programs/text/search_3/gpt-6.3-astra/nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 52859
+  },
+  {
+    "id": "o02650",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "rep2/gpt-6.3-astra/non_nn/A",
+    "program": "p032",
+    "source": "programs/text/search_3/gpt-6.3-astra/non_nn/a_3/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 39169
+  },
+  {
+    "id": "o02651",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "p0/nn",
+    "program": "p033",
+    "source": "programs/text/pilot/P0/nn/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2191
+  },
+  {
+    "id": "o02652",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "tuning/nn/0",
+    "program": "p034",
+    "source": "programs/recovered/s0433/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2208
+  },
+  {
+    "id": "o02653",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "tuning/nn/1",
+    "program": "p035",
+    "source": "programs/recovered/s0441/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2207
+  },
+  {
+    "id": "o02654",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "tuning/nn/2",
+    "program": "p034",
+    "source": "programs/recovered/s0433/candidate.py",
+    "state": "byte_equal",
+    "bytes": 2208
+  },
+  {
+    "id": "o02655",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "p0/non_nn",
+    "program": "p036",
+    "source": "programs/text/pilot/P0/non_nn/candidate.py",
+    "state": "byte_equal",
+    "bytes": 441
+  },
+  {
+    "id": "o02656",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "tuning/non_nn/0",
+    "program": "p037",
+    "source": "programs/recovered/s0446/candidate.py",
+    "state": "byte_equal",
+    "bytes": 447
+  },
+  {
+    "id": "o02657",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "tuning/non_nn/1",
+    "program": "p038",
+    "source": "programs/recovered/s0457/candidate.py",
+    "state": "byte_equal",
+    "bytes": 447
+  },
+  {
+    "id": "o02658",
+    "kind": "frozen_selection",
+    "dataset": "text",
+    "label": "tuning/non_nn/2",
+    "program": "p037",
+    "source": "programs/recovered/s0446/candidate.py",
+    "state": "byte_equal",
+    "bytes": 447
+  },
+  {
+    "id": "o02659",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep0/gpt-6-astra/nn/R1",
+    "program": "p000",
+    "source": "programs/speech/search_1/gpt-6-astra/nn/r1_3/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 15087
+  },
+  {
+    "id": "o02660",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep0/gpt-6-astra/non_nn/R1",
+    "program": "p001",
+    "source": "programs/speech/search_1/gpt-6-astra/non_nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 13619
+  },
+  {
+    "id": "o02661",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep0/gpt-6.2-astra/nn/R1",
+    "program": "p002",
+    "source": "programs/speech/search_1/gpt-6.2-astra/nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10157
+  },
+  {
+    "id": "o02662",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep0/gpt-6.2-astra/non_nn/R1",
+    "program": "p003",
+    "source": "programs/speech/search_1/gpt-6.2-astra/non_nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11142
+  },
+  {
+    "id": "o02663",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep0/gpt-6.3-astra/nn/R1",
+    "program": "p004",
+    "source": "programs/speech/search_1/gpt-6.3-astra/nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 25069
+  },
+  {
+    "id": "o02664",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep0/gpt-6.3-astra/non_nn/R1",
+    "program": "p005",
+    "source": "programs/speech/search_1/gpt-6.3-astra/non_nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 25201
+  },
+  {
+    "id": "o02665",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep0/gpt-6-astra/nn/A",
+    "program": "p000",
+    "source": "programs/speech/search_1/gpt-6-astra/nn/r1_3/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 15087
+  },
+  {
+    "id": "o02666",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep0/gpt-6-astra/non_nn/A",
+    "program": "p001",
+    "source": "programs/speech/search_1/gpt-6-astra/non_nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 13619
+  },
+  {
+    "id": "o02667",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep0/gpt-6.2-astra/nn/A",
+    "program": "p006",
+    "source": "programs/speech/search_1/gpt-6.2-astra/nn/a_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 12222
+  },
+  {
+    "id": "o02668",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep0/gpt-6.2-astra/non_nn/A",
+    "program": "p007",
+    "source": "programs/speech/search_1/gpt-6.2-astra/non_nn/a_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11608
+  },
+  {
+    "id": "o02669",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep0/gpt-6.3-astra/nn/A",
+    "program": "p004",
+    "source": "programs/speech/search_1/gpt-6.3-astra/nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 25069
+  },
+  {
+    "id": "o02670",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep0/gpt-6.3-astra/non_nn/A",
+    "program": "p008",
+    "source": "programs/speech/search_1/gpt-6.3-astra/non_nn/a_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 35739
+  },
+  {
+    "id": "o02671",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep1/gpt-6-astra/nn/R1",
+    "program": "p009",
+    "source": "programs/speech/search_2/gpt-6-astra/nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 13304
+  },
+  {
+    "id": "o02672",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep1/gpt-6-astra/non_nn/R1",
+    "program": "p010",
+    "source": "programs/speech/search_2/gpt-6-astra/non_nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 19026
+  },
+  {
+    "id": "o02673",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep1/gpt-6.2-astra/nn/R1",
+    "program": "p011",
+    "source": "programs/speech/search_2/gpt-6.2-astra/nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 8296
+  },
+  {
+    "id": "o02674",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep1/gpt-6.2-astra/non_nn/R1",
+    "program": "p012",
+    "source": "programs/speech/search_2/gpt-6.2-astra/non_nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 13145
+  },
+  {
+    "id": "o02675",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep1/gpt-6.3-astra/nn/R1",
+    "program": "p013",
+    "source": "programs/speech/search_2/gpt-6.3-astra/nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 26113
+  },
+  {
+    "id": "o02676",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep1/gpt-6.3-astra/non_nn/R1",
+    "program": "p014",
+    "source": "programs/speech/search_2/gpt-6.3-astra/non_nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 26847
+  },
+  {
+    "id": "o02677",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep1/gpt-6-astra/nn/A",
+    "program": "p009",
+    "source": "programs/speech/search_2/gpt-6-astra/nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 13304
+  },
+  {
+    "id": "o02678",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep1/gpt-6-astra/non_nn/A",
+    "program": "p015",
+    "source": "programs/speech/search_2/gpt-6-astra/non_nn/a_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 21427
+  },
+  {
+    "id": "o02679",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep1/gpt-6.2-astra/nn/A",
+    "program": "p016",
+    "source": "programs/speech/search_2/gpt-6.2-astra/nn/a_0/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10341
+  },
+  {
+    "id": "o02680",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep1/gpt-6.2-astra/non_nn/A",
+    "program": "p017",
+    "source": "programs/speech/search_2/gpt-6.2-astra/non_nn/a_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 13135
+  },
+  {
+    "id": "o02681",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep1/gpt-6.3-astra/nn/A",
+    "program": "p013",
+    "source": "programs/speech/search_2/gpt-6.3-astra/nn/r1_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 26113
+  },
+  {
+    "id": "o02682",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep1/gpt-6.3-astra/non_nn/A",
+    "program": "p018",
+    "source": "programs/speech/search_2/gpt-6.3-astra/non_nn/a_1/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 46956
+  },
+  {
+    "id": "o02683",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep2/gpt-6-astra/nn/R1",
+    "program": "p019",
+    "source": "programs/speech/search_3/gpt-6-astra/nn/r1_3/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 15549
+  },
+  {
+    "id": "o02684",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep2/gpt-6-astra/non_nn/R1",
+    "program": "p020",
+    "source": "programs/speech/search_3/gpt-6-astra/non_nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 15869
+  },
+  {
+    "id": "o02685",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep2/gpt-6.2-astra/nn/R1",
+    "program": "p021",
+    "source": "programs/speech/search_3/gpt-6.2-astra/nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 9300
+  },
+  {
+    "id": "o02686",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep2/gpt-6.2-astra/non_nn/R1",
+    "program": "p022",
+    "source": "programs/speech/search_3/gpt-6.2-astra/non_nn/r1_0/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 11912
+  },
+  {
+    "id": "o02687",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep2/gpt-6.3-astra/nn/R1",
+    "program": "p023",
+    "source": "programs/speech/search_3/gpt-6.3-astra/nn/r1_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 20775
+  },
+  {
+    "id": "o02688",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep2/gpt-6.3-astra/non_nn/R1",
+    "program": "p024",
+    "source": "programs/speech/search_3/gpt-6.3-astra/non_nn/r1_3/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 24243
+  },
+  {
+    "id": "o02689",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep2/gpt-6-astra/nn/A",
+    "program": "p025",
+    "source": "programs/speech/search_3/gpt-6-astra/nn/a_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 16040
+  },
+  {
+    "id": "o02690",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep2/gpt-6-astra/non_nn/A",
+    "program": "p026",
+    "source": "programs/speech/search_3/gpt-6-astra/non_nn/a_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 22886
+  },
+  {
+    "id": "o02691",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep2/gpt-6.2-astra/nn/A",
+    "program": "p027",
+    "source": "programs/speech/search_3/gpt-6.2-astra/nn/a_2/repair_1/candidate.py",
+    "state": "byte_equal",
+    "bytes": 10468
+  },
+  {
+    "id": "o02692",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep2/gpt-6.2-astra/non_nn/A",
+    "program": "p028",
+    "source": "programs/speech/search_3/gpt-6.2-astra/non_nn/a_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 16833
+  },
+  {
+    "id": "o02693",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep2/gpt-6.3-astra/nn/A",
+    "program": "p029",
+    "source": "programs/speech/search_3/gpt-6.3-astra/nn/a_2/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 29164
+  },
+  {
+    "id": "o02694",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "rep2/gpt-6.3-astra/non_nn/A",
+    "program": "p030",
+    "source": "programs/speech/search_3/gpt-6.3-astra/non_nn/a_3/original/candidate.py",
+    "state": "byte_equal",
+    "bytes": 36687
+  },
+  {
+    "id": "o02695",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "p0/nn",
+    "program": "p031",
+    "source": "programs/speech/pilot/P0/nn/candidate.py",
+    "state": "byte_equal",
+    "bytes": 4752
+  },
+  {
+    "id": "o02696",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "tuning/nn/0",
+    "program": "p032",
+    "source": "programs/recovered/s0464/candidate.py",
+    "state": "byte_equal",
+    "bytes": 4755
+  },
+  {
+    "id": "o02697",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "tuning/nn/1",
+    "program": "p033",
+    "source": "programs/recovered/s0467/candidate.py",
+    "state": "byte_equal",
+    "bytes": 4755
+  },
+  {
+    "id": "o02698",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "tuning/nn/2",
+    "program": "p032",
+    "source": "programs/recovered/s0464/candidate.py",
+    "state": "byte_equal",
+    "bytes": 4755
+  },
+  {
+    "id": "o02699",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "p0/non_nn",
+    "program": "p034",
+    "source": "programs/speech/pilot/P0/non_nn/candidate.py",
+    "state": "byte_equal",
+    "bytes": 4607
+  },
+  {
+    "id": "o02700",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "tuning/non_nn/0",
+    "program": "p035",
+    "source": "programs/recovered/s0484/candidate.py",
+    "state": "byte_equal",
+    "bytes": 4608
+  },
+  {
+    "id": "o02701",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "tuning/non_nn/1",
+    "program": "p035",
+    "source": "programs/recovered/s0484/candidate.py",
+    "state": "byte_equal",
+    "bytes": 4608
+  },
+  {
+    "id": "o02702",
+    "kind": "frozen_selection",
+    "dataset": "speech",
+    "label": "tuning/non_nn/2",
+    "program": "p036",
+    "source": "programs/recovered/s0486/candidate.py",
+    "state": "byte_equal",
+    "bytes": 4608
+  }
+]

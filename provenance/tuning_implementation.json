@@ -1,0 +1,7 @@
+{
+  "proposal_source": "programs/tuning_components/proposal.py",
+  "proposal_provenance": "Exact contiguous excerpt of the historical proposal and CIFAR rendering module, ending before its file-writing driver.",
+  "domain_renderer": "evaluate/tuning.py",
+  "domain_provenance": "Historical domain space and renderer with one starting-source path relocated to the packaged pilot P0 tree. It is not a byte-identical full historical file.",
+  "execution_drivers": "Not bundled. Historical scheduler, admission, collection and evaluation launch drivers depend on private infrastructure. No claim of standalone full search replay."
+}

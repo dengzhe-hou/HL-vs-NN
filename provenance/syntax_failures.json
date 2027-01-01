@@ -1,0 +1,14 @@
+[
+  {
+    "source": "programs/text/search_1/gpt-6.3-astra/non_nn/r1_1/original/candidate.py",
+    "line": 324,
+    "error": "invalid syntax. Perhaps you forgot a comma?",
+    "status": "preserved_historical_syntax_failure"
+  },
+  {
+    "source": "programs/text/search_3/gpt-6.3-astra/non_nn/a_3/original/candidate.py",
+    "line": 940,
+    "error": "invalid syntax. Perhaps you forgot a comma?",
+    "status": "preserved_historical_syntax_failure"
+  }
+]
