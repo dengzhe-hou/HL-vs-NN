@@ -9,5 +9,5 @@
     "matplotlib": "3.10.8",
     "huggingface_hub": "1.20.1"
   },
-  "scope": "CPU development recount, syntax compilation, CLI help and existing decision-rule unit checks only. No training or official test scoring."
+  "scope": "CPU development replay, real Covertype development-only two-route bounded smoke, input/split verification, offline recount and delivery unit checks. No full experiment or official test scoring."
 }

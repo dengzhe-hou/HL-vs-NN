@@ -1,0 +1,21 @@
+{
+  "kind": "smoke",
+  "split": "select",
+  "dataset": "tabular",
+  "program": "unchanged P0",
+  "fit_n": 112,
+  "route_times": {
+    "nn": {
+      "fit_seconds": 0.029115036129951477,
+      "predict_seconds": 0.0004929639399051666
+    },
+    "non_nn": {
+      "fit_seconds": 0.08705076575279236,
+      "predict_seconds": 0.002599671483039856
+    }
+  },
+  "nn_correct": 13,
+  "non_nn_correct": 12,
+  "n": 64,
+  "nn_minus_non_nn_pp": 1.5625
+}

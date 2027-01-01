@@ -1,0 +1,27 @@
+real-input-check
+Running as unit: run-p3618483-i167090513.service
+Finished with result: success
+Service runtime: 760ms
+CPU time consumed: 739ms
+Memory peak: 141.4M (swap: 0B)
+
+smoke-real-001
+Running as unit: run-p3618766-i167090796.service
+Finished with result: success
+Service runtime: 3.021s
+CPU time consumed: 2.983s
+Memory peak: 611.3M (swap: 0B)
+
+real-recount
+Running as unit: run-p3619683-i167091713.service
+Finished with result: success
+Service runtime: 82ms
+CPU time consumed: 65ms
+Memory peak: 19.1M (swap: 0B)
+
+tests-real-final
+Running as unit: run-p3619692-i167091722.service
+Finished with result: success
+Service runtime: 96ms
+CPU time consumed: 71ms
+Memory peak: 16.6M (swap: 0B)

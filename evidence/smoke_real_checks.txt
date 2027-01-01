@@ -1,0 +1,27 @@
+Running as unit: run-p3619683-i167091713.service
+PASS: unchanged candidates, frozen development subsets, same route labels, saved batch/single/shuffle predictions and signed gap.
+{"nn_correct": 13, "non_nn_correct": 12, "n": 64, "nn_minus_non_nn_pp": 1.5625}
+Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+Service runtime: 82ms
+CPU time consumed: 65ms
+Memory peak: 19.1M (swap: 0B)
+
+Running as unit: run-p3619692-i167091722.service
+test_append_preserves_history_and_separates_smoke (test_delivery.DeliveryTests.test_append_preserves_history_and_separates_smoke) ... ok
+test_incorrect_mean_and_nonfinite_rejected_before_append (test_delivery.DeliveryTests.test_incorrect_mean_and_nonfinite_rejected_before_append) ... ok
+test_missing_round_stays_missing (test_delivery.DeliveryTests.test_missing_round_stays_missing) ... ok
+test_replay_detects_prediction_mismatch (test_delivery.DeliveryTests.test_replay_detects_prediction_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.029s
+
+OK
+Appended 4 rows in first.json
+Appended 4 rows in smoke.json
+Appended 4 rows in first.json
+Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+Service runtime: 96ms
+CPU time consumed: 71ms
+Memory peak: 16.6M (swap: 0B)

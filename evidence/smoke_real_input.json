@@ -1,0 +1,32 @@
+{
+  "raw_present": true,
+  "prepared_arrays_match_raw_development_prefix": true,
+  "development_rows": 15120,
+  "features": 54,
+  "x_dtype": "float32",
+  "y_dtype": "int32",
+  "labels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "frozen_indices_match": true,
+  "split_sizes": {
+    "fit": 11340,
+    "feedback": 1890,
+    "select": 1890
+  },
+  "official_test_rows_read": 0,
+  "limits": {
+    "cpu.max": "100000 100000",
+    "memory.max": "3221225472",
+    "memory.swap.max": "0"
+  },
+  "affinity": [
+    0
+  ]
+}

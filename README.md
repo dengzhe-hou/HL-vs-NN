@@ -6,7 +6,7 @@ The [English protocol](protocol/PROTOCOL.md) and [frozen configuration](protocol
 
 ## One-command CPU check
 
-Use the existing local Python environment with NumPy, PyTorch, torchvision and scikit-learn. The historical package requirements are in `requirements.txt`; observed versions are in `VALIDATION_ENVIRONMENT.json`. No installation, download or model request is performed by these commands. On Linux with user systemd, run from this checkout
+Use the existing local Python environment with NumPy, PyTorch, torchvision and scikit-learn. The historical package requirements are in `requirements.txt`; observed versions are in `VALIDATION_ENVIRONMENT.json`. No installation, download or model request is performed by these commands. On Linux with user systemd and local user-manager access through `--machine=<user>@.host`, run from this checkout
 
 ```bash
 bash tools/cpu.sh smoke --data-root "$HL_DEV_DATA" --out out/smoke-001
@@ -16,7 +16,7 @@ bash tools/cpu.sh smoke --data-root "$HL_DEV_DATA" --out out/smoke-001
 
 This command fits both unchanged tabular P0 candidates, using the first 16 fit rows of each class under the frozen fit indices, then evaluates the same 64-row select prefix. Each fit has a 60 second limit. It saves candidate copies, subset indices, batch/single/shuffle predictions, metrics, route fit/prediction times and the signed gap in a fresh output directory. It independently recounts each prediction file. `cost.json` records observed wall/CPU time, RSS, effective hard limits and zero model calls. Reusing an output directory fails rather than overwriting it.
 
-**Real-input fitting remains unverified in this delivery.** The assigned local dataset package contains development predictions and indices, but no third-party input arrays. The complete smoke command passed a clearly identified artificial interface fixture; that is not a real Covertype result. Authorized inputs are required before claiming this part complete. See [validation evidence](evidence/VALIDATION.md).
+**Real-data CPU smoke passed.** The authorized local prepared arrays were checked against the original Covertype development prefix and frozen split. Both unchanged candidates fitted 112 development rows and evaluated the same 64 select rows. NN scored **13/64 (20.3125%)**, Non-NN **12/64 (18.75%)**, giving **+1.5625 pp** neural minus non-neural. The service took **3.021 s wall**, **2.983 s CPU**, and **611.3 MiB peak memory**, with zero swap, GPUs, model/API calls or paid cost. The measured Python command phase took 2.231 s. These are bounded development smoke results, excluded from the formal result ledger. No official test rows were read. See [validation evidence](evidence/VALIDATION.md) and [the measured summary](evidence/smoke_real_summary.json).
 
 ## Replay existing development predictions
 

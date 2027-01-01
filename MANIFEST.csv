@@ -1,8 +1,8 @@
 path,bytes
 .gitignore,99
 LICENSE,1917
-README.md,6162
-VALIDATION_ENVIRONMENT.json,457
+README.md,6573
+VALIDATION_ENVIRONMENT.json,515
 analysis/derive.py,12317
 analysis/figures/gen_gap.py,3716
 analysis/figures/gen_short.py,6729
@@ -39,12 +39,17 @@ evaluate/image_measure.py,8523
 evaluate/prepare.py,4290
 evaluate/subsets.py,1646
 evaluate/tuning.py,3677
-evidence/VALIDATION.md,5010
+evidence/VALIDATION.md,7993
 evidence/aggregate_check.json,462
 evidence/environment.json,119
 evidence/fixture_cost.json,261
 evidence/replay_cost.json,262
 evidence/replay_summary.json,211
+evidence/smoke_real_checks.txt,1341
+evidence/smoke_real_cost.json,261
+evidence/smoke_real_input.json,526
+evidence/smoke_real_services.txt,693
+evidence/smoke_real_summary.json,442
 evidence/tests.txt,696
 historical_syntax_failures.json,467
 programs/C10-A100/P0/nn/candidate.py,2712
@@ -1801,4 +1806,4 @@ site/fig1.png,1695564
 site/index.html,7794
 tests/test_delivery.py,3177
 tools/check_approved.py,3372
-tools/cpu.sh,532
+tools/cpu.sh,560
